@@ -17,7 +17,7 @@ export default function AdSenseSlot({
   format = "horizontal",
   className = "",
 }: AdSenseSlotProps) {
-  const client = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
+  const client = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-1070738569472471";
 
   useEffect(() => {
     if (!client) return;
