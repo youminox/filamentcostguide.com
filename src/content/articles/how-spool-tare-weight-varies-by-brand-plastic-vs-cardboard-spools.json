@@ -1,0 +1,93 @@
+{
+  "id": 167,
+  "slug": "how-spool-tare-weight-varies-by-brand-plastic-vs-cardboard-spools",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Spool Tare Weight Varies by Brand (Plastic vs Cardboard Spools)",
+  "metaTitle": "How Spool Tare Weight Varies by Brand (Plastic vs Cardboard)",
+  "metaDescription": "Empty 1kg filament spools weigh anywhere from 130g to 255g. Use this US brand tare-weight reference chart to stop mid-print runouts on partial reels.",
+  "primaryKeyword": "empty filament spool tare weight chart",
+  "excerpt": "Assuming every empty spool weighs 200g can leave you 60g short at 3:00 AM. Here is how empty tare weights vary across popular US plastic and cardboard brands.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-spool-tare-weight-varies-by-brand-plastic-vs-cardboard-spools.webp",
+  "imageAlt": "Empty plastic and cardboard 1kg filament spools stacked beside a digital gram scale and a Sharpie-labeled partial spool",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-cardboard-spool-pla-brands-compatible-with-ams-feeders",
+  "relatedSlugs": [
+    "best-cardboard-spool-pla-brands-compatible-with-ams-feeders",
+    "how-to-use-leftover-50g150g-spool-ends-without-wasting-material",
+    "how-cardboard-spools-behave-in-multi-material-rollers-and-how-to-fix-slip"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Guessing a 200g Empty Spool Causes Expensive Runouts"
+    },
+    {
+      "type": "p",
+      "text": "When a partial spool sits on your shelf without a label, weighing the whole reel is only useful if you know the empty spool's tare weight. Across common US-sold 1kg filament brands, empty reel weights swing by more than 110 grams—from lightweight 135g cardboard cores to heavy 250g reusable plastic reels. A 60g tare error on a 180g paid job turns an overnight print into a scrapped half-part."
+    },
+    {
+      "type": "table",
+      "caption": "Typical Empty 1kg Spool Tare Weights by Format (Weigh Your Batch to Confirm)",
+      "headers": ["Spool Type / Brand Style", "Typical Empty Tare Weight", "Total Weight When Full (1kg Net)", "Variance Notes"],
+      "rows": [
+        ["Cardboard Spool (Polymaker / Overture style)", "135g–165g", "1,135g–1,165g", "Cardboard absorbs 5g–10g humidity over time"],
+        ["Lightweight Plastic (eSUN / Sunlu style)", "185g–215g", "1,185g–1,215g", "Varies slightly by mold revision"],
+        ["Heavy Reusable Plastic (Bambu / MasterSpool)", "225g–255g", "1,225g–1,255g", "High-temp ABS/PC reels weigh ~240g–250g"],
+        ["Clear Polycarbonate Spool (Prusament style)", "195g–210g", "1,195g–1,210g", "Consistent within ±3g per batch"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 10-Second Habit That Eliminates Tare Guesswork Forever"
+    },
+    {
+      "type": "p",
+      "text": "Instead of memorizing online charts that go stale whenever a manufacturer changes spool molds, weigh every brand-new 1kg spool the moment you open its vacuum bag. Subtract 1,000g from the gross weight (most reputable brands pack 1,000g–1,015g net) and write the exact tare weight on the inner flange with a silver Sharpie."
+    },
+    {
+      "type": "callout",
+      "title": "Don't Forget Desiccant Packets Inside the Hub",
+      "text": "If you store silica gel pods inside the spool's center hole, pop them out before weighing. A 45g printed desiccant pod left inside the hub will fool you into starting a print that runs dry 45g early.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Inventory Tracking for Partial Spools"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weigh and mark new spools at unboxing",
+          "text": "Gross weight minus 1,000g = your exact reel tare weight; write 'Tare: 152g' directly on the rim."
+        },
+        {
+          "name": "Weigh partial spools before slicing big batches",
+          "text": "Subtract the written tare weight and keep a 15g safety margin above the slicer's total gram estimate."
+        },
+        {
+          "name": "Verify empty reels once finished",
+          "text": "When a spool finally hits zero, weigh the bare reel and tape that verified number to your workshop tare chart."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do manufacturers always put exactly 1,000g of filament on a 1kg spool?",
+      "a": "Most reputable brands target 1,000g to 1,020g net so they never shortchange buyers, though ultra-cheap unbranded spools occasionally ship 960g–985g."
+    },
+    {
+      "q": "Can I use filament length meters on the spool window instead of weighing?",
+      "a": "Spool side markings are rough visual estimates (±30g–50g). A $15 digital kitchen or gram scale is 10x more accurate."
+    },
+    {
+      "q": "Does a 2kg or 5kg spool have a much heavier tare weight?",
+      "a": "Yes. Empty 2kg–3kg plastic reels typically weigh 350g–480g, and 5kg reels can weigh 700g–950g."
+    }
+  ]
+}

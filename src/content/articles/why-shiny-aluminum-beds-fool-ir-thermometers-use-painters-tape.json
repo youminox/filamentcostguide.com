@@ -1,0 +1,85 @@
+{
+  "id": 351,
+  "slug": "why-shiny-aluminum-beds-fool-ir-thermometers-use-painters-tape",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Why Shiny Aluminum Beds Fool IR Thermometers (Use Painter's Tape)",
+  "metaTitle": "Why Shiny Aluminum Beds Fool IR Thermometers (Painter's Tape Fix)",
+  "metaDescription": "Pointing an infrared thermometer gun at bare aluminum or glossy glass reads 28C on a 90C bed. Learn the emissivity fix using $0.02 of blue painter's tape.",
+  "primaryKeyword": "ir thermometer emissivity aluminum print bed",
+  "excerpt": "Bare aluminum has an emissivity around 0.05–0.15, reflecting room temperature like a mirror into your IR gun. A 2-inch strip of matte blue painter's tape fixes it instantly.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-shiny-aluminum-beds-fool-ir-thermometers-use-painters-tape.webp",
+  "imageAlt": "Infrared thermometer gun aimed at a strip of blue painter's tape on a shiny aluminum 3D printer build plate showing accurate 82C reading",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-infrared-thermometer-guns-for-checking-bed-and-hotend-temps",
+  "relatedSlugs": [
+    "best-infrared-thermometer-guns-for-checking-bed-and-hotend-temps",
+    "why-heated-bed-thermistors-read-5c8c-higher-than-the-top-print-surface",
+    "how-to-spot-cold-corners-on-large-300mm-heated-beds-with-an-ir-gun"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Emissivity Trap on Bare Metal and Glossy Glass"
+    },
+    {
+      "type": "p",
+      "text": "If you ever pointed a $20 infrared thermometer gun at a bare machined aluminum carriage bed or shiny spring-steel plate set to 80C and saw it read '26C', your IR gun isn't broken. Most fixed-emissivity IR guns are factory-calibrated for matte surfaces at ε = 0.95. Polished aluminum has an emissivity of just 0.05–0.15—meaning 85%–95% of the infrared light hitting the sensor is actually reflecting your cool ceiling and walls, not the hot metal."
+    },
+    {
+      "type": "table",
+      "caption": "Surface Emissivity & IR Gun Accuracy on 3D Printer Components",
+      "headers": ["Surface Type", "Typical Emissivity (ε)", "IR Gun Reading on 80C Bed (ε=0.95 Gun)", "Need Tape Trick?"],
+      "rows": [
+        ["Bare Brushed / Cast Aluminum", "0.08–0.18", "25C–36C (Severely wrong!)", "Yes — Mandatory"],
+        ["Smooth Bare Spring Steel", "0.15–0.25", "30C–42C (Wrong)", "Yes — Mandatory"],
+        ["Matte Textured PEI Powder Coat", "0.88–0.94", "76C–79C (Accurate within 2C)", "No"],
+        ["Blue Painter's Tape / Matte Masking Tape", "0.95", "79C–80C (Dead-on reference)", "No (It IS the fix)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Get Lab-Accurate IR Readings for $0.02"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Stick a 2-inch square of matte blue painter's tape or Kapton/black electrical tape on the surface",
+          "text": "Smooth out any air bubbles so the tape makes full thermal contact with the aluminum or glass."
+        },
+        {
+          "name": "Wait 60 seconds for the tape to reach thermal equilibrium",
+          "text": "Paper painter's tape is thin (~0.13mm) and warms to match the metal underneath within one minute."
+        },
+        {
+          "name": "Aim the IR gun squarely at the tape from 4–6 inches away",
+          "text": "Keep the measurement spot completely inside the 2-inch tape square (remember the laser dot is only the center, not the sensor cone width)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Why This Same Trick Works on Shiny Brass Nozzles",
+      "text": "Trying to check a shiny brass nozzle or aluminum heater block with an IR gun fails for the exact same emissivity reason. If you ever suspect a hotend thermistor is lying, wrap a tiny piece of matte high-temp Kapton or fiberglass tape on the block—or use a contact K-type thermocouple probe.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does blue painter's tape melt on a 100C ABS heated bed?",
+      "a": "Standard 3M blue painter's tape handles 95C–110C brief diagnostic checks fine without melting, though you should peel it off after measuring so adhesive doesn't bake onto the plate."
+    },
+    {
+      "q": "Can I just change the emissivity setting on an adjustable IR thermometer instead?",
+      "a": "Even with adjustable-emissivity guns, shiny aluminum varies wildly (0.05 to 0.25) depending on oxidation and angle. Using matte painter's tape at 0.95 is far more repeatable."
+    },
+    {
+      "q": "Why does the laser dot on my IR gun not match where it measures?",
+      "a": "On most budget IR guns, the laser sits 15mm–20mm above the actual IR lens, and the sensor reads a widening cone (typically 12:1 distance-to-spot ratio). Hold the gun 4–6 inches away for tight targets."
+    }
+  ]
+}

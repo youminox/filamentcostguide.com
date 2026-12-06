@@ -1,0 +1,75 @@
+{
+  "id": 120,
+  "slug": "how-to-factor-support-material-weight-into-customer-quotes",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Factor Support Material Weight into Customer Quotes",
+  "metaTitle": "How to Factor Support Material Weight into 3D Print Quotes",
+  "metaDescription": "Tree supports can add 25%–45% extra filament and 20 minutes of cleanup labor. Learn how to quote support material weight and removal time accurately.",
+  "primaryKeyword": "support material weight cost 3d printing",
+  "excerpt": "Customers only see the finished 80g part—not the 35g of tree supports in your trash bin or the 15 minutes you spent picking them off.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-factor-support-material-weight-into-customer-quotes.webp",
+  "imageAlt": "3D printed part beside removed tree support scraps on a digital gram scale with flush cutters",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "how-to-quote-multi-color-ams-prints-including-purge-poop-waste",
+    "how-to-estimate-slicer-print-time-accuracy-before-quoting"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Supports Cost More Than Just Extra Grams"
+    },
+    {
+      "type": "p",
+      "text": "If you quote from an STL's solid volume instead of slicing it first, overhang-heavy models will ambushed your margins. Organic tree supports and dense interface layers routinely add 15%–45% to filament consumption, 20%–35% to print time, and 5–25 minutes of delicate flush-cutter and deburring labor."
+    },
+    {
+      "type": "table",
+      "caption": "Support Impact on a 100g Bracket Printed in Different Orientations",
+      "headers": ["Orientation / Support Type", "Model + Support Grams", "Print Time", "Cleanup Labor", "Recommended Price (50% Margin)"],
+      "rows": [
+        ["Flat (No Supports Needed)", "102g", "3.2 hrs", "2 min ($0.90)", "$17.80"],
+        ["Angled (Organic Tree Supports)", "128g (+25%)", "4.4 hrs", "8 min ($3.70)", "$26.40"],
+        ["Complex Overhangs (Full Grid Supports)", "146g (+43%)", "5.6 hrs", "18 min ($8.40)", "$38.20"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3 Quoting Habits That Protect Support Margins"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Always slice before quoting: Read 'Total Filament (Model + Support)' in Bambu Studio, OrcaSlicer, or PrusaSlicer—never estimate from STL file size.",
+        "Tier your cleanup labor by support density: Add $2 for light brims/trees, $5–$8 for moderate overhangs, and $12+ for trapped internal supports.",
+        "Price soluble or dedicated breakaway support interface filament (PVA/HIPS/Support-for-PLA) at 2x–3x standard PLA rates because those spools cost $45–$75/kg."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Rotate the Model Before Quoting!",
+      "text": "Spending 30 seconds rotating a customer's STL 45 degrees or laying it flat on its widest face can eliminate 30g of supports and cut your quote by $8—helping you win the job while keeping the same profit margin.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should customers pay for 3D printing support material?",
+      "a": "Yes. Support material is consumed by the job and goes straight into scrap, so total slicer filament (part + supports + brim) must be included in your cost."
+    },
+    {
+      "q": "How much time does support removal add to a 3D print quote?",
+      "a": "Light tree supports take 2–5 minutes ($1–$2.50 in shop labor), while dense grid or internal supports can take 15–30 minutes ($7–$15 in labor)."
+    },
+    {
+      "q": "Do tree supports use less filament than normal grid supports?",
+      "a": "Usually yes—organic tree supports typically use 15%–30% less filament and leave cleaner undersides on curved or organic models."
+    }
+  ]
+}

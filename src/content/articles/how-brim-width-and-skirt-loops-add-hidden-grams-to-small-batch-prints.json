@@ -1,0 +1,77 @@
+{
+  "id": 165,
+  "slug": "how-brim-width-and-skirt-loops-add-hidden-grams-to-small-batch-prints",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Brim Width and Skirt Loops Add Hidden Grams to Small Batch Prints",
+  "metaTitle": "How Brim Width & Skirt Loops Add Hidden Grams to Small Batches",
+  "metaDescription": "See how wide brims and 3-loop skirts silently add 8%–18% filament waste on small-part plates—and how to trim waste without losing bed adhesion.",
+  "primaryKeyword": "brim and skirt filament waste",
+  "excerpt": "A 10mm brim on 20 small parts looks harmless until you weigh the peelings: extra adhesion loops and skirts can eat 15% of your spool and add 12 minutes of deburring.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-brim-width-and-skirt-loops-add-hidden-grams-to-small-batch-prints.webp",
+  "imageAlt": "Pile of peeled PLA brim rings and skirt loops sitting on a digital gram scale beside a freshly printed batch of small black clips",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "how-much-does-1-gram-of-pla-filament-cost-in-2026",
+    "tree-supports-vs-normal-supports-filament-and-removal-time-savings"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Small-Part Brim Trap"
+    },
+    {
+      "type": "p",
+      "text": "When you print a single 200g enclosure, a 5mm brim weighs barely 2g (1% waste). When you pack a build plate with 24 small 6g cable clips or keycaps (144g of sellable plastic) and leave an 8mm brim + 3 skirt loops turned on, that adhesion ring wraps around every single part—consuming 18g to 26g of throwaway plastic and adding 10 minutes of deburring knife cleanup."
+    },
+    {
+      "type": "table",
+      "caption": "24-Part Small Clip Batch (6g/Part = 144g Net) — Brim & Skirt Waste Audit",
+      "headers": ["Adhesion Setting", "Waste Grams", "% Material Overhead", "Cleanup Time (@ $24/hr)", "Total Hidden Cost"],
+      "rows": [
+        ["8mm Full Brim + 3-Loop Skirt", "24g", "+16.7%", "10 min ($4.00)", "$4.53"],
+        ["4mm Outer-Only Brim + 1 Skirt", "11g", "+7.6%", "4.5 min ($1.80)", "$2.04"],
+        ["Mouse-Ear Tabs (Corners Only)", "3.5g", "+2.4%", "1.0 min ($0.40)", "$0.48"],
+        ["Clean Textured PEI (Purge Line Only)", "0.6g", "+0.4%", "0.0 min ($0.00)", "$0.01"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Ways to Cut Brim Waste Without Causing Detachment"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Wash textured PEI plates with Dawn dish soap and warm water every 10–15 plates—clean PEI holds 90% of small PLA/PETG parts with zero brim.",
+        "Switch from full 360° brims to 'Mouse-Ear' corner discs on rectangular brackets, cutting waste by 80% while stopping corner lift.",
+        "Set Skirt Loops to 1 (or 0 when your printer already runs a front purge line) and turn off 'Brim on Inside Holes' unless tiny pins need anchoring.",
+        "Use a 0.15mm–0.20mm Brim-Object Gap so any necessary brim snaps off cleanly by hand in 2 seconds instead of requiring a deburring tool."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include Brim & Purge Grams in Your Quote Weight",
+      "text": "Always read the slicer's 'Total Filament Used'—not just the model volume—before quoting small-batch orders. On 5g–10g parts, adhesion waste and purge lines can represent 10%–15% of total plastic consumed.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is a full brim actually worth the extra filament and cleanup?",
+      "a": "Use a 5mm–8mm brim on tall, narrow parts (height > 3x base width), sharp 90° corners on large flat plates, or slippery engineering filaments."
+    },
+    {
+      "q": "How much does a standard front purge line weigh?",
+      "a": "A typical 150mm–200mm dual-pass purge line uses only 0.4g to 0.7g of filament (~$0.01), so keeping the purge line and disabling extra skirt loops is an easy win."
+    },
+    {
+      "q": "Can I recycle peeled PLA brims?",
+      "a": "Most US curbside programs do not accept PLA. Unless you have a local filament recycler or melt scraps into silicone molds, brim peelings go straight to trash—making prevention the only real savings."
+    }
+  ]
+}

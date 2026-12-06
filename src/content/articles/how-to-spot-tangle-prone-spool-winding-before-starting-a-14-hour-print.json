@@ -1,0 +1,75 @@
+{
+  "id": 184,
+  "slug": "how-to-spot-tangle-prone-spool-winding-before-starting-a-14-hour-print",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How to Spot Tangle-Prone Spool Winding Before Starting a 14-Hour Print",
+  "metaTitle": "How to Spot Filament Spool Tangles Before Overnight Prints",
+  "metaDescription": "A single spool tangle ruins a 14-hour print and wastes $8–$15 in filament and machine time. Learn how to inspect winding and prevent cross-overs.",
+  "primaryKeyword": "preventing filament spool tangles",
+  "excerpt": "Most tangles happen during unloading, not at the factory—but messy edge winding can still jam an AMS overnight. Here is a 60-second pre-flight check.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-spot-tangle-prone-spool-winding-before-starting-a-14-hour-print.webp",
+  "imageAlt": "Close-up of a neatly wound 1kg PLA filament spool next to a tangled spool edge on a US 3D printing workbench",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "esun-pla-vs-overture-pla-cost-per-gram-reliability-review",
+  "relatedSlugs": [
+    "esun-pla-vs-overture-pla-cost-per-gram-reliability-review",
+    "why-cheap-11-filament-spools-often-cost-more-after-jammed-prints",
+    "how-cardboard-spools-behave-in-multi-material-rollers-and-how-to-fix-slip"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What a Spool Tangle Actually Costs a US Print Farm"
+    },
+    {
+      "type": "p",
+      "text": "When a filament strand crosses under an adjacent loop and cinches tight at hour 11 of a 14-hour print, you lose far more than the $4 of plastic on the build plate. You lose 11 hours of overnight printer capacity ($16–$22 in lost revenue), risk a stripped extruder gear, and miss your shipping cutoff."
+    },
+    {
+      "type": "table",
+      "caption": "Spool Winding Quality Tiers & Pre-Print Inspection Risk",
+      "headers": ["Winding Visual Pattern", "Risk Level", "Common Cause", "Action Before 14h Print"],
+      "rows": [
+        ["Neatly stacked, parallel coils", "Low (<1%)", "Precision tensioned factory wind", "Safe to run unattended"],
+        ["Slightly loose outer 3–4 wraps", "Medium (5%)", "Dropped tail during manual unload", "Unwind 3m, pull taut, re-clip"],
+        ["Deeply buried strand at flange edge", "High (35%+)", "Cross-over knot or edge gap", "Do NOT run overnight; respool or babysit"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 60-Second Pre-Flight Spool Inspection"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Check the free end immediately upon unsealing: Never let go of the filament tip until it is anchored in a spool-rim hole or fed into the extruder.",
+        "Inspect both flange edges: Look for strands wedged tightly between the filament coil and the side wall—a common issue on warped cardboard spools.",
+        "Do the 2-turn slack test: Gently pull 18 inches of filament straight out while letting the spool spin; if you feel a sharp tug or see a loop dive underneath another strand, unwind 5–10 turns to clear the cross-over."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Why 90% of 'Factory Tangles' Happen in Your Shop",
+      "text": "Because filament is extruded continuously in one unbroken strand at the factory, a true mid-spool knot is physically almost impossible without cutting the line. Almost every tangle starts when the loose tip slips under a coil during a rushed color swap.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a tangle detector on my printer save a print?",
+      "a": "Filaments sensors that detect tension or runout will pause the print instead of air-printing, saving the part if you clear the knot before the heated bed cools and releases adhesion."
+    },
+    {
+      "q": "Should I respool messy budget filament before a long print?",
+      "a": "If a spool shows loose coils or pinched edges, spending 4 minutes with a printed drill-powered respooler is far cheaper than losing a 14-hour batch."
+    },
+    {
+      "q": "Do cardboard spools tangle more often than plastic spools?",
+      "a": "Cardboard flanges can flex or dent in shipping, creating a gap at the edge where the outer strand slips down and wedges tight."
+    }
+  ]
+}

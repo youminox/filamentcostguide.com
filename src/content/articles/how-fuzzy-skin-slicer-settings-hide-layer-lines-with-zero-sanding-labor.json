@@ -1,0 +1,75 @@
+{
+  "id": 320,
+  "slug": "how-fuzzy-skin-slicer-settings-hide-layer-lines-with-zero-sanding-labor",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How Fuzzy Skin Slicer Settings Hide Layer Lines with Zero Sanding Labor",
+  "metaTitle": "Fuzzy Skin Slicer Settings: Hide Layer Lines with Zero Sanding",
+  "metaDescription": "Use Fuzzy Skin in OrcaSlicer, Bambu Studio, and PrusaSlicer to hide layer lines and Z-seams on commercial prints with zero manual sanding labor.",
+  "primaryKeyword": "fuzzy skin setting zero sanding labor",
+  "excerpt": "Instead of paying yourself $35/hour to sand matte planters and grips, let the nozzle print a micro-textured Fuzzy Skin surface straight off the bed.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-fuzzy-skin-slicer-settings-hide-layer-lines-with-zero-sanding-labor.webp",
+  "imageAlt": "Side-by-side 3D printed matte black PLA planter cups showing standard visible layer lines vs a stone-like Fuzzy Skin textured finish",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+  "relatedSlugs": [
+    "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+    "how-ironing-top-surfaces-adds-print-time-vs-saving-sanding-minutes",
+    "how-to-set-an-hourly-shop-rate-for-manual-sanding-and-assembly"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Fuzzy Skin Eliminates Manual Surface Prep"
+    },
+    {
+      "type": "p",
+      "text": "Fuzzy Skin adds controlled, microscopic X-Y jitter to the outer perimeter wall, turning horizontal FDM layer lines and vertical Z-seams into a uniform, injection-molded-style stipple texture. For planters, tool handles, desk trays, and matte-black tactical grips, customers often prefer the tactile Fuzzy Skin finish over smooth sanded plastic—and it requires zero minutes of bench sanding."
+    },
+    {
+      "type": "table",
+      "caption": "Fuzzy Skin Slicer Presets & Print-Time Impact (200g Planter, 0.20mm Layer)",
+      "headers": ["Texture Style", "Point Distance", "Thickness", "Extra Print Time", "Sanding Labor Saved"],
+      "rows": [
+        ["Subtle Powder-Coat", "0.25mm – 0.30mm", "0.08mm – 0.12mm", "+8% – 12%", "20–30 min ($12–$18 value)"],
+        ["Matte Stone / Ceramic", "0.40mm – 0.50mm", "0.15mm – 0.20mm", "+12% – 18%", "25–35 min ($15–$20 value)"],
+        ["Heavy Grip / Knurl", "0.80mm", "0.30mm", "+15% – 22%", "Functional grip (no sanding)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three Rules for Using Fuzzy Skin on Functional & Paid Prints"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use 'Contour' (Outside Walls Only): Never apply Fuzzy Skin to internal screw holes, lid threads, or snap-fit grooves—use a slicer modifier mesh to mask off mating surfaces.",
+        "Keep Thickness at 0.08mm–0.12mm for a subtle factory finish: Default slicer thickness (0.30mm) looks aggressively bumpy and can make small embossed text unreadable.",
+        "Pair with Matte PLA or Carbon-Fiber PETG: Satin and matte filaments hide the remaining micro-peaks far better than glossy silk PLA."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Machine Time vs. Human Time Tradeoff",
+      "text": "Adding 25 minutes of unattended Fuzzy Skin print time costs roughly $0.03 in US electricity and $0.30 in machine depreciation—while eliminating 25 minutes of human sanding worth $15+.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Fuzzy Skin use more filament?",
+      "a": "Negligibly—typically under 1%–2% extra filament, because the outer wall simply wobbles slightly in and out without increasing total perimeter length significantly."
+    },
+    {
+      "q": "Can I apply Fuzzy Skin to top flat surfaces too?",
+      "a": "Traditional Fuzzy Skin only affects vertical/angled outer walls. For textured top surfaces, print face-down on a textured PEI sheet or use Hilbert Curve top infill."
+    },
+    {
+      "q": "Will Fuzzy Skin make my printer shake or wear out faster?",
+      "a": "At subtle settings (0.10mm thickness, 0.30mm point distance) and normal outer-wall speeds (60–100mm/s), it causes no abnormal wear on modern belt-driven printers."
+    }
+  ]
+}

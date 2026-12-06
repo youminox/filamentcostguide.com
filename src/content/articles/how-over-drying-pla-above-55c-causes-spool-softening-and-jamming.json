@@ -1,0 +1,84 @@
+{
+  "id": 231,
+  "slug": "how-over-drying-pla-above-55c-causes-spool-softening-and-jamming",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How Over-Drying PLA Above 55C Causes Spool Softening and Jamming",
+  "metaTitle": "How Over-Drying PLA Above 55°C Causes Spool Jamming (2026)",
+  "metaDescription": "Understand PLA glass transition temperature (Tg ~55–60°C), why hot dryers fuse filament wraps together, and how to avoid ruining a $20 spool.",
+  "primaryKeyword": "over drying pla softens spool",
+  "excerpt": "Cranking a filament dryer to 65°C for PLA can weld inner wraps together and jam your extruder mid-print. Here is the safe temperature ceiling.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-over-drying-pla-above-55c-causes-spool-softening-and-jamming.webp",
+  "imageAlt": "Close-up of a warped PLA filament spool with flattened softened strands stuck together beside a digital filament dryer display",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-single-spool-filament-dryers-under-65-for-home-workshops",
+  "relatedSlugs": [
+    "best-single-spool-filament-dryers-under-65-for-home-workshops",
+    "optimal-filament-drying-temperatures-and-times-pla-petg-tpu-nylon",
+    "why-brittle-snapping-pla-inside-bowden-tubes-means-moisture-degradation"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Glass Transition Trap: Why 60°C Ruins PLA"
+    },
+    {
+      "type": "p",
+      "text": "Standard PLA has a glass transition temperature (Tg) between 55°C and 60°C (131°F–140°F). Many budget filament dryers have a bottom heating plate that runs 8°C–12°C hotter than the air sensor reads. If you set a dryer to 55°C or 60°C—or accidentally leave it on a PETG preset (65°C)—the bottom wraps resting near the heater soften, flatten under spool tension, and tack-weld to neighboring strands."
+    },
+    {
+      "type": "table",
+      "caption": "PLA Drying Temperature Risk Chart (Standard vs. Matte/Silk PLA)",
+      "headers": ["Dryer Setpoint", "Actual Bottom Heater Zone", "Risk to PLA Spool", "Recommended Action"],
+      "rows": [
+        ["45°C (113°F)", "48°C–52°C", "Zero softening risk", "Safe default for standard, silk, and matte PLA"],
+        ["50°C (122°F)", "53°C–57°C", "Low risk (rotate spool halfway)", "Max recommended for tough PLA+"],
+        ["55°C (131°F)", "58°C–64°C", "Moderate–High (ovalized filament)", "Avoid on single-plate budget dryers"],
+        ["65°C+ (149°F)", "68°C–75°C", "Severe (fused spool / ruined $20 roll)", "Never use for PLA"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Softened PLA Causes Silent Print Failures"
+    },
+    {
+      "type": "p",
+      "text": "Even if the spool doesn't fuse into a solid brick, warming PLA past 55°C under tension flattens the round 1.75mm cross-section into a 1.60mm x 1.95mm oval. When that ovalized section hits a tight PTFE Bowden tube or extruder gear idler, it wedges and triggers a mid-print jam—wasting hours of machine time and ruining a customer order."
+    },
+    {
+      "type": "callout",
+      "title": "Beware Mixed-Material Batch Drying",
+      "text": "Never load PLA and PETG into the same 2-spool or 4-spool dryer on a 65°C PETG cycle. Either dry PLA separately at 45°C–50°C, or finish your PLA batch before raising the chamber temperature.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Safe PLA Drying Rules for Workshops"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Set your dryer to 45°C for 4–6 hours for standard, matte, or silk PLA.",
+        "Use 50°C only for annealed or high-temp PLA+ blends, and verify actual chamber air temp with a $3 digital hygrometer/thermometer.",
+        "If a dryer uses a bottom hot plate without a circulation fan, rotate the spool 180 degrees after 2 hours."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I fix a PLA spool that fused together in a too-hot dryer?",
+      "a": "Usually no. Once PLA softens and welds across multiple layers, unwinding it creates kinks and flat spots that will jam your extruder. It is cheaper to recycle the spool than risk a 10-hour print failure."
+    },
+    {
+      "q": "Why do some dryer manuals say 55°C for PLA?",
+      "a": "Many manuals list 50°C–55°C assuming perfect air circulation. In real budget dryers with uneven heating elements, 55°C setpoints often spike to 62°C near the floor, which is above PLA's softening point."
+    },
+    {
+      "q": "Is 45°C actually hot enough to dry wet PLA?",
+      "a": "Yes. At 45°C with a slightly vented lid, chamber relative humidity drops below 20% RH, which safely pulls moisture out of PLA in 4 to 6 hours without softening the polymer."
+    }
+  ]
+}

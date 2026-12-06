@@ -1,0 +1,85 @@
+{
+  "id": 344,
+  "slug": "how-to-spot-cold-corners-on-large-300mm-heated-beds-with-an-ir-gun",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Spot Cold Corners on Large 300mm Heated Beds with an IR Gun",
+  "metaTitle": "Spot Cold Corners on 300mm+ Heated Beds With an IR Gun",
+  "metaDescription": "Large 300mm–350mm print beds often run 10C–18C colder at the outer corners. Learn the 5-point IR thermometer grid test to stop batch-plate warping.",
+  "primaryKeyword": "checking heated bed cold spots ir thermometer",
+  "excerpt": "Filling a 300mm build plate with 16 parts is great for batch efficiency—until the outer four parts warp off because the bed corners are 14C colder than the center.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-spot-cold-corners-on-large-300mm-heated-beds-with-an-ir-gun.webp",
+  "imageAlt": "Infrared thermometer gun pointing at the front-left corner of a 300mm textured PEI build plate with a grid of printed parts",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-infrared-thermometer-guns-for-checking-bed-and-hotend-temps",
+  "relatedSlugs": [
+    "best-infrared-thermometer-guns-for-checking-bed-and-hotend-temps",
+    "why-heated-bed-thermistors-read-5c8c-higher-than-the-top-print-surface",
+    "why-shiny-aluminum-beds-fool-ir-thermometers-use-painters-tape"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 300mm+ Build Plates Lose Heat at the Edges"
+    },
+    {
+      "type": "p",
+      "text": "On 300×300mm and 350×350mm printers, the silicone heater pad underneath rarely covers the outermost 25mm perimeter where leveling screws and bed mounts sit. Those exposed edges act like cooling fins, radiating heat into your garage or workshop. While the center thermistor happily reports 80C for PETG, the front-left and rear-right corners can sit at 62C–68C—right below PETG's adhesion sweet spot."
+    },
+    {
+      "type": "table",
+      "caption": "Sample 5-Point IR Grid Test on a 300×300mm Bed (Set to 80C, 20C Garage)",
+      "headers": ["Bed Zone", "At 4 Min (Heat-Up Done)", "At 15 Min (Heat-Soaked)", "Warping Risk (PETG)"],
+      "rows": [
+        ["Center (150, 150)", "71C", "74C", "Low (Strong adhesion)"],
+        ["Front-Left Corner (30, 30)", "56C", "63C", "High (Needs brim or +5C bed)"],
+        ["Front-Right Corner (270, 30)", "58C", "64C", "High (Garage draft side)"],
+        ["Rear-Left / Rear-Right", "60C", "66C", "Moderate"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Map Your Bed's Cold Zones in 2 Minutes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Heat the bed to 80C and wait 10 minutes",
+          "text": "Always test on a matte textured PEI sheet (or matte painter's tape if your bed is glossy/bare aluminum) so IR emissivity is accurate."
+        },
+        {
+          "name": "Take 5 readings: center plus 30mm inward from each corner",
+          "text": "Hold the IR gun 4–6 inches straight above the plate so the measurement cone stays inside the 30mm corner zone."
+        },
+        {
+          "name": "Mark your 'safe batch zone' or adjust slicer placement",
+          "text": "If corners are >12C colder than center, keep tall or sharp-cornered parts inside the inner 240mm square, or add 5mm mouse-ear brims to outer-row parts."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Adding Under-Bed Cork or Foam Insulation",
+      "text": "Sticking a $12 sheet of 5mm foil-backed silicone/fiberglass insulation under a 300mm aluminum bed cuts corner-to-center delta by 3C–5C and trims heated-bed electricity draw by roughly 15%–20%.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What temperature difference between center and corners is considered normal on a 300mm bed?",
+      "a": "A 5C–8C drop at the very corners is normal on open-frame printers. Anything over 12C–15C indicates either drafts, an undersized heater pad, or a missing under-bed insulation layer."
+    },
+    {
+      "q": "Why does the front edge of my bed warp more than the back edge?",
+      "a": "On open bed-slingers, the front edge sweeps rapidly through cool room air and sits nearest to workshop doors or AC vents."
+    },
+    {
+      "q": "Does increasing bed temp from 60C to 65C help cold corners on PLA?",
+      "a": "Yes—bumping PLA bed temp to 65C brings cold 52C corners up to ~57C without causing elephant's foot in the center, especially if you drop back to 60C after Layer 1."
+    }
+  ]
+}

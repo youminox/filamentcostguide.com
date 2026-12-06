@@ -1,0 +1,91 @@
+{
+  "id": 132,
+  "slug": "how-to-track-actual-profit-per-spool-across-20-orders",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Track Actual Profit Per Spool Across 20 Orders",
+  "metaTitle": "How to Track Actual Profit Per Spool Across 20 Orders (2026)",
+  "metaDescription": "Stop guessing if a filament spool made money. Use this 20-order spool ledger method to measure real net profit, waste rate, and ROI per 1kg roll.",
+  "primaryKeyword": "track profit per filament spool",
+  "excerpt": "Slicer estimates look great on paper, but failed prints, color purges, and shipping supplies tell the real story. Track one spool end-to-end to see your true profit.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-track-actual-profit-per-spool-across-20-orders.webp",
+  "imageAlt": "US maker scanning a QR sticker on a 1kg PLA spool next to a digital scale and a 20-order profit tracking spreadsheet",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-barcode-and-qr-inventory-scanners-for-print-farm-orders",
+  "relatedSlugs": [
+    "best-barcode-and-qr-inventory-scanners-for-print-farm-orders",
+    "how-to-build-a-reusable-3d-print-pricing-spreadsheet-in-google-sheets",
+    "profit-margin-vs-markup-in-3d-printing-why-makers-undercharge"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Per-Order Quotes Hide Spool-Level Leaks"
+    },
+    {
+      "type": "p",
+      "text": "When you quote one order at a time, it is easy to believe every 1kg spool generates $200+ in profit. In practice, a spool's real yield is eroded by three invisible leaks: failed morning prints you didn't log, test calibration cubes, and the final 35g tail that sits on a shelf forever. Tracking a single spool from fresh vacuum bag to empty cardboard core across ~20 orders exposes your exact workshop efficiency."
+    },
+    {
+      "type": "table",
+      "caption": "Real-World 20-Order Spool Ledger ($22.00 Matte Black PLA+, 1,000g Net)",
+      "headers": ["Spool Ledger Metric", "Orders 1–10", "Orders 11–20", "Full Spool Total"],
+      "rows": [
+        ["Shipped Part Weight (Weighed)", "440g", "435g", "875g (87.5% yield)"],
+        ["Supports, Purges & Failed Prints", "52g", "45g", "97g (9.7% scrap)"],
+        ["Unusable Spool Tail Remaining", "—", "28g", "28g (2.8% tail)"],
+        ["Gross Revenue Collected", "$168.00", "$164.00", "$332.00"],
+        ["Direct Costs (Spool, Power, Fees, Boxes)", "$49.50", "$48.00", "$97.50"],
+        ["Net Profit Before Shop Labor", "$118.50", "$116.00", "$234.50 ($0.268/g sold)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Set Up a 60-Second Spool ID System"
+    },
+    {
+      "type": "p",
+      "text": "You do not need expensive ERP software to track spool ROI. Assign every new roll a sequential ID (like `SP-042`) on a masking-tape label or thermal QR sticker as soon as you open it:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Log the opening gross weight",
+          "text": "Weigh the sealed-or-freshly-opened spool (filament + empty reel) and write the starting weight on the sticker."
+        },
+        {
+          "name": "Record order ID, shipped grams, and net payout",
+          "text": "Each time `SP-042` finishes a batch, log the order number, weighed part grams, and net payout after Etsy/Stripe fees in a simple Google Sheet."
+        },
+        {
+          "name": "Weigh the scrap bin at spool retirement",
+          "text": "When `SP-042` runs out, compare total shipped grams against 1,000g. Anything missing is your true scrap + purge percentage—plug that exact number into your quoting formula."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "The 85% Sellable Yield Benchmark",
+      "text": "Healthy US print farms convert 85% to 92% of each 1kg spool into paid, shipped parts. If your spool ledger shows under 80% yield, your supports, failures, or purge towers are eating your margin.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much profit should a single 1kg spool generate?",
+      "a": "For standard functional or Etsy prints, a well-priced 1kg spool typically generates $150 to $350 in gross revenue and $100 to $240 in net profit after filament, electricity, shipping supplies, and marketplace fees."
+    },
+    {
+      "q": "What should I do with 25g–40g leftover spool tails?",
+      "a": "Use tails for small calibration prints, keychain swag, filament swatches, or feed them into a filament splicer to join matching colors for non-cosmetic internal parts."
+    },
+    {
+      "q": "Is barcode scanning worth it for a 3-printer shop?",
+      "a": "Yes—if you stock 20+ spools and run repeat SKUs, a $30 USB barcode/QR scanner lets you log spool changes and order weights in two seconds without typing errors."
+    }
+  ]
+}

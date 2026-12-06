@@ -1,0 +1,83 @@
+{
+  "id": 124,
+  "slug": "how-to-calculate-etsy-offsite-ads-fee-impact-on-3d-print-margins",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Calculate Etsy Offsite Ads Fee Impact on 3D Print Margins",
+  "metaTitle": "Etsy Offsite Ads Fee Impact on 3D Print Margins (12%–15% Math)",
+  "metaDescription": "Etsy Offsite Ads take an extra 12% or 15% on attributed sales—pushing total fees to ~25%. See the exact US 3D print pricing math so you stay profitable.",
+  "primaryKeyword": "etsy offsite ads fee 3d printing margin",
+  "excerpt": "Once your Etsy shop crosses $10,000/year, Offsite Ads become mandatory at 12%. Here is how to model that extra cut without overpricing every item.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-etsy-offsite-ads-fee-impact-on-3d-print-margins.webp",
+  "imageAlt": "Etsy 3D print shop workstation with poly mailers, order receipts, and a profit margin chart on screen",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-poly-mailers-and-fragile-packaging-supplies-for-etsy-3d-shops",
+  "relatedSlugs": [
+    "best-poly-mailers-and-fragile-packaging-supplies-for-etsy-3d-shops",
+    "how-to-price-custom-3d-prints-on-etsy-after-2026-seller-fees",
+    "profit-margin-vs-markup-in-3d-printing-why-makers-undercharge"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Etsy Offsite Ads Stack on Top of Standard Fees"
+    },
+    {
+      "type": "p",
+      "text": "Etsy Offsite Ads promote your 3D prints on Google Shopping, Facebook, and Pinterest. If a shopper clicks an ad and buys from your shop within 30 days, Etsy charges an extra 15% fee (for shops under $10,000/year, optional) or 12% mandatory fee (once your shop passes $10,000 in trailing 12-month sales, capped at $100 per order)."
+    },
+    {
+      "type": "table",
+      "caption": "Margin Impact on a $32.00 Free-Shipping 3D Print ($12.50 Landed Cost + $4.90 Postage)",
+      "headers": ["Sale Source", "Total Etsy Fee % + Fixed", "Etsy Fees ($)", "Total Costs (Prod + Ship + Box)", "Net Profit ($)", "Net Margin"],
+      "rows": [
+        ["Organic Etsy Search", "9.5% + $0.45", "$3.49", "$18.65", "$9.86", "30.8%"],
+        ["Offsite Ad (12% Mandatory)", "21.5% + $0.45", "$7.33", "$18.65", "$6.02", "18.8%"],
+        ["Offsite Ad (15% Under-$10k)", "24.5% + $0.45", "$8.29", "$18.65", "$5.06", "15.8%"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Smart Way to Price for Offsite Ads: Blended Fee Rate"
+    },
+    {
+      "type": "p",
+      "text": "You do not need to raise every price by a full 12%—that would make your listings uncompetitive on organic Etsy search. Instead, check your Shop Stats to see what percentage of orders come from Offsite Ads (typically 10% to 25% of orders) and calculate a blended ad reserve:"
+    },
+    {
+      "type": "callout",
+      "title": "Blended Offsite Ads Formula",
+      "text": "Blended Ad Fee % = (% of Orders from Offsite Ads) × 12%. If 20% of your sales come from Offsite Ads, add 0.20 × 12% = 2.4% to your base Etsy fee rate (9.5% + 2.4% = 11.9% total).",
+      "tone": "tip"
+    },
+    {
+      "type": "h3",
+      "text": "Action Plan When You Cross $10,000/Year"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Audit any SKU with under 35% organic net margin—an Offsite Ad sale on a thin-margin item can drop profit to near zero.",
+        "Raise prices 5%–8% on your top-converting listings or bundle single items into 2-packs to absorb the 12% hit.",
+        "Drive repeat buyers to your own Shopify site with a thank-you card insert so reorders pay 2.9% + $0.30 instead of 21.5%."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I opt out of Etsy Offsite Ads after making $10,000?",
+      "a": "No. Once your Etsy shop reaches $10,000 USD in sales over any 365-day period, Offsite Ads participation is mandatory for the lifetime of the shop, though the fee drops from 15% to 12%."
+    },
+    {
+      "q": "Does Etsy charge the 12% Offsite Ads fee on shipping too?",
+      "a": "Yes. Just like the 6.5% transaction fee, the 12% or 15% Offsite Ads fee applies to the total order amount including shipping (excluding sales tax)."
+    },
+    {
+      "q": "Should I disable Offsite Ads if I make under $10,000/year?",
+      "a": "If your net margin before Offsite Ads is under 30%, disabling them protects you from losing money on ad-attributed sales; if your margin is 45%+, keeping them on can profitably scale volume."
+    }
+  ]
+}

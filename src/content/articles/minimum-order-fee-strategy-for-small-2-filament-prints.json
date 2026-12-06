@@ -1,0 +1,85 @@
+{
+  "id": 106,
+  "slug": "minimum-order-fee-strategy-for-small-2-filament-prints",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "Minimum Order Fee Strategy for Small $2 Filament Prints",
+  "metaTitle": "Minimum Order Fee Strategy for Small $2 Filament Prints",
+  "metaDescription": "Why quoting $4 for a $0.60 filament clip loses money—and how to set a $15–$25 minimum order fee or multi-pack strategy that US buyers accept.",
+  "primaryKeyword": "minimum order fee for 3d printing",
+  "excerpt": "A 25g bracket only uses $0.55 of filament, but it still costs 20 minutes of quoting, bed prep, and packing. Here is how to price tiny prints profitably.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/minimum-order-fee-strategy-for-small-2-filament-prints.webp",
+  "imageAlt": "Small 3D printed replacement clips and knobs arranged on a workbench beside a digital caliper and order invoice",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "how-to-quote-local-facebook-marketplace-and-craigslist-3d-print-jobs",
+    "how-to-price-3d-printed-keychains-and-small-event-swag-profitably"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Fixed Cost Behind Every 'Tiny' Print"
+    },
+    {
+      "type": "p",
+      "text": "Whether a customer orders a 15g cable clip or a 300g enclosure, your shop pays almost the exact same fixed overhead: reading the email, checking the STL manifold, loading the right spool, wiping the PEI plate, removing the part, inspecting tolerances, and packing or handing it off."
+    },
+    {
+      "type": "table",
+      "caption": "Why a $5 Quote on a 25g Print Loses Money in a US Shop",
+      "headers": ["Fixed Task", "Time Spent", "Cost @ $25/hr Shop Labor", "Cumulative Overhead"],
+      "rows": [
+        ["Messaging, STL check & slicing", "6 min", "$2.50", "$2.50"],
+        ["Filament swap & PEI bed wipe", "3 min", "$1.25", "$3.75"],
+        ["Part removal, brim cleanup & QC", "4 min", "$1.67", "$5.42"],
+        ["Bagging, label, or pickup handoff", "5 min", "$2.08", "$7.50"],
+        ["Filament (25g) + 45m machine time", "—", "$1.65", "$9.15 Real Cost"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three Minimum Order Fee Models That Actually Convert"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Flat Shop Minimum ($15–$25): Best for custom one-off STL jobs. Any print under $15 simply bills at the $15 minimum.",
+        "Setup Fee + Unit Price ($10 Setup + $3/unit): Works great when a customer asks for one clip—they immediately see that ordering 4 clips for $22 ($5.50 each) is a far better deal than 1 clip for $13.",
+        "Mandatory Multi-Pack Listings (4-Pack or 6-Pack): Essential for Etsy and e-commerce. Instead of selling one $5 bracket, sell a 4-pack for $18.99 so shipping and fixed fees stay under 20% of revenue."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "How to Explain Your Minimum Without Sounding Rude",
+      "text": "Frame it around value, not refusal: 'Our shop has a $18 minimum per print job to cover machine setup and quality checks—at that minimum, we can fit up to 4 of your clips on the same build plate for the same $18.'",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "When to Waive Your Minimum"
+    },
+    {
+      "type": "p",
+      "text": "The only time to waive a minimum order fee is for a paid B2B sample run where the client is testing tolerance before ordering 50+ units—or when you batch the tiny part onto an existing build plate already running the same material and color."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a standard minimum order fee for 3D printing services?",
+      "a": "Most US local and small-farm 3D printing services set a minimum order fee between $15 and $25 per job, while larger industrial bureaus often require $35 to $75 minimums."
+    },
+    {
+      "q": "How do I sell small $2 filament prints profitably on Etsy?",
+      "a": "Bundle them into 4-packs, 8-packs, or variety kits priced at $16–$24, or offer them as add-ons to a higher-ticket flagship product so shipping and Etsy's $0.45 fixed fees don't eat your margin."
+    },
+    {
+      "q": "Will a minimum order fee scare away customers?",
+      "a": "It filters out unprofitable $4 one-offs while encouraging serious buyers to order spare parts or multi-packs to maximize their build-plate value."
+    }
+  ]
+}

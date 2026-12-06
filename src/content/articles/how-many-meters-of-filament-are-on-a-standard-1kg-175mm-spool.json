@@ -1,0 +1,94 @@
+{
+  "id": 143,
+  "slug": "how-many-meters-of-filament-are-on-a-standard-1kg-175mm-spool",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Many Meters of Filament Are on a Standard 1kg 1.75mm Spool?",
+  "metaTitle": "How Many Meters Are on a 1kg 1.75mm Filament Spool? (2026)",
+  "metaDescription": "A standard 1kg 1.75mm PLA spool holds ~335 meters, while PETG holds ~327m and ABS holds ~395m. See the exact meter-to-gram math for quoting.",
+  "primaryKeyword": "meters of filament in 1kg spool",
+  "excerpt": "Not every 1kg spool has the same length. Density changes how many meters you actually get—and why slicing by grams beats slicing by meters.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-many-meters-of-filament-are-on-a-standard-1kg-175mm-spool.webp",
+  "imageAlt": "Close-up of a 1kg 1.75mm PLA filament spool next to digital calipers and a tape measure on a US workshop desk",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "how-to-calculate-filament-density-difference-between-pla-and-petg",
+    "how-much-does-1-gram-of-pla-filament-cost-in-2026"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact Length Formula for 1.75mm Filament"
+    },
+    {
+      "type": "p",
+      "text": "Filament is sold by **weight** (1,000 grams = 1 kg), not by length. Because different plastics have different densities, a 1kg spool of lightweight ABS gives you nearly 70 more meters of filament than a 1kg spool of denser PETG. For 1.75mm diameter filament, the cross-sectional area is `π x (0.875 mm)² = 2.405 mm²` (or `0.02405 cm²`)."
+    },
+    {
+      "type": "p",
+      "text": "Using `Length (meters) = 1,000g / (Density g/cm³ x 2.405)`, here is what you actually get on a standard 1kg 1.75mm spool:"
+    },
+    {
+      "type": "table",
+      "caption": "Meters Per 1kg Spool by Material (1.75mm Diameter)",
+      "headers": ["Filament Type", "Typical Density", "Grams / Meter", "Total Meters / 1kg", "Feet / 1kg (US)"],
+      "rows": [
+        ["PLA / PLA+", "1.24 g/cm³", "2.98 g/m", "~335 meters", "~1,100 ft"],
+        ["PETG", "1.27 g/cm³", "3.05 g/m", "~327 meters", "~1,073 ft"],
+        ["ABS", "1.04 g/cm³", "2.50 g/m", "~399 meters", "~1,309 ft"],
+        ["ASA", "1.07 g/cm³", "2.57 g/m", "~389 meters", "~1,276 ft"],
+        ["TPU (95A)", "1.21 g/cm³", "2.91 g/m", "~343 meters", "~1,125 ft"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Knowing Meters Matters for Leftover Spools"
+    },
+    {
+      "type": "p",
+      "text": "Older slicers and some printer screens report remaining usage in meters (for example, '14.2m needed'). If you look at a nearly empty spool and count 18 turns left around a 200mm-diameter core (`18 x π x 0.20m = 11.3 meters`), you know immediately it will run out mid-print—saving you from a failed job or an ugly mid-part color splice."
+    },
+    {
+      "type": "callout",
+      "title": "Quick Rule of Thumb: 3 Grams = 1 Meter of PLA",
+      "text": "For fast workshop mental math, 1 meter of 1.75mm PLA weighs almost exactly 2.98 grams (3.0g). A 30-meter print uses ~90 grams of PLA, or about $1.80 on a $20 spool.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Check Remaining Meters Without Unspooling"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weigh the partial spool on a gram scale",
+          "text": "Place the partial roll on your scale and subtract the empty spool tare weight (usually 140g–220g depending on plastic vs. cardboard)."
+        },
+        {
+          "name": "Divide net grams by ~3.0 (PLA) or ~3.05 (PETG)",
+          "text": "If 120g of PLA remains, you have roughly 40 meters of filament left—enough for small brackets or keychains, but not a 150g vase."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many meters are on a 1kg spool of 2.85mm filament?",
+      "a": "Because 2.85mm filament has 2.65x the cross-sectional area of 1.75mm, a 1kg spool of 2.85mm PLA holds only about 126 meters (roughly 7.9g per meter)."
+    },
+    {
+      "q": "Why does my slicer say 100g uses 33.5 meters?",
+      "a": "At 2.98g per meter for 1.75mm PLA, 100g / 2.98g/m = 33.55 meters—confirming your slicer's filament density is set accurately to ~1.24 g/cm³."
+    },
+    {
+      "q": "Are 1kg spools ever short on meters?",
+      "a": "Reputable brands wind 1,000g ±10g of filament. If a spool feels light, weigh the brand-new sealed roll and subtract a matching empty reel's tare weight to verify."
+    }
+  ]
+}

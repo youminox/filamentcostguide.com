@@ -1,0 +1,108 @@
+{
+  "id": 252,
+  "slug": "calibrating-cheap-digital-hygrometers-with-the-salt-test-before-trusting-them",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Calibrating Cheap Digital Hygrometers with the Salt Test Before Trusting Them",
+  "metaTitle": "How to Salt Test & Calibrate Mini Hygrometers for Dry Boxes",
+  "metaDescription": "Cheap mini hygrometers often read 5%–12% off out of the box. Learn the 75% RH saturated salt test to calibrate dry box sensors and avoid wet PETG or Nylon.",
+  "primaryKeyword": "salt test calibrate mini hygrometer",
+  "excerpt": "A $3 mini hygrometer can read 18% RH when your dry box is actually at 29%. Here is how to run a 24-hour saturated salt test and log the exact offset.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/calibrating-cheap-digital-hygrometers-with-the-salt-test-before-trusting-them.webp",
+  "imageAlt": "Four round mini digital hygrometers sealed inside a clear airtight container beside a bottle cap of damp table salt on a workshop bench",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-mini-digital-hygrometers-for-monitoring-filament-dry-boxes",
+  "relatedSlugs": [
+    "best-mini-digital-hygrometers-for-monitoring-filament-dry-boxes",
+    "best-reusable-silica-gel-desiccant-beads-for-filament-storage",
+    "best-airtight-cereal-containers-for-diy-filament-dry-boxes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Uncalibrated $3 Hygrometers Cost Print Farms Money"
+    },
+    {
+      "type": "p",
+      "text": "Bulk 6-pack or 12-pack mini digital hygrometers are the standard way to monitor DIY cereal-box dry boxes and gasketed totes. However, low-cost capacitive humidity sensors routinely ship with a +/-5% to +/-12% RH factory error—especially near the extremes below 25% RH or above 70% RH. If a sensor reads 18% RH when the air inside your PETG dry box is actually 28% RH, you will wait too long to recharge your silica gel and lose an overnight batch to stringing and weak layer adhesion."
+    },
+    {
+      "type": "table",
+      "caption": "Cost of Trusting an Off-Spec Hygrometer vs. Running a Batch Salt Test",
+      "headers": ["Scenario", "Sensor Error", "Workshop Consequence", "Estimated Cost Impact"],
+      "rows": [
+        ["Uncalibrated PA6-CF dry box", "-10% RH (reads 15%, actual 25%)", "300g failed bracket + 6 hr print time", "$28.50 material + $12.00 machine time"],
+        ["Uncalibrated PETG spool bin", "+8% RH (reads 28%, actual 20%)", "Unnecessary early desiccant baking", "$0.45/cycle electricity + 15 min labor"],
+        ["Batch salt test (12 sensors)", "Logged +/- offset per unit", "Accurate 15%–20% RH threshold alerts", "$0.10 in table salt + 10 min setup"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Physics Behind the 75% RH Saturated Salt Test"
+    },
+    {
+      "type": "p",
+      "text": "A saturated slurry of pure sodium chloride (NaCl) and water naturally stabilizes the relative humidity of a sealed, constant-temperature chamber at 75.3% RH across typical US workshop temperatures (68°F–77°F / 20°C–25°C). Because the reference point is fixed by chemistry rather than another electronic meter, you can test up to 12 mini hygrometers simultaneously in a single gasketed food container."
+    },
+    {
+      "type": "callout",
+      "title": "Use Non-Iodized Kosher or Pickling Salt",
+      "text": "Standard iodized table salt contains anti-caking agents that can slightly skew vapor pressure. Plain kosher salt or pickling salt with distilled water gives the cleanest 75% RH baseline.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Calibrating a Batch of Dry Box Sensors"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mix a damp sand-consistency salt slurry",
+          "text": "Place 2 tablespoons of salt in a bottle cap or small dish and add distilled water drop by drop until it looks like wet beach sand—never a floating pool of water."
+        },
+        {
+          "name": "Seal sensors and slurry in an airtight jar",
+          "text": "Put all your hygrometers face-up in a clear gasketed container or heavy-duty zip bag alongside the salt cap, trapping minimal extra air."
+        },
+        {
+          "name": "Wait 12 to 24 hours at stable room temperature",
+          "text": "Leave the container away from sunny windows or printer exhausts. Let the readings plateau completely for at least 12 hours (24 hours is ideal)."
+        },
+        {
+          "name": "Label each unit with its exact offset",
+          "text": "Calculate Offset = 75 - Displayed RH. If a sensor reads 69%, write '+6' on a piece of masking tape stuck to its bezel so you know to add 6% to every reading."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Handling Low-End Non-Linearity Below 20% RH"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Most cheap LCD hygrometers bottom out at 10% RH—they cannot display 8% or 5% even in bone-dry air.",
+        "If a sensor reads 10% inside a freshly charged desiccant box, treat it as 'below 15% RH' rather than an exact number.",
+        "Replace any unit that drifts more than +/-12% from 75% during the salt test or takes over 30 minutes to respond when moved to humid air."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use regular tap water for the hygrometer salt test?",
+      "a": "Tap water works in a pinch, but distilled or RO water is better because dissolved minerals in hard US tap water can shift the equilibrium humidity by 1%–2%."
+    },
+    {
+      "q": "How long do mini digital hygrometer batteries last in a dry box?",
+      "a": "Most units use LR44 or AG13 button cells that last 6 to 12 months. Keep a $6 pack of 20 spare LR44 cells in your workshop drawer so a dim screen never mimics a false low reading."
+    },
+    {
+      "q": "Why does my calibrated hygrometer jump 10% when I open the dry box?",
+      "a": "Ambient US workshop air is typically 40%–65% RH. Opening a small 4-liter cereal dry box swaps out the trapped dry air within seconds, so wait 20 minutes after resealing before checking the stabilized value."
+    }
+  ]
+}

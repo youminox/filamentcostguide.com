@@ -1,0 +1,99 @@
+{
+  "id": 141,
+  "slug": "how-much-does-1-gram-of-pla-filament-cost-in-2026",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Much Does 1 Gram of PLA Filament Cost in 2026?",
+  "metaTitle": "How Much Does 1 Gram of PLA Filament Cost in 2026? (US Math)",
+  "metaDescription": "Learn the exact cost per gram of PLA filament in 2026 ($0.014–$0.030/g), how waste and supports change the real number, and how to quote US customers.",
+  "primaryKeyword": "cost of 1 gram of pla filament",
+  "excerpt": "A 1kg spool isn't just $20 divided by 1,000 when you factor supports, purge lines, and failed prints. Here is the real per-gram math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-much-does-1-gram-of-pla-filament-cost-in-2026.webp",
+  "imageAlt": "Digital precision gram scale weighing a freshly printed gray PLA bracket beside a 1kg spool",
+  "amazonFocus": "eSUN PLA+ 1kg spool and digital gram scale",
+  "targetTransactionalSlug": "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Quick Answer: $0.014 to $0.030 Per Gram"
+    },
+    {
+      "type": "p",
+      "text": "In the US market in 2026, 1 gram of standard 1.75mm PLA filament costs between $0.014 and $0.030 raw, depending on whether you buy bulk multi-packs or specialty silk/matte spools. For a typical $20.00 1kg (1,000g) spool, the baseline formula is simple: $20.00 / 1,000g = $0.020 per gram (2 cents per gram)."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US PLA Cost-Per-Gram Reference Table (1kg = 1,000g)",
+      "headers": ["Spool Price (1kg)", "Raw Cost / Gram", "50g Part", "150g Part", "300g Part"],
+      "rows": [
+        ["$14.00 (Bulk 4-Pack)", "$0.014/g", "$0.70", "$2.10", "$4.20"],
+        ["$18.00 (Value PLA)", "$0.018/g", "$0.90", "$2.70", "$5.40"],
+        ["$22.00 (Tough PLA+)", "$0.022/g", "$1.10", "$3.30", "$6.60"],
+        ["$28.00 (Specialty Silk/Matte)", "$0.028/g", "$1.40", "$4.20", "$8.40"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Raw Spool Math Underestimates Real Filament Cost"
+    },
+    {
+      "type": "p",
+      "text": "Many new Etsy and local 3D print sellers read the slicer's model weight (say 100g) and assume they spent $2.00. In reality, you never sell 1,000 usable grams out of a 1,000g spool. Three workshop realities raise your effective cost per sellable gram:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Purge lines, skirts, brims, and tree supports: Usually add 5%–18% extra filament that goes straight into the trash bin.",
+        "Leftover spool tails: The last 25g–40g on a spool often cannot finish a medium-sized paid job without risking a color mismatch.",
+        "Failed prints and test tolerances: A 6% scrap rate across a spool means only ~940g turn into billable parts."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Effective Cost Formula for Quoting",
+      "text": "Divide your spool price by 900g instead of 1,000g when quoting fast estimates. A $20 spool becomes $0.0222/g, automatically absorbing purge lines and spool-end waste.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Exact Grams Used Per Order"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weigh the finished print AND all removed supports together",
+          "text": "Place the part, brim, and support scraps on a 0.1g digital gram scale before tossing the waste."
+        },
+        {
+          "name": "Compare scale weight against slicer estimate",
+          "text": "Record the variance (often +3% to +8%) and update your filament multiplier in our homepage 3D Print Cost Calculator."
+        },
+        {
+          "name": "Add your failure buffer and finishing labor",
+          "text": "Remember that filament is usually only 15%–30% of your total production cost—labor, electricity, and failure risk make up the rest."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many grams of PLA are in a 1kg spool?",
+      "a": "A 1kg spool contains 1,000 grams of usable filament (excluding the empty plastic or cardboard spool weight, which usually weighs 130g–240g)."
+    },
+    {
+      "q": "Does 1 gram of matte or silk PLA cost more than standard PLA?",
+      "a": "Yes. Matte and silk PLA spools typically sell for $22–$30 per kg ($0.022–$0.030/g), compared to $14–$20 per kg for standard or bulk PLA."
+    },
+    {
+      "q": "Should I charge customers per gram for 3D printing?",
+      "a": "Charging strictly per gram (like $0.10/g) underprices light, slow prints that tie up your printer for hours. Always combine filament cost with hourly machine time, electricity, and finishing labor."
+    }
+  ]
+}

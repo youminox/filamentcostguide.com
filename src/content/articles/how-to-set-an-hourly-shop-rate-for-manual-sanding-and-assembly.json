@@ -1,0 +1,77 @@
+{
+  "id": 318,
+  "slug": "how-to-set-an-hourly-shop-rate-for-manual-sanding-and-assembly",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Set an Hourly Shop Rate for Manual Sanding and Assembly",
+  "metaTitle": "How to Set an Hourly Shop Rate for 3D Print Finishing (2026)",
+  "metaDescription": "Calculate a profitable US hourly labor rate for sanding, support cleanup, heat-set inserts, and assembly—covering taxes, overhead, and real examples.",
+  "primaryKeyword": "hourly labor rate for 3d print finishing",
+  "excerpt": "Paying yourself $15/hour to sand 3D prints means you lose money after self-employment tax and shop overhead. Here is the 2026 US shop-rate formula.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-set-an-hourly-shop-rate-for-manual-sanding-and-assembly.webp",
+  "imageAlt": "US print shop workbench with a digital stopwatch, notebook of labor quotes, sandpaper blocks, and an assembled enclosure with brass inserts",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+  "relatedSlugs": [
+    "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+    "how-to-estimate-finishing-labor-minutes-accurately-before-quoting",
+    "how-to-price-fully-painted-vs-raw-unfinished-3d-printed-commissions"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Your Take-Home Wage Is Not Your Shop Rate"
+    },
+    {
+      "type": "p",
+      "text": "A common mistake among new US print-on-demand sellers is picking a target personal wage—say $22/hour—and billing customers $22/hour for sanding, gluing, and heat-set insert assembly. Once you subtract 15.3% US self-employment tax, Etsy/Stripe payment fees (6.5%–9.5%), unbilled admin time (messaging clients, packing boxes), and workshop rent/utilities, a $22/hour billed rate leaves you taking home roughly $11–$13/hour."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US 3D Print Finishing Shop Rate Tiers",
+      "headers": ["Finishing Skill / Task Tier", "Recommended Billed Shop Rate", "Per-Minute Rate", "Typical Tasks"],
+      "rows": [
+        ["Basic Cleanup & Assembly", "$28 – $35 / hr", "$0.47 – $0.58 / min", "Brim deburring, tree support removal, snap-fit assembly"],
+        ["Mechanical & Hardware Prep", "$35 – $45 / hr", "$0.58 – $0.75 / min", "Brass heat-set inserts, needle filing, epoxy bonding"],
+        ["Skilled Cosplay Sanding & Priming", "$40 – $55 / hr", "$0.67 – $0.92 / min", "Spot puttying seams, multi-grit wet sanding, filler primer"],
+        ["Custom Airbrush & Weathering", "$50 – $75 / hr", "$0.83 – $1.25 / min", "Multi-stage masking, metallic/chrome, collector painting"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 4-Step Shop Rate Formula"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Set your target net take-home pay (e.g., $25/hour for general bench work, $35/hour for skilled painting).",
+        "Multiply by 1.30 to cover US self-employment taxes and marketplace/payment processing fees ($25 x 1.30 = $32.50).",
+        "Add your hourly shop overhead ($4–$8/hour for garage/studio lighting, HVAC, respirator filters, and tool replacement).",
+        "Round to a clean per-minute rate (e.g., $36/hr = $0.60/minute) so you can multiply timed bench minutes directly inside your quoting spreadsheet."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Always Add a Minimum Bench Fee",
+      "text": "Even if a custom bracket only takes 4 minutes to deburr and press two M3 inserts, stopping what you're doing to set up tools has a switching cost. Set a $5.00 minimum finishing/assembly fee on custom jobs.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I show the hourly labor rate as a separate line item on customer quotes?",
+      "a": "For B2B engineering clients, yes—itemizing 'Post-processing & hardware installation: 0.5 hrs @ $45/hr' builds trust. For Etsy or consumer cosplay buyers, bake the labor into flat tier prices ('Raw' vs. 'Primed' vs. 'Painted')."
+    },
+    {
+      "q": "How do I know how many minutes a new part will take to finish?",
+      "a": "Time yourself with a phone stopwatch on your first 5 jobs of different sizes and log the actual minutes; most makers underestimate sanding time by 35%–50% before they start timing."
+    },
+    {
+      "q": "Does charging $40/hour price me out of the market?",
+      "a": "For low-margin commodity trinkets, yes—those should be designed for zero manual finishing. For custom commissions and functional assemblies, $35–$50/hour is standard across US shops."
+    }
+  ]
+}

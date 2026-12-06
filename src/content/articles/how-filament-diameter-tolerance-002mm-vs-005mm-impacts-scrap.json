@@ -1,0 +1,76 @@
+{
+  "id": 149,
+  "slug": "how-filament-diameter-tolerance-002mm-vs-005mm-impacts-scrap",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Filament Diameter Tolerance (±0.02mm vs ±0.05mm) Impacts Scrap",
+  "metaTitle": "Filament Diameter Tolerance (±0.02mm vs ±0.05mm) & Scrap (2026)",
+  "metaDescription": "See the cross-sectional volume math showing why ±0.05mm filament swings flow rate by ±5.8%, causing ugly Z-banding, blobs, and rejected B2B parts.",
+  "primaryKeyword": "filament diameter tolerance impact",
+  "excerpt": "A ±0.05mm diameter swing sounds tiny, but squared radius math turns it into a nearly 12% flow-rate swing—ruining tight snap-fits and smooth walls.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-filament-diameter-tolerance-002mm-vs-005mm-impacts-scrap.webp",
+  "imageAlt": "Stainless digital calipers measuring 1.75mm PLA filament diameter beside two 3D printed test cylinders showing smooth vs banded walls",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison",
+  "relatedSlugs": [
+    "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison",
+    "why-cheap-11-filament-spools-often-cost-more-after-jammed-prints",
+    "best-carbon-fiber-petg-filaments-for-rigid-b2b-prototypes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Area-Squared Math Behind Diameter Swings"
+    },
+    {
+      "type": "p",
+      "text": "Your 3D printer's extruder pushes filament by linear millimeter, assuming the strand is an exact 1.75mm circle. Because cross-sectional area scales with the **square of the radius** (`A = πr²`), even a tiny 0.05mm diameter error creates a massive percentage change in melted plastic pushed out of the nozzle."
+    },
+    {
+      "type": "table",
+      "caption": "Flow Rate Variance by Filament Diameter Tolerance (Nominal 1.75mm = 2.405 mm²)",
+      "headers": ["Diameter Spec", "Min / Max Diameter", "Area Swing (mm²)", "Extrusion Flow Error", "Visual & Fit Impact"],
+      "rows": [
+        ["±0.02mm (Premium Farm Spec)", "1.73mm – 1.77mm", "2.351 – 2.461", "±2.3% (4.6% total band)", "Invisible on walls; reliable snap-fits"],
+        ["±0.03mm (Standard Good)", "1.72mm – 1.78mm", "2.324 – 2.488", "±3.4% (6.8% total band)", "Acceptable for general Etsy & decor"],
+        ["±0.05mm (Budget / Unchecked)", "1.70mm – 1.80mm", "2.270 – 2.545", "±5.8% (11.4% total band)", "Z-banding, blobs, jammed tolerances"],
+        ["±0.10mm (Defective Batch)", "1.65mm – 1.85mm", "2.138 – 2.688", "±11.4% (22.8% total band)", "Under-extrusion gaps or extruder jams"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Flow Swings Cause Customer Rejections"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Snap-Fit & Bearing Press Failures: A +5.8% over-extruded section swells outer perimeters by 0.08mm–0.12mm, making M3 nut pockets or snap tabs too tight to assemble.",
+        "Horizontal Layer Banding: When filament oscillates between 1.71mm and 1.79mm every few meters, flat walls show uneven glossy/matte stripes that look like Z-wobble.",
+        "Extruder Grinding: Sudden 1.83mm+ lumps bind inside tight Capricorn 1.9mm ID Bowden tubes, stripping the filament and causing a silent air-print."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "30-Second Incoming Spool QC Check",
+      "text": "When opening a new brand for B2B parts, snip 1 meter off the roll and measure diameter at 4 spots (rotating 90° each time to check ovality). If it swings outside 1.72mm–1.78mm, demote that roll to draft prototypes.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is ovality in 3D filament and why does it matter?",
+      "a": "Ovality is when a filament is squished into an ellipse (say 1.71mm wide by 1.79mm tall) instead of a round circle. Even if the average is 1.75mm, oval filament binds in Bowden tubes and feeds inconsistently through extruder gears."
+    },
+    {
+      "q": "Is ±0.02mm worth paying extra for on decorative prints?",
+      "a": "For matte planters or tabletop terrain, ±0.03mm is plenty. Save strict ±0.02mm tolerances for smooth glossy walls, multi-part assemblies, and B2B mechanical tolerances."
+    },
+    {
+      "q": "Can I calibrate my slicer's flow rate to fix ±0.05mm filament?",
+      "a": "No—slicer flow calibration fixes a consistent offset (like a spool averaging 1.71mm), but it cannot compensate for a spool that swings randomly between 1.70mm and 1.80mm mid-print."
+    }
+  ]
+}

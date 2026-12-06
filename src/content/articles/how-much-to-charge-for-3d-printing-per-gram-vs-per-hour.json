@@ -1,0 +1,95 @@
+{
+  "id": 102,
+  "slug": "how-much-to-charge-for-3d-printing-per-gram-vs-per-hour",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How Much to Charge for 3D Printing Per Gram vs Per Hour",
+  "metaTitle": "How Much to Charge for 3D Printing: Per Gram vs Per Hour",
+  "metaDescription": "Compare per-gram ($0.10–$0.35/g) vs per-hour ($2.50–$6.00/hr) 3D printing pricing models with real US shop math and a hybrid quoting formula.",
+  "primaryKeyword": "charge for 3d printing per gram vs per hour",
+  "excerpt": "Per-gram pricing overcharges heavy draft parts and undercharges slow, intricate prints. Here is when each model works—and why a hybrid rate wins.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-much-to-charge-for-3d-printing-per-gram-vs-per-hour.webp",
+  "imageAlt": "Two 3D printed parts side by side on a digital scale and beside a digital stopwatch on a US workshop bench",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "why-charging-3x-filament-cost-fails-on-long-12-hour-prints",
+    "hourly-printer-rate-benchmarks-across-us-3d-printing-services"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Per-Gram and Per-Hour Pricing Give Wildly Different Quotes"
+    },
+    {
+      "type": "p",
+      "text": "New 3D printing services often pick a single simple rule—like $0.15 per gram or $3.00 per hour—and stick with it for every customer. The problem is that filament weight and machine time rarely scale together. A thick, low-detail organizer printed with a 0.6mm nozzle burns 220g in 3 hours, while a detailed 0.12mm tabletop terrain piece uses only 65g over 9 hours."
+    },
+    {
+      "type": "table",
+      "caption": "Side-by-Side Quote Comparison: Per-Gram vs Per-Hour vs Hybrid",
+      "headers": ["Test Print", "Weight & Time", "Per-Gram ($0.18/g)", "Per-Hour ($3.50/hr)", "Hybrid ($0.06/g + $2.50/hr)"],
+      "rows": [
+        ["Heavy Gridfinity Bin (0.6mm nozzle)", "220g / 3.0 hrs", "$39.60", "$10.50", "$20.70"],
+        ["Detailed Lithophane (0.12mm layers)", "65g / 9.0 hrs", "$11.70", "$31.50", "$26.40"],
+        ["Standard PETG Bracket (0.20mm)", "95g / 4.0 hrs", "$17.10", "$14.00", "$15.70"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Per-Gram Pricing Makes Sense (and When It Fails)"
+    },
+    {
+      "type": "p",
+      "text": "Pure per-gram pricing ($0.12–$0.35/g for PLA/PETG) works best when you sell standardized, high-speed parts using a single nozzle size and layer height. Customers intuitively understand weight-based pricing when comparing two sizes of the same product."
+    },
+    {
+      "type": "callout",
+      "title": "The Slow-Print Trap",
+      "text": "At $0.18/g, a 65g fine-detail print quotes at just $11.70 for 9 hours of bed occupancy—only $1.30/hr before filament, electricity, and labor. You would lose money compared to running a 3-hour bracket job.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "The Hybrid Formula Used by Profitable US Print Farms"
+    },
+    {
+      "type": "p",
+      "text": "Instead of choosing one metric, combine a material multiplier with an hourly machine rate plus a flat setup fee. That way, heavy parts pay for their filament and light, slow parts pay for their bed time."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Material Charge: Slicer grams × ($0.05 to $0.08/g for PLA/PETG, or $0.12+/g for CF-Nylon/ASA).",
+        "Machine Time Charge: Slicer hours × $2.25 to $4.50/hr depending on printer class and failure risk.",
+        "Setup & Labor Fee: $5.00 to $12.00 flat per job for slicing, bed prep, support removal, and QC."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Quick Rule of Thumb for Local Quotes"
+    },
+    {
+      "type": "p",
+      "text": "For fast local walk-in quotes, $0.06/g + $2.75/hr + $6.00 setup fee lands within 10% of full cost-plus-margin math on most PLA and PETG jobs—and protects you from both heavy-draft underpricing and slow-detail losses."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average price per gram for 3D printing in the US?",
+      "a": "US hobby and local print services typically charge $0.12 to $0.30 per gram for standard PLA/PETG when using pure weight pricing, or $0.05 to $0.08 per gram when paired with an hourly machine fee."
+    },
+    {
+      "q": "How much should I charge per hour for a 3D printer?",
+      "a": "Most small US print farms charge $2.00 to $5.00 per print hour for standard desktop FDM machines, and $6.00 to $12.00 per hour for engineering materials like polycarbonate or carbon-fiber nylon."
+    },
+    {
+      "q": "Should I show the customer my per-gram and per-hour breakdown?",
+      "a": "Usually no. Present a clean unit price and lead time. Itemizing $0.06/g invites customers to haggle over infill percentages instead of valuing the finished part."
+    }
+  ]
+}

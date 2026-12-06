@@ -1,0 +1,98 @@
+{
+  "id": 358,
+  "slug": "how-to-log-spool-consumption-per-project-using-a-kitchen-gram-scale",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Log Spool Consumption Per Project Using a Kitchen Gram Scale",
+  "metaTitle": "How to Log Spool Consumption Per Project With a Gram Scale",
+  "metaDescription": "Stop guessing how much filament is left on partial spools. Use a simple before-and-after kitchen gram scale log to track true job cost and avoid mid-print runouts.",
+  "primaryKeyword": "logging spool weight per 3d print job",
+  "excerpt": "Slicer estimates miss purge towers, failed restarts, and moisture loss. Logging gross spool weight before and after each job gives you exact material costing.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-log-spool-consumption-per-project-using-a-kitchen-gram-scale.webp",
+  "imageAlt": "Stainless steel kitchen gram scale weighing a partially used black filament spool beside a printed spool log sticker and marker",
+  "amazonProductFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+  "relatedSlugs": [
+    "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+    "how-to-weigh-remaining-filament-on-a-partial-spool-accurately",
+    "why-slicer-gram-estimates-differ-by-512-from-actual-scale-weight"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Gross Spool Logging Beats Reading Slicer Estimates"
+    },
+    {
+      "type": "p",
+      "text": "If your slicer says a client bracket uses 142g, you might assume you spent $2.84 on a $20/kg spool. Yet after two purge lines, a 6mm brim, one aborted first layer, and a 3g purge poop, your spool actually lost 164g ($3.28)—a 15.5% hidden cost."
+    },
+    {
+      "type": "p",
+      "text": "Weighing the entire spool on a 5kg-capacity digital kitchen gram scale before and after the project captures every single gram that left the reel. It also tells you the exact net filament remaining so you never start a 320g overnight job on a spool with only 285g left."
+    },
+    {
+      "type": "h2",
+      "text": "Sample Spool Consumption Log Sheet (1kg Matte Black PLA)"
+    },
+    {
+      "type": "table",
+      "caption": "Project-by-Project Spool Log (Empty Spool Tare = 195g, $22.00/kg = $0.022/g)",
+      "headers": ["Job / Order ID", "Start Gross Weight", "End Gross Weight", "Actual Grams Used", "Slicer Est.", "True Material Cost"],
+      "rows": [
+        ["New Spool Baseline", "1,195g", "—", "0g (1,000g net)", "—", "$0.00"],
+        ["Etsy #1042 (4x Brackets)", "1,195g", "1,012g", "183g", "168g", "$4.03"],
+        ["Etsy #1049 (Desk Tray)", "1,012g", "754g", "258g", "241g", "$5.68"],
+        ["B2B Sample (1x Reprint)", "754g", "609g", "145g", "95g", "$3.19"],
+        ["Remaining Usable Filament", "609g gross", "—", "414g net left", "—", "$9.11 value"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Write the Empty Spool Tare Weight on the Rim",
+      "text": "Plastic and cardboard spool cores vary wildly by brand—from 135g to 245g. Weigh an empty spool of each brand you stock and write 'TARE: 195g' in silver Sharpie on the side of every fresh reel so you can calculate net remaining grams in two seconds.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Daily Spool Logging Habit"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Zero the scale on a flat, vibration-free bench",
+          "text": "Never weigh spools on the same table as an active printer—stepper vibrations throw off 1g readings."
+        },
+        {
+          "name": "Log Start and End Gross Weight on a painter's tape label",
+          "text": "Stick a strip of blue painter's tape on the spool flange and jot down the post-print weight every time you unload."
+        },
+        {
+          "name": "Calculate your shop's Waste Multiplier",
+          "text": "After 5 jobs, divide total Actual Grams Used by total Slicer Est. Grams (typically 1.06 to 1.14) and enter that multiplier into your quoting sheet."
+        },
+        {
+          "name": "Retire spools under 60g to the test-print bin",
+          "text": "Use sub-60g tails for calibration cubes, Go/No-Go gauges, or small Gridfinity clips instead of risking mid-print runouts on paid orders."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What scale capacity and resolution do I need for weighing 1kg spools?",
+      "a": "Choose a digital kitchen or postal gram scale with at least a 3kg–5kg capacity (to handle full spools plus packaging) and 0.1g or 1g resolution."
+    },
+    {
+      "q": "Can filament moisture skew my spool weight log?",
+      "a": "Slightly—a saturated 1kg spool of PETG or Nylon can absorb 3g–10g of water. Always weigh spools after drying if you track engineering filaments."
+    },
+    {
+      "q": "Why not just use my printer's built-in filament odometer?",
+      "a": "Firmware odometers track commanded E-steps, not actual weight, and often reset on power loss or skip manual purges and failed cold pulls."
+    }
+  ]
+}

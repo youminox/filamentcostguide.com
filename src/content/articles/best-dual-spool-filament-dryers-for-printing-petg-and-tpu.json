@@ -1,0 +1,137 @@
+{
+  "id": 45,
+  "slug": "best-dual-spool-filament-dryers-for-printing-petg-and-tpu",
+  "cluster": "filament-dryers-and-storage",
+  "type": "transactional",
+  "title": "Best Dual-Spool Filament Dryers for Printing PETG and TPU",
+  "metaTitle": "Best Dual-Spool Filament Dryers for PETG & TPU (2026)",
+  "metaDescription": "Stop PETG stringing and TPU bubbling with the best 2-spool filament dryers. Compare fan circulation, 65C-70C stability, and dual-feed setups.",
+  "primaryKeyword": "best dual spool filament dryer",
+  "excerpt": "Dry two spools at once—or fit a single 2kg/3kg bulk roll—and feed PETG and TPU straight from a heated chamber.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/best-dual-spool-filament-dryers-for-printing-petg-and-tpu.webp",
+  "imageAlt": "Dual-spool filament dryer loaded with black PETG and clear TPU spools",
+  "amazonFocus": "FIXDRY and Eibos Cyclopes 2-spool dryers",
+  "targetTransactionalSlug": "best-dual-spool-filament-dryers-for-printing-petg-and-tpu",
+  "relatedSlugs": [
+    "sunlu-s2-vs-fixdry-nt1-which-filament-dryer-pays-off-faster",
+    "best-4-spool-filament-dryers-for-small-print-farms",
+    "how-wet-filament-ruins-margins-stringing-blobs-and-brittle-snap"
+  ],
+  "transactionalPicks": [
+    {
+      "name": "FIXDRY Dual-Spool Filament Dryer Box",
+      "badge": "Best Overall Dual-Spool Dryer",
+      "bestFor": "Printing PETG + TPU side-by-side or drying 2kg/3kg bulk spools",
+      "priceTier": "$$ (~$70–$90)",
+      "specs": "2x 1kg capacity · Active fan · 70C max · Dual PTFE feed ports",
+      "pros": [
+        "Even fan-forced 65C heat dries both PETG and TPU thoroughly",
+        "Removable divider accommodates 2kg and 3kg master spools",
+        "Low-friction rollers handle flexible 95A TPU without stretching"
+      ],
+      "cons": [
+        "Check PTFE path angle on soft 85A TPU so extruder doesn't tug hard",
+        "Digital timer maxes out cleanly—set a reminder for 12-hour Nylon soaks"
+      ],
+      "costImpactNote": "At ~$80, cutting TPU/PETG stringing cleanup by 80% saves hours of heat-gunning and knife trimming on client batches.",
+      "amazonKey": "FIXDRY_NT1_DRYER"
+    },
+    {
+      "name": "OVERTURE PETG 1.75mm Filament (1kg Spool)",
+      "badge": "Best Functional PETG Pairing",
+      "bestFor": "Clean, low-blob mechanical brackets straight out of a dual dryer",
+      "priceTier": "$$ (~$18–$22/kg)",
+      "specs": "1.75mm ±0.03mm · 230–250C · ~80C heat deflection",
+      "pros": [
+        "Prints noticeably glossier and stronger after a 5-hour 65C dry",
+        "Consistent diameter keeps tolerances tight on interlocking parts",
+        "Reliable US restock availability"
+      ],
+      "cons": [
+        "Strings heavily if printed straight from humid air without drying",
+        "Needs textured PEI or glue stick release"
+      ],
+      "costImpactNote": "Drying OVERTURE PETG at 65C turns a 10% stringing-reject rate into near-zero scrap.",
+      "amazonKey": "OVERTURE_PETG"
+    },
+    {
+      "name": "SUNLU FilaDryer S4 (4-Spool Upgrade)",
+      "badge": "Best If Scaling to 3+ Printers",
+      "bestFor": "Workshops that outgrow 2-spool capacity quickly",
+      "priceTier": "$$$ (~$120–$140)",
+      "specs": "4x 1kg capacity · 330W · Auto-RH mode",
+      "pros": [
+        "Doubles capacity for only ~$45–$50 more than a dual-spool unit",
+        "Auto-humidity mode keeps spools dry between weekend orders",
+        "8 PTFE ports for multi-printer routing"
+      ],
+      "cons": [
+        "Cannot fit 2kg/3kg wide spools due to fixed dividers",
+        "Takes up more shelf width"
+      ],
+      "costImpactNote": "If you run 4-color prints or 3+ printers, the S4 is more cost-effective per spool than buying two dual-bay dryers.",
+      "amazonKey": "SUNLU_S4_DRYER"
+    }
+  ],
+  "buyersGuidePoints": [
+    "TPU (especially 85A–95A) absorbs moisture fast enough to bubble mid-print on humid days—feed TPU directly from a running 55C dual dryer via PTFE.",
+    "Make sure your dual dryer uses ball-bearing rollers; soft TPU stretches and under-extrudes if a cardboard spool drags on bare plastic.",
+    "Never dry PETG (65C) and PLA (45C) in the same dual-bay chamber at 65C—pair PETG with TPU (both safe at 55C–60C) instead."
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why PETG and TPU Demand Active Fan-Forced Drying"
+    },
+    {
+      "type": "p",
+      "text": "Unlike PLA, which mostly gets brittle when wet, PETG and TPU turn into a stringy, popping mess the moment humidity creeps in. Water trapped inside the polymer flashes into steam at 230C–250C, creating micro-voids that weaken layer adhesion and leave hairy zits all over your client's parts. A dual-spool dryer with an internal fan clears that moisture evenly."
+    },
+    {
+      "type": "table",
+      "caption": "Safe Shared-Chamber Settings for Dual-Spool Dryers",
+      "headers": ["Spool Pair in Dual Dryer", "Safe Shared Temp", "Recommended Time", "Notes"],
+      "rows": [
+        ["PETG + PETG", "65C", "5–6 hrs", "Ideal for dual-printer PETG runs"],
+        ["PETG + TPU (95A)", "55C–60C", "6–8 hrs", "Both tolerate 58C safely without softening"],
+        ["TPU + PLA", "45C–50C", "6–8 hrs", "Safe for PLA, slower dry for TPU"],
+        ["PETG + PLA", "Do Not Mix at 65C", "—", "65C will fuse PLA coils on the spool"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Feeding Soft TPU From a Dual Dryer Without Under-Extrusion"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Keep the PTFE guide tube as short and straight as possible—long, curvy Bowden paths create drag that stretches flexible TPU.",
+        "If feeding 85A ultra-soft TPU, route it from the top exit port straight down to a direct-drive extruder.",
+        "Tuck a small rechargeable desiccant pack inside the dryer base to drop RH below 15% faster."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Workshop Rule: Dry Before First Print, Not After Stringing Starts",
+      "text": "If you wait until you see blobs on layer 15, you have already lost filament and machine time. Make a 4-hour 60C pre-dry standard operating procedure for every fresh PETG or TPU spool.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I dry two different materials at the same time in a dual-spool dryer?",
+      "a": "Only if you set the temperature to the lower material's safe limit. PETG and TPU share a sweet spot around 55C–60C, but never run 65C with PLA inside."
+    },
+    {
+      "q": "Do dual-spool dryers fit 2kg or 3kg spools?",
+      "a": "Many dual-bay dryers (like the FIXDRY) have a removable center divider or wide chamber specifically designed to hold one 2kg or 3kg master spool."
+    },
+    {
+      "q": "How do I know when TPU is dry enough to print?",
+      "a": "Look for chamber humidity below 20% RH after at least 6 hours at 55C–60C, and run a quick 10-minute retraction tower—zero popping sounds at the nozzle means it is ready."
+    }
+  ]
+}

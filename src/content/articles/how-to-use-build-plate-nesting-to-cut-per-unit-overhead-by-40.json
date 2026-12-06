@@ -1,0 +1,84 @@
+{
+  "id": 138,
+  "slug": "how-to-use-build-plate-nesting-to-cut-per-unit-overhead-by-40",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Use Build Plate Nesting to Cut Per-Unit Overhead by 40%",
+  "metaTitle": "Use Build Plate Nesting to Cut 3D Print Overhead 40% (2026)",
+  "metaDescription": "See how packing 12 to 20 parts onto one build plate slashes heat-up energy, purge waste, and active plate-swap labor per unit by 40%+.",
+  "primaryKeyword": "build plate nesting cost reduction",
+  "excerpt": "Printing one bracket per plate wastes 6 minutes of heat-up, bed leveling, and human swap time on every unit. Nesting a full plate crushes per-unit overhead.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-use-build-plate-nesting-to-cut-per-unit-overhead-by-40.webp",
+  "imageAlt": "256x256mm 3D printer build plate tightly nested with 16 identical black PETG mounting clips beside labeled organizer bins",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-heavy-duty-parts-organizer-bins-for-batch-3d-print-orders",
+  "relatedSlugs": [
+    "best-heavy-duty-parts-organizer-bins-for-batch-3d-print-orders",
+    "bulk-discount-tiers-how-to-price-10-50-and-100-unit-print-batches",
+    "why-overnight-unattended-printing-lowers-your-effective-labor-cost"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Where Single-Part Printing Burns Hidden Money"
+    },
+    {
+      "type": "p",
+      "text": "Every time you start a print job on a modern CoreXY or bedslinger printer, the machine spends 4 to 7 minutes heating the bed, running auto-bed-leveling, wiping the nozzle, and laying a purge line—while pulling peak wattage (350W–1,000W on AC beds). On top of that, you spend 4 minutes walking to the printer, flexing the PEI sheet, and queuing the next job."
+    },
+    {
+      "type": "p",
+      "text": "When you print 1 unit per plate, 100% of that startup overhead hits a single part. When you nest 16 parts onto one 256×256mm build plate, that same startup energy and human touch is divided by 16."
+    },
+    {
+      "type": "table",
+      "caption": "1-Per-Plate vs. 16-Part Nested Build Plate (32g PETG Cable Clip)",
+      "headers": ["Cost / Time Metric", "1 Part Per Plate (x16 Runs)", "16 Parts Nested (1 Run)", "Per-Unit Savings"],
+      "rows": [
+        ["Heat-Up, Leveling & Purge Time", "6 min x 16 = 96 min", "6 min total (0.38 min/unit)", "93.7% less prep time"],
+        ["Purge Line & Skirt Waste", "1.8g x 16 = 28.8g", "2.2g total (0.14g/unit)", "92.3% less waste"],
+        ["Active Operator Touch Labor (@ $30/hr)", "4 min x 16 = 64 min ($32.00)", "6 min total ($3.00)", "90.6% lower labor ($1.81 saved/ea)"],
+        ["Total Non-Filament Overhead / Unit", "$2.35 / part", "$0.42 / part", "82% overhead cut (40%+ total cost drop)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The One Rule to Prevent 'All-Eggs-in-One-Basket' Plate Failures"
+    },
+    {
+      "type": "p",
+      "text": "Packing 20 parts onto one plate has one risk: if part #7 detaches at hour 4 and drags spaghetti across the bed, all 20 parts can be ruined. Use these three safeguards to keep nested batches safe:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use 'Exclude Object' in Klipper, OctoPrint, or Bambu Studio so you can cancel one failing part mid-print without aborting the other 15.",
+        "Leave 4mm–6mm spacing between parts (or enable 'Print by Object' for small batches) so minor stringing doesn't bridge parts together.",
+        "Wash the PEI plate with Dawn dish soap and warm water before any 8-hour+ nested batch."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Combine Nesting With Bulk Tier Discounts",
+      "text": "Nesting is the mathematical reason you can offer a 15%–25% discount on 25-unit and 50-unit orders while actually making *more* profit per hour than on single-unit orders.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does build plate nesting reduce actual print time per part?",
+      "a": "Layer-by-layer printing time stays similar, but eliminating 15 separate heat-ups, bed meshes, and nozzle purges saves 60–90 minutes of total machine time on a 16-part batch—plus fewer travel moves when parts are packed tightly."
+    },
+    {
+      "q": "Should I use 'Print by Layer' or 'Print by Object' when nesting?",
+      "a": "Use 'Print by Layer' for maximum plate density (12–30 parts). Use 'Print by Object' when printing 3–5 tall parts that have a higher detachment risk, since each part finishes before the next begins."
+    },
+    {
+      "q": "How do I organize 50 nested parts once they come off the plate?",
+      "a": "Drop completed batches straight into labeled heavy-duty parts organizer bins by SKU and color so packing orders takes seconds."
+    }
+  ]
+}

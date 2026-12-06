@@ -1,0 +1,92 @@
+{
+  "id": 303,
+  "slug": "how-to-price-fully-painted-vs-raw-unfinished-3d-printed-commissions",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Price Fully Painted vs Raw Unfinished 3D Printed Commissions",
+  "metaTitle": "Pricing Painted vs Raw 3D Printed Commissions (2026 US Guide)",
+  "metaDescription": "Stop losing money on custom painted 3D prints. Compare raw vs primed vs fully painted US commission pricing formulas, labor multipliers, and margin math.",
+  "primaryKeyword": "pricing painted vs raw 3d prints",
+  "excerpt": "A raw 3D printed prop might sell for $65, while a fully sanded and airbrushed version takes 5 hours of bench labor. Here is how to tier your quotes.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-fully-painted-vs-raw-unfinished-3d-printed-commissions.webp",
+  "imageAlt": "Side-by-side comparison on a US workshop table showing a raw gray PLA prop next to a fully airbrushed and clear-coated commission piece",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-acrylic-paint-sets-and-airbrushes-for-custom-print-orders",
+  "relatedSlugs": [
+    "best-acrylic-paint-sets-and-airbrushes-for-custom-print-orders",
+    "how-to-set-an-hourly-shop-rate-for-manual-sanding-and-assembly",
+    "how-to-price-chrome-or-metallic-paint-finishes-on-cosplay-commissions"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Pricing Trap: Machine Time Is Cheap, Bench Labor Is Not"
+    },
+    {
+      "type": "p",
+      "text": "When US print-on-demand shops quote custom props, tabletop terrain, or display busts, the printer does 90% of the work unattended—yet sanding, priming, masking, and painting require 100% active human attention. If you price a painted commission at just 1.5x your raw print price, you often end up earning under $8/hour once sandpaper, primer, acrylics, and clear coat are deducted."
+    },
+    {
+      "type": "table",
+      "caption": "Example US Commission Tier Breakdown: 450g Cosplay Blaster (18h Print)",
+      "headers": ["Finish Tier", "Material + Consumables", "Active Bench Labor", "Labor Rate ($38/hr)", "Recommended Retail Quote"],
+      "rows": [
+        ["Raw (Supports Removed Only)", "$11.20 (PLA+ + elec.)", "20 min", "$12.67", "$65 – $75"],
+        ["Assembled & Primed (400 Grit)", "$19.50 (+glue, putty, primer)", "2.5 hrs", "$95.00", "$165 – $185"],
+        ["Standard Painted & Sealed", "$28.00 (+acrylics, clear coat)", "4.5 hrs", "$171.00", "$275 – $310"],
+        ["Collector Weathering / Metallic", "$36.00 (+2K clear, washes)", "6.5 hrs", "$247.00", "$395 – $440"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 3-Part Formula for Painted 3D Print Quotes"
+    },
+    {
+      "type": "p",
+      "text": "Instead of guessing a flat multiplier, build every painted quote from three distinct cost buckets so your margin stays healthy whether the part is tiny and intricate or huge and boxy:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Base Raw Print Price: Filament (with 12% waste) + electricity + machine hourly rate + raw profit margin.",
+        "Finishing Consumables Flat Fee: Charge $8–$15 for small props or $20–$35 for helmets/armor to cover sandpaper sheets, nitrile gloves, masking tape, filler primer, airbrush thinner, and clear coat.",
+        "Active Bench Time x Shop Rate: Track actual sanding, masking, and painting minutes with a shop timer. Multiply by $30–$45/hour depending on your local US market and skill level."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Offer a 'DIY Primed' Middle Tier",
+      "text": "Many US buyers want to paint their own props but hate sanding layer lines. Offering a 'Glued, Filled & Primed' tier at roughly 2.2x–2.5x your raw print price captures high-margin bench work without tying up your airbrush booth.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "How to Present Raw vs. Painted Options Without Sticker Shock"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Show macro photos of raw layer lines next to finished samples so buyers see exactly what the extra hours buy.",
+        "State lead times separately: 3–5 business days for raw prints vs. 2–3 weeks for painted commissions (accounting for primer and clear-coat cure windows).",
+        "Require a 50% non-refundable deposit on custom color schemes before you open a paint bottle."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a fair multiplier for a fully painted 3D print compared to raw?",
+      "a": "For typical cosplay props and display pieces, fully painted commissions usually land between 3.5x and 5x the raw print price, depending on how many masked colors and weathering passes the client requests."
+    },
+    {
+      "q": "Should I include drying and curing wait times in my labor hours?",
+      "a": "No—only bill active hands-on minutes (sanding, masking, spraying, cleaning the airbrush) at your hourly labor rate, while factoring cure days into your quoted turnaround schedule."
+    },
+    {
+      "q": "How much do finishing supplies actually cost per painted commission?",
+      "a": "For a medium 400g–600g prop, expect to burn through $12 to $22 in wet/dry sandpaper, spot putty, spray filler primer, acrylic paints, masking tape, and matte or gloss clear coat."
+    }
+  ]
+}

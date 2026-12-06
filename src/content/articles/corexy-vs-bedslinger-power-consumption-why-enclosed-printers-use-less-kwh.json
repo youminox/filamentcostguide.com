@@ -1,0 +1,76 @@
+{
+  "id": 195,
+  "slug": "corexy-vs-bedslinger-power-consumption-why-enclosed-printers-use-less-kwh",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "CoreXY vs Bedslinger Power Consumption: Why Enclosed Printers Use Less kWh",
+  "metaTitle": "CoreXY vs Bedslinger Power Consumption: Which Uses Less kWh?",
+  "metaDescription": "Enclosed CoreXY printers print 2x faster and trap heat inside the chamber, using 30%–50% less kWh per part than open bedslingers.",
+  "primaryKeyword": "corexy vs bedslinger power consumption",
+  "excerpt": "Even when a CoreXY printer draws slightly higher peak watts, finishing a job in half the time inside a warm chamber slashes total kWh per part.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/corexy-vs-bedslinger-power-consumption-why-enclosed-printers-use-less-kwh.webp",
+  "imageAlt": "Enclosed CoreXY 3D printer next to an open-frame bedslinger printer, both connected to energy monitors in a US workshop",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-insulated-3d-printer-enclosures-to-cut-heated-bed-power-draw",
+  "relatedSlugs": [
+    "best-insulated-3d-printer-enclosures-to-cut-heated-bed-power-draw",
+    "how-much-electricity-does-a-3d-printer-use-per-hour-in-the-us",
+    "pla-60c-bed-vs-petg-80c-bed-vs-abs-100c-bed-power-cost-comparison"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Watts Per Hour vs. kWh Per Finished Part"
+    },
+    {
+      "type": "p",
+      "text": "Comparing printers by hourly wattage alone is misleading. An open-frame bedslinger flings its heated build plate back and forth through 21C room air, creating constant convective cooling that keeps the bed heater cycling hard. An enclosed CoreXY printer moves the bed slowly on Z-screws inside a sealed chamber—trapping warm air and finishing the exact same 120g part in half the time."
+    },
+    {
+      "type": "table",
+      "caption": "Energy Per Part: Open Bedslinger vs. Enclosed CoreXY (120g PETG Bracket, 80C Bed)",
+      "headers": ["Metric", "Open Bedslinger (150mm/s)", "Enclosed CoreXY (300mm/s)", "Savings"],
+      "rows": [
+        ["Print Time", "4h 30m", "2h 15m", "-50% machine time"],
+        ["Steady-State Avg Watts", "160W", "125W", "-22% lower draw"],
+        ["Total kWh for This Part", "0.72 kWh", "0.28 kWh", "-61% less energy"],
+        ["Electricity Cost ($0.165/kWh)", "$0.12", "$0.046", "$0.074 saved/part"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three Physics Reasons Enclosed CoreXY Wins on Efficiency"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Zero Y-axis bed windage: Bedslingers whip the hot plate through cool air at high acceleration, acting like a radiator fin.",
+        "Passive chamber warming: Enclosed panels hold 35C–48C ambient air around the bed, cutting heater duty cycle by 25%–35% on PETG and ABS.",
+        "Shorter heater-on duration: Printing at 2x–3x volumetric flow means the heated bed stays energized for less than half as many hours per kilogram of filament."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Already Own Bedslingers? Add an Enclosure",
+      "text": "You do not have to scrap your bedslingers to get the thermal savings. A $50–$90 insulated fabric or acrylic enclosure cuts open-frame PETG power draw by ~20% and stops draft warping.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do CoreXY printers use more electricity during warm-up?",
+      "a": "AC-bed CoreXY printers can pull 800W–1,100W for 60–90 seconds during warm-up, which is higher than a 24V bedslinger's 320W, but total kWh over the full print is still much lower."
+    },
+    {
+      "q": "Does an enclosed CoreXY save energy on PLA too?",
+      "a": "Yes, primarily because it prints faster—cutting total bed-on hours per part by 40%–50%, even with the top glass slightly vented for PLA cooling."
+    },
+    {
+      "q": "How much does faster printing reduce total overhead beyond electricity?",
+      "a": "Doubling print speed halves your machine-hour depreciation and doubles daily order throughput—often worth $1.50–$3.00 per part compared to $0.07 in electricity."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": 198,
+  "slug": "how-time-of-use-utility-plans-lower-overnight-print-farm-costs",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How Time-of-Use Utility Plans Lower Overnight Print Farm Costs",
+  "metaTitle": "Time-of-Use Electricity Plans: Cut Overnight Print Farm Costs",
+  "metaDescription": "Running prints overnight on US Time-of-Use utility rates can slash electricity bills by 40%–65%. See peak vs off-peak math for 4-printer shops.",
+  "primaryKeyword": "time of use electricity overnight 3d printing",
+  "excerpt": "In California, Texas, and the Northeast, shifting 12-hour batches from 4:00 PM peak hours to 9:00 PM off-peak rates cuts your power bill in half.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-time-of-use-utility-plans-lower-overnight-print-farm-costs.webp",
+  "imageAlt": "Smart plug schedule app on a phone beside a 4-printer rack running overnight in a US workshop",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+  "relatedSlugs": [
+    "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+    "us-state-by-state-electricity-rates-kwh-for-3d-print-shops",
+    "how-much-does-it-cost-in-electricity-to-run-a-24-hour-print"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Time-of-Use (TOU) Billing Works for Print Farms"
+    },
+    {
+      "type": "p",
+      "text": "Many US utilities now default residential customers onto Time-of-Use (TOU) rate plans, charging 2x to 3x more per kWh during late-afternoon peak demand (typically 4:00 PM–9:00 PM on weekdays) and offering deeply discounted off-peak or super-off-peak rates overnight (9:00 PM–7:00 AM or midnight–6:00 AM)."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Electricity Bill for a 4-Printer PETG Farm (1,200 Print Hours/Mo = 186 kWh)",
+      "headers": ["Scheduling Strategy", "Example Rate (CA/NE TOU)", "Monthly Power Bill", "Annual Cost"],
+      "rows": [
+        ["Peak-Heavy (4 PM–9 PM daily)", "$0.52/kWh avg", "$96.72/mo", "$1,160.64"],
+        ["Flat Standard Tier", "$0.32/kWh", "$59.52/mo", "$714.24"],
+        ["Overnight Off-Peak (9 PM–8 AM)", "$0.19/kWh avg", "$35.34/mo", "$424.08"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Practical Ways to Shift kWh Into Off-Peak Windows"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Queue long 8–12 hour batches at 9:00 PM: Your heated beds run through the cheapest overnight hours and cool down before morning.",
+        "Run high-temp ABS/Nylon jobs overnight, and save low-wattage PLA or cool-plate jobs for daytime hours.",
+        "Pause non-urgent filament drying during 4:00 PM–9:00 PM: A 4-spool 250W dryer running during peak hours costs as much as two printers.",
+        "Check weekend rules: Many US TOU plans keep off-peak rates active all weekend until 4:00 PM Monday."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Verify Before Switching Utility Plans",
+      "text": "If your home runs central AC heavily from 4:00 PM to 9:00 PM in summer, switching to a TOU plan can raise your whole-house bill even if your printers run overnight. Compare your 12-month usage history on your utility portal first.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it safe to run 3D printers unattended overnight for TOU savings?",
+      "a": "Only on modern printers with verified thermal runaway protection, clean wiring, a smoke detector overhead, and zero combustible clutter around the rack."
+    },
+    {
+      "q": "Can smart plugs automate TOU printer shutoffs?",
+      "a": "You can use smart plugs to cut standby power after a print finishes and the nozzle cools below 50C—never cut power mid-print or while a hotend is at 240C, which causes heat-creep clogs."
+    },
+    {
+      "q": "How much does TOU scheduling save in low-rate states like Texas?",
+      "a": "In $0.13–$0.15/kWh states, TOU savings on a 4-printer shop are modest ($8–$15/month), whereas in $0.35+/kWh states it can save $400–$700 per year."
+    }
+  ]
+}

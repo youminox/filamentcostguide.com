@@ -1,0 +1,150 @@
+{
+  "id": 47,
+  "slug": "best-airtight-cereal-containers-for-diy-filament-dry-boxes",
+  "cluster": "filament-dryers-and-storage",
+  "type": "transactional",
+  "title": "Best Airtight Cereal Containers for DIY Filament Dry Boxes",
+  "metaTitle": "Best 4L Airtight Cereal Containers for DIY Filament Dry Boxes (2026)",
+  "metaDescription": "Build $8 direct-feed filament dry boxes from 4-liter airtight cereal containers. Exact spool width clearance, PTFE bulkhead tips, and desiccant sizing.",
+  "primaryKeyword": "best dry box containers for 3d filament",
+  "excerpt": "Turn $7 silicone-gasket 4L cereal tubs into clear, direct-feed dry boxes that hold PETG and TPU below 15% RH for months.",
+  "readTime": "8 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/best-airtight-cereal-containers-for-diy-filament-dry-boxes.webp",
+  "imageAlt": "Row of clear 4-liter airtight dry boxes holding 1kg filament spools on a shelf",
+  "amazonFocus": "4L airtight cereal storage containers",
+  "targetTransactionalSlug": "best-airtight-cereal-containers-for-diy-filament-dry-boxes",
+  "relatedSlugs": [
+    "best-reusable-silica-gel-desiccant-beads-for-filament-storage",
+    "best-mini-digital-hygrometers-for-monitoring-filament-dry-boxes",
+    "best-filament-vacuum-storage-bags-and-electric-pumps"
+  ],
+  "transactionalPicks": [
+    {
+      "name": "3D Filament Vacuum Storage Bags + Electric Pump & Hygrometers",
+      "badge": "Includes Hygrometers + Desiccant",
+      "bestFor": "Harvesting mini hygrometers and desiccant packs—plus bags for overflow spools",
+      "priceTier": "$ (~$20–$30)",
+      "specs": "Reusable bags · Electric pump · Mini hygrometers & desiccant",
+      "pros": [
+        "Great companion to 4L cereal boxes for colors you don't feed daily",
+        "Included mini hygrometers drop right into printed cereal-box holders",
+        "Zero electricity cost for long-term shelf storage"
+      ],
+      "cons": [
+        "Bags don't allow direct printing like a roller-equipped cereal dry box",
+        "Check container internal width (must be >=75mm) separately"
+      ],
+      "costImpactNote": "Use 4L cereal dry boxes for your top 4–6 active spools and vacuum bags for the rest of your color library.",
+      "amazonKey": "VACUUM_STORAGE_KIT"
+    },
+    {
+      "name": "SUNLU FilaDryer S4 (4-Spool Farm Dryer)",
+      "badge": "Best Active-Heat Companion",
+      "bestFor": "Pre-drying spools before transferring them into passive cereal dry boxes",
+      "priceTier": "$$$ (~$120–$140)",
+      "specs": "4x 1kg capacity · 70C max · 8 PTFE ports",
+      "pros": [
+        "Actively bakes out absorbed water that cold silica gel alone cannot remove",
+        "Dries 4 spools at once to stock 4 cereal dry boxes in one evening",
+        "Acts as a heated dry box for active printing"
+      ],
+      "cons": [
+        "Higher upfront cost than DIY plastic tubs",
+        "Uses electricity while heating"
+      ],
+      "costImpactNote": "Active drying + passive cereal box storage gives you zero-moisture printing without leaving heaters running 24/7.",
+      "amazonKey": "SUNLU_S4_DRYER"
+    },
+    {
+      "name": "OVERTURE PETG 1.75mm Filament (1kg Spool)",
+      "badge": "Best Dry-Box Production Spool",
+      "bestFor": "Printing functional brackets straight from a PTFE-fitted cereal dry box",
+      "priceTier": "$$ (~$18–$22/kg)",
+      "specs": "1.75mm ±0.03mm · Standard 200mm OD x ~68mm width",
+      "pros": [
+        "Standard spool dimensions fit cleanly inside 4L (135 fl oz) cereal containers",
+        "Stays string-free for months inside a 12%–15% RH cereal box",
+        "Reliable dimensional accuracy for commercial parts"
+      ],
+      "cons": [
+        "Cardboard rim benefits from printed roller tracks inside the tub",
+        "Pre-dry fresh spools if RH inside box climbs above 25%"
+      ],
+      "costImpactNote": "Feeding PETG from a $7 cereal dry box prevents mid-week humidity swings from ruining Friday batches.",
+      "amazonKey": "OVERTURE_PLA"
+    }
+  ],
+  "buyersGuidePoints": [
+    "Verify internal container dimensions before buying: you need at least 205mm (8.1 in) diameter clearance and 75mm–80mm (3.0–3.15 in) internal width—avoid tubs with narrow pinched grips that squeeze 1kg spools.",
+    "Look for 4-liter (135 oz) containers with four-sided locking latches and thick silicone lid gaskets—not flimsy snap-on lids.",
+    "Print a simple 608ZZ bearing roller base and snap-in hygrometer mount so each cereal box feeds smoothly via a PC4-M10 PTFE fitting."
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 4-Liter Cereal Containers Are the Best DIY Dry Boxes"
+    },
+    {
+      "type": "p",
+      "text": "Commercial single-spool passive dry boxes often sell for $25–$35 each. A 4-pack of 4-liter silicone-gasket cereal containers costs roughly $24–$30—about $6 to $7.50 per spool—and gives you crystal-clear visibility, airtight latches, and just enough room for a 1kg spool, a desiccant tray, and a mini hygrometer."
+    },
+    {
+      "type": "table",
+      "caption": "DIY 4L Cereal Dry Box Bill of Materials (Per Spool)",
+      "headers": ["Component", "Approx. Cost", "Purpose"],
+      "rows": [
+        ["4L Silicone-Gasket Cereal Tub", "$6.50–$7.50", "Airtight single-spool housing"],
+        ["2x 608ZZ Skate Bearings + Printed Rollers", "$0.80 + 25g PLA", "Zero-drag spool rotation"],
+        ["PC4-M10 PTFE Passthrough + 0.5m Tube", "$1.50", "Sealed feed path to printer"],
+        ["50g Indicating Silica Gel + Mini Hygrometer", "$2.50", "Holds 10%–15% RH for 2–4 months"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Minute Assembly Workflow"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Spool Fit",
+          "text": "Drop your widest 1kg spool inside before drilling—verify the lid latches cleanly without pinching the spool rim."
+        },
+        {
+          "name": "Drill PTFE Passthrough",
+          "text": "Use a step drill bit (9.5mm / 3/8\") on the upper front curve to avoid cracking the brittle clear plastic, then thread in a PC4-M10 fitting with a printed backing nut."
+        },
+        {
+          "name": "Load Desiccant & Hygrometer",
+          "text": "Place a 50g vented desiccant pod in the bottom front corner next to a mini digital hygrometer."
+        },
+        {
+          "name": "Seal & Monitor",
+          "text": "Lock all 4 latches; within 4–6 hours, internal humidity should drop below 15% RH."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Drill Slowly With a Step Bit",
+      "text": "Clear SAN/PETG cereal containers crack easily under standard twist drill bits. Run a step bit in reverse first or warm the drill spot slightly so the hole cuts cleanly without spider-cracking.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a 1kg cardboard spool fit inside a 4L cereal container?",
+      "a": "Most 4L (135 fl oz) containers fit standard 200mm x 65–70mm spools, though containers with deep recessed side handles can pinch wider spools. Check the inner width at the narrowest point (aim for >=75mm)."
+    },
+    {
+      "q": "Can a cereal dry box dry wet filament by itself?",
+      "a": "Very slowly—cold silica gel removes surface moisture over days, not deep polymer moisture. Use a heated filament dryer first, then store in the cereal box to keep it dry."
+    },
+    {
+      "q": "How long does 50g of silica gel last in a sealed cereal dry box?",
+      "a": "If the silicone gasket seals well and you plug the PTFE tube tip when idle, 50g of silica gel easily lasts 2 to 4 months before needing a recharge."
+    }
+  ]
+}

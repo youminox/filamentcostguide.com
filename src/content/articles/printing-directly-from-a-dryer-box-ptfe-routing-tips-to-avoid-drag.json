@@ -1,0 +1,100 @@
+{
+  "id": 230,
+  "slug": "printing-directly-from-a-dryer-box-ptfe-routing-tips-to-avoid-drag",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Printing Directly from a Dryer Box: PTFE Routing Tips to Avoid Drag",
+  "metaTitle": "Printing Directly from a Dryer Box: PTFE Routing Tips (2026)",
+  "metaDescription": "Eliminate under-extrusion and extruder clicking when feeding filament straight from a dry box or dryer using proper PTFE ID sizing and bend radii.",
+  "primaryKeyword": "printing directly from filament dryer ptfe",
+  "excerpt": "Feeding filament straight from a dry box saves hours of re-drying, but tight PTFE bends add pounds of drag. Here is how to route tubing cleanly.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/printing-directly-from-a-dryer-box-ptfe-routing-tips-to-avoid-drag.webp",
+  "imageAlt": "Reverse-Bowden PTFE tube curving smoothly from a heated filament dryer bulkhead fitting into a 3D printer direct-drive toolhead",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-bowden-ptfe-bulkhead-fittings-for-feeding-directly-from-dry-boxes",
+  "relatedSlugs": [
+    "best-bowden-ptfe-bulkhead-fittings-for-feeding-directly-from-dry-boxes",
+    "how-ptfe-tube-friction-inside-dry-boxes-causes-under-extrusion",
+    "how-to-build-a-6-spool-gasket-tote-dry-box-with-pvc-rod-for-under-35"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Reverse-Bowden Drag Causes Under-Extrusion"
+    },
+    {
+      "type": "p",
+      "text": "Printing directly from a dryer box or sealed dry tote is standard practice for PETG, TPU, and Nylon in US print farms. However, adding a 3-foot PTFE reverse-Bowden tube between the dryer and your toolhead introduces sliding friction. Every 90-degree bend multiplies tension exponentially (the capstan effect). On soft TPU 95A or abrasive matte PLA, excess drag stretches the filament, strips extruder gears, and causes inconsistent layer lines."
+    },
+    {
+      "type": "table",
+      "caption": "PTFE Tubing Inner Diameter Comparison for Dry-Box Feeding",
+      "headers": ["PTFE Spec (OD x ID)", "Best Use Case", "Drag Level", "Approx. US Cost (3m)"],
+      "rows": [
+        ["4mm OD x 1.9mm ID (Capricorn XS)", "High-pressure Bowden extruders ONLY", "High (Avoid for dry boxes)", "$12–$15"],
+        ["4mm OD x 2.0mm ID (Standard PTFE)", "Short <400mm reverse-Bowden runs", "Moderate", "$6–$8"],
+        ["4mm OD x 2.5mm or 3.0mm ID", "Long dry-box runs, TPU, matte/CF filaments", "Very Low", "$8–$12"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The $10 Upgrade That Fixes 90% of Feed Issues"
+    },
+    {
+      "type": "p",
+      "text": "Many makers mistakenly use tight 1.9mm ID Capricorn tubing for dry-box feed lines because they already have a spare roll. Switching to 2.5mm ID or 3.0mm ID PTFE tubing gives 1.75mm filament plenty of radial clearance, cutting pull force by more than half—especially when printing flexible TPU 95A or slightly wavy cardboard-spool edges."
+    },
+    {
+      "type": "callout",
+      "title": "Keep Bend Radii Above 4 Inches (100mm)",
+      "text": "Never force a PTFE tube out of a dryer lid at a sharp 90-degree angle against a shelf wall. Use angled 45-degree bulkhead mounts or position the dryer so the tube forms a single lazy S-curve into the toolhead.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "5-Point Dry-Box PTFE Routing Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Use PC4-M10 pass-through bulkhead fittings",
+          "text": "Unlike PC4-M6 fittings that stop the tube at the wall, PC4-M10 pass-through fittings let the PTFE tube extend 1–2 inches inside the dryer, eliminating sharp plastic edges."
+        },
+        {
+          "name": "Select 2.5mm or 3.0mm ID PTFE tubing for the feed path",
+          "text": "Reserve tight 1.9mm–2.0mm ID tubing strictly for the short segment between a Bowden extruder and hotend."
+        },
+        {
+          "name": "Align the exit port with the spool's natural tangent",
+          "text": "Mount the bulkhead so filament leaves the top or front of the spool in a straight line without rubbing the spool flange."
+        },
+        {
+          "name": "Add ball-bearing spool rollers inside the box",
+          "text": "608ZZ skate bearings ($0.50 each) reduce rotational drag far better than bare plastic axles."
+        },
+        {
+          "name": "Perform the two-finger pull test",
+          "text": "Disconnect the tube at the toolhead and pull the filament gently—if it takes noticeable effort or jerks the dryer box, widen the curve or shorten the run."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use Capricorn 1.9mm ID PTFE tubing to feed from my filament dryer?",
+      "a": "No. Tight 1.9mm ID tubing is designed for pressure-side Bowden systems, not suction-side dry-box feeding. Use 2.5mm or 3.0mm ID PTFE tubing to minimize friction."
+    },
+    {
+      "q": "How do I stop my printer from pulling a lightweight single-spool dryer off the shelf?",
+      "a": "Use a pass-through PC4-M10 fitting, widen the PTFE bend radius, and either place a 1lb weight inside the dryer base or anchor the dryer to the rack with a Velcro strap."
+    },
+    {
+      "q": "Does a 2.5mm ID PTFE tube let too much humidity back into the dryer?",
+      "a": "No. With 1.75mm filament occupying the center of the tube, air exchange through a 2.5mm ID tube is negligible during an active print."
+    }
+  ]
+}

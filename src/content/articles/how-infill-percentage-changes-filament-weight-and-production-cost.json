@@ -1,0 +1,85 @@
+{
+  "id": 145,
+  "slug": "how-infill-percentage-changes-filament-weight-and-production-cost",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Infill Percentage Changes Filament Weight and Production Cost",
+  "metaTitle": "How Infill % Changes 3D Print Weight & Production Cost (2026)",
+  "metaDescription": "See real slicer data on how 10%, 20%, 40%, and 100% infill change filament grams, print hours, and total US workshop production cost.",
+  "primaryKeyword": "infill percentage filament cost impact",
+  "excerpt": "Jumping from 15% to 50% infill barely makes a bracket stronger—yet it can nearly double your print time and filament cost.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-infill-percentage-changes-filament-weight-and-production-cost.webp",
+  "imageAlt": "Four cutaway 3D printed test blocks showing 10%, 20%, 40%, and 80% infill density beside a digital scale",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-budget-pla-filaments-under-18kg-for-high-volume-orders",
+  "relatedSlugs": [
+    "best-budget-pla-filaments-under-18kg-for-high-volume-orders",
+    "gyroid-vs-grid-vs-lightning-infill-which-saves-the-most-filament",
+    "how-wall-line-count-affects-part-strength-and-filament-cost"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Double the Infill Does Not Mean Double the Cost"
+    },
+    {
+      "type": "p",
+      "text": "Every 3D print has two fixed material zones: the outer **perimeters (walls)** and the **top/bottom solid layers**. Infill only fills the hollow cavity inside. On thin parts, walls make up 70% of the weight, so changing infill barely moves the needle. On bulky blocks or thick housings, jumping from 15% to 60% infill dramatically spikes both filament grams and machine hours."
+    },
+    {
+      "type": "table",
+      "caption": "Slicer Benchmark: 100x60x40mm Functional Block (3 Walls, 0.20mm Layer, $20/kg PLA)",
+      "headers": ["Infill Density (Gyroid)", "Total Weight", "Filament Cost", "Print Time", "Machine Cost (@ $2.50/hr)", "Total Direct Cost"],
+      "rows": [
+        ["10% (Light Decor)", "74g", "$1.48", "1h 48m", "$4.50", "$5.98"],
+        ["20% (Shop Standard)", "96g", "$1.92", "2h 20m", "$5.83", "$7.75"],
+        ["40% (Heavy Bracket)", "141g", "$2.82", "3h 24m", "$8.50", "$11.32"],
+        ["80% (Near-Solid)", "231g", "$4.62", "5h 30m", "$13.75", "$18.37"],
+        ["100% (Solid)", "276g", "$5.52", "6h 35m", "$16.46", "$21.98"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Common Mistake: Using High Infill When You Need More Walls"
+    },
+    {
+      "type": "p",
+      "text": "Clients often ask for '100% infill for maximum strength.' In practice, increasing infill from 20% to 60% adds huge print time and weight while delivering much smaller bending-strength gains than adding 2 extra perimeter walls. Even worse, 100% infill risks over-extrusion blobs that can knock nozzles off track."
+    },
+    {
+      "type": "callout",
+      "title": "Quote 100% Infill at a 2.5x–3x Machine Multiplier",
+      "text": "If a B2B client insists on 80%–100% solid infill for ballast or machining, never quote off your standard 15%–20% template. Re-slice first—100% infill nearly triples print hours and electricity.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Infill Targets by Product Category"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "10%–15% Infill: Figurines, tabletop terrain, planters, and cosmetic desk organizers.",
+        "20%–25% Infill: General Etsy functional mounts, tool holders, and electronics enclosures.",
+        "35%–45% Infill: Load-bearing brackets, clamps, and parts receiving heat-set inserts or high torque."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best default infill percentage for selling 3D prints?",
+      "a": "15% to 20% gyroid or cubic infill with 3 wall loops is the sweet spot for 90% of commercial PLA and PETG orders—balancing speed, low material cost, and reliable top-surface support."
+    },
+    {
+      "q": "Does higher infill reduce warping?",
+      "a": "Actually the opposite: 60%–100% infill stores more internal thermal contraction stress, increasing the chance of corners lifting off the build plate on large flat parts."
+    },
+    {
+      "q": "Can I save money on shipping by lowering infill?",
+      "a": "Yes! On large props or batches of 10+ parts, dropping infill from 25% to 12% can keep a parcel under the 8 oz or 16 oz USPS Ground Advantage weight tier, saving $1.50–$3.00 per box."
+    }
+  ]
+}

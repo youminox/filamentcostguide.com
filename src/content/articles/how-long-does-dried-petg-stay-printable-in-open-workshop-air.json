@@ -1,0 +1,84 @@
+{
+  "id": 239,
+  "slug": "how-long-does-dried-petg-stay-printable-in-open-workshop-air",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How Long Does Dried PETG Stay Printable in Open Workshop Air?",
+  "metaTitle": "How Long Does Dried PETG Stay Printable in Open Air? (2026)",
+  "metaDescription": "Real workshop timelines for how long freshly dried PETG stays crisp at 35%, 50%, and 70% relative humidity before stringing and blobs return.",
+  "primaryKeyword": "how long dried petg stays dry",
+  "excerpt": "Freshly dried PETG stays crisp for 4 days in an air-conditioned 40% RH office—but under 12 hours in a damp 70% RH basement or coastal garage.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-long-does-dried-petg-stay-printable-in-open-workshop-air.webp",
+  "imageAlt": "PETG filament spool mounted on an open printer rack next to a wall hygrometer and a printed stringing test tower",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-dual-spool-filament-dryers-for-printing-petg-and-tpu",
+  "relatedSlugs": [
+    "best-dual-spool-filament-dryers-for-printing-petg-and-tpu",
+    "petg-moisture-absorption-speed-in-humid-us-states-florida-texas-coast",
+    "target-relative-humidity-20-rh-for-storing-opened-petg-and-tpu"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Open-Air Print Lifespan Depends on Your Room's RH"
+    },
+    {
+      "type": "p",
+      "text": "Once you pull a freshly dried PETG spool out of a 65°C dryer, the outer 15–25 meters of filament are immediately exposed to your workshop air. Because the outer wrap has the highest surface-area-to-volume ratio, it reaches moisture equilibrium with the room first—often long before the inner core of the spool gets damp."
+    },
+    {
+      "type": "table",
+      "caption": "Freshly Dried PETG Open-Air Lifespan by Workshop Humidity",
+      "headers": ["Ambient Workshop RH", "Typical US Setting", "Crisp, Zero-Stringing Window", "When Re-Drying Is Needed"],
+      "rows": [
+        ["25%–35% RH", "Winter heated shop / Southwest US", "5 to 8 days", "After ~1 week open"],
+        ["40%–50% RH", "Air-conditioned US home office", "36 to 72 hours", "After 2–3 days open"],
+        ["55%–65% RH", "Summer Midwest basement", "14 to 24 hours", "Before next day's print"],
+        ["70%+ RH", "Florida / Gulf Coast garage", "6 to 10 hours", "Print directly from dryer"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Multi-Day Prints Fail on Day 2"
+    },
+    {
+      "type": "p",
+      "text": "A common print-farm trap is starting a 36-hour PETG batch on Friday afternoon with a freshly dried spool on an open top-mounted holder. The first 18 hours look glass-smooth, but by Saturday night the outer wraps on the spool have absorbed enough room humidity that the top half of the print turns fuzzy and stringy."
+    },
+    {
+      "type": "callout",
+      "title": "The 12-Hour Open-Air Cutoff",
+      "text": "In any workshop above 45% RH, treat 12 hours as your safe open-air cutoff for PETG. For prints longer than 12 hours, feed directly from a dual-spool dryer set to 50°C–55°C holding mode.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Extend Open-Air Time Without Re-Drying"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Unload and bag or bin the spool as soon as a job finishes—don't leave it sitting on the printer overnight.",
+        "If the outer 5 meters got damp overnight, pull off and discard 3–5 meters (~10g, $0.22) or run a quick 2-hour 65°C refresh.",
+        "Keep a $2 digital hygrometer clipped right next to your printer's spool holder so you see humidity spikes in real time."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "If I left dried PETG out for 3 days, do I have to dry it for a full 6 hours again?",
+      "a": "Usually no. Moisture only penetrates the outer few layers in 2–3 days, so a 2 to 3 hour refresh cycle at 65°C is enough to restore crisp printing."
+    },
+    {
+      "q": "Does dark-colored PETG absorb moisture faster than clear PETG?",
+      "a": "Some heavily pigmented black or white PETG blends contain carbon black or titanium dioxide fillers that can slightly increase moisture sensitivity, making dry-box feeding even more worthwhile."
+    },
+    {
+      "q": "Is it okay to leave a filament dryer running at 50°C during a 30-hour PETG print?",
+      "a": "Yes. Keeping a dryer on a 50°C–55°C maintenance mode during a long PETG print uses only ~35W–45W ($0.18 total over 30 hours) and guarantees uniform quality from start to finish."
+    }
+  ]
+}

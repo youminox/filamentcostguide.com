@@ -1,0 +1,81 @@
+{
+  "id": 113,
+  "slug": "how-to-quote-multi-color-ams-prints-including-purge-poop-waste",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Quote Multi-Color AMS Prints Including Purge Poop Waste",
+  "metaTitle": "How to Quote Multi-Color AMS Prints & Purge Waste (US Math)",
+  "metaDescription": "Stop losing money on Bambu AMS or MMU3 filament swaps. Learn how to price purge waste, extra swap hours, and batch plates for multi-color orders.",
+  "primaryKeyword": "how to price multi color 3d prints purge waste",
+  "excerpt": "A 4-color 60g figurine can easily drop 110g of purge poop into your waste chute and double print time. Here is how to quote multi-color prints profitably.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-quote-multi-color-ams-prints-including-purge-poop-waste.webp",
+  "imageAlt": "Multi-color 3D printed figurine beside a pile of colorful filament purge poop on a digital gram scale",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "how-to-factor-support-material-weight-into-customer-quotes",
+    "how-to-price-3d-printed-keychains-and-small-event-swag-profitably"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Multi-Color AMS Prints Destroy Single-Color Pricing"
+    },
+    {
+      "type": "p",
+      "text": "Automatic material changers like Bambu Lab AMS, Anycubic ACE Pro, and Prusa MMU3 make multi-color prints easy to sell—and dangerously easy to underprice. Every color change on a layer purges 0.4g–0.9g of filament and adds 45–90 seconds of swap time. On a 300-swap print, your purge bucket can outweigh the actual product."
+    },
+    {
+      "type": "table",
+      "caption": "Single-Color vs 4-Color AMS Cost Reality (Same 70g Dragon Model)",
+      "headers": ["Cost Factor", "Single-Color PLA", "4-Color AMS (1 Unit)", "4-Color AMS (4 Units on 1 Plate)"],
+      "rows": [
+        ["Model Weight / Unit", "70g", "70g", "70g"],
+        ["Purge + Prime Tower / Unit", "2g", "95g (135% waste!)", "24g (amortized across 4)"],
+        ["Filament Cost @ $0.022/g", "$1.58", "$3.63", "$2.07"],
+        ["Print Time / Unit", "2.8 hrs", "7.4 hrs", "3.9 hrs/unit"],
+        ["Machine + Power ($0.75/hr)", "$2.10", "$5.55", "$2.93"],
+        ["Total Production Cost + Labor", "$7.68", "$14.18", "$9.00"],
+        ["Recommended Price (50% Margin)", "$15.36", "$28.36", "$18.00"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Rules for Quoting Multi-Color Prints"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Quote from TOTAL slicer filament (Model + Flush + Prime Tower), never model weight alone.",
+        "Price multi-color spools at $24–$30/kg when using matte/silk specialty colors, not $15 bulk black PLA.",
+        "Always check 'Flush into object's infill' or 'Flush into support' in your slicer—only when dark colors won't bleed through light walls.",
+        "Charge a Multi-Color Setup Fee ($5–$10) for loading, drying, and mapping 3–4 spools in the AMS.",
+        "Batch identical multi-color parts on one plate: 4 keychains or 4 figurines purge the exact same amount per layer as 1."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Watch Out for Purge Chute Jams on Long Overnight Runs",
+      "text": "High-swap prints generate massive piles of purge poop. Add a 12% failure buffer on 200+ swap jobs or use a larger waste chute to prevent nozzle-wiper clogs mid-print.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should customers pay for 3D printing purge waste?",
+      "a": "Yes. Purge poop and prime towers are unavoidable consumables required to produce a multi-color part—always quote based on total slicer filament used."
+    },
+    {
+      "q": "How can I reduce AMS purge waste without hurting print quality?",
+      "a": "Tune flushing volumes down (often 0.60–0.75 multiplier works well for similar hues), orient models to minimize color changes per layer, and fill the build plate with multiple copies."
+    },
+    {
+      "q": "How much more should a 4-color print cost than a single-color print?",
+      "a": "For single-unit custom orders, 4-color prints typically cost 60% to 120% more than single-color versions due to purge filament and doubled print hours."
+    }
+  ]
+}

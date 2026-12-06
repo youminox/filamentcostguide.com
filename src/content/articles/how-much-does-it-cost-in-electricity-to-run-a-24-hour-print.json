@@ -1,0 +1,89 @@
+{
+  "id": 189,
+  "slug": "how-much-does-it-cost-in-electricity-to-run-a-24-hour-print",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How Much Does It Cost in Electricity to Run a 24-Hour Print?",
+  "metaTitle": "Electricity Cost of a 24-Hour 3D Print (2026 US Math)",
+  "metaDescription": "Running a 24-hour PLA print costs ~$0.44 in US electricity, while ABS on a large bed can hit $1.40+. See exact kWh tables and failure-cost math.",
+  "primaryKeyword": "electricity cost of 24 hour 3d print",
+  "excerpt": "A full 24-hour print consumes 2.5 to 7.5 kWh depending on bed temperature and printer size. Here is the exact dollar breakdown for PLA, PETG, and ABS.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-much-does-it-cost-in-electricity-to-run-a-24-hour-print.webp",
+  "imageAlt": "Large 3D printed prototype finishing a 24-hour run next to a smart plug energy log showing 2.64 kWh used",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+  "relatedSlugs": [
+    "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+    "how-much-electricity-does-a-3d-printer-use-per-hour-in-the-us",
+    "pla-60c-bed-vs-petg-80c-bed-vs-abs-100c-bed-power-cost-comparison"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "24-Hour Print Electricity Cost Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "To calculate the exact power cost of a 24-hour print, multiply your printer's average wattage (in kilowatts) by 24 hours, then multiply by your utility rate. For a standard 250mm desktop printer averaging 110W (0.11 kW) on PLA, 24 hours equals 2.64 kWh—just $0.44 at the $0.165/kWh US average."
+    },
+    {
+      "type": "table",
+      "caption": "24-Hour Continuous Print Energy & Cost (US Avg $0.165/kWh vs. High-Rate $0.34/kWh)",
+      "headers": ["Setup & Material", "Avg Watts", "24h kWh Used", "US Avg ($0.165/kWh)", "High-Rate State ($0.34/kWh)"],
+      "rows": [
+        ["250mm Printer — PLA (60C Bed)", "110W", "2.64 kWh", "$0.44", "$0.90"],
+        ["250mm Printer — PETG (80C Bed)", "155W", "3.72 kWh", "$0.61", "$1.26"],
+        ["Enclosed CoreXY — ABS (100C Bed)", "210W", "5.04 kWh", "$0.83", "$1.71"],
+        ["350mm Large Format — PETG (80C Bed)", "310W", "7.44 kWh", "$1.23", "$2.53"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why a 24-Hour Print's Real Risk Is Failure Cost, Not kWh"
+    },
+    {
+      "type": "p",
+      "text": "Customers sometimes ask why a 24-hour print costs $65+ if electricity is under $1.00. The answer is opportunity cost and failure risk: if a power flicker, spool tangle, or bed-adhesion pop ruins that job at hour 20, you lose 600g of filament ($12–$15) plus 20 machine hours ($30–$40)—nearly 100x more than the electricity bill."
+    },
+    {
+      "type": "callout",
+      "title": "Protect 24-Hour Jobs With Smart Monitoring",
+      "text": "Pair an energy-monitoring smart plug with a UPS battery backup on 24-hour runs. You get exact kWh logs for B2B job costing and protection against 2-second grid brownouts.",
+      "tone": "tip"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Log actual kWh with a smart plug",
+          "text": "Record the exact kilowatt-hours consumed over the full 24-hour run rather than guessing from PSU wattage."
+        },
+        {
+          "name": "Apply your all-in utility rate",
+          "text": "Multiply measured kWh by your local $/kWh (including delivery fees) to get true electricity cost."
+        },
+        {
+          "name": "Stack a 12% failure buffer on 24h quotes",
+          "text": "Protecting against one late-stage failure matters 50x more to your margin than the $0.44 power bill."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does a 24-hour PLA print use?",
+      "a": "A standard 220mm–250mm printer running PLA at 60C bed temperature uses roughly 2.4 to 2.9 kWh over 24 hours."
+    },
+    {
+      "q": "Does turning off the heated bed after layer 10 save money on 24-hour prints?",
+      "a": "Yes—if you use a high-tack build plate like a cold-plate sheet or glue-coated PEI, dropping bed temp from 60C to 35C cuts 24-hour power draw by 40%–55%, though you risk corner warping on large flat parts."
+    },
+    {
+      "q": "Will a 24-hour print overheat a standard US wall outlet?",
+      "a": "No, a single 110W–310W printer draws only 0.9A to 2.6A at 120V, well below a 15A circuit's 12A continuous rating."
+    }
+  ]
+}

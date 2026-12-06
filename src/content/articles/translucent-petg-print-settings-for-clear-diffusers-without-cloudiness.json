@@ -1,0 +1,99 @@
+{
+  "id": 163,
+  "slug": "translucent-petg-print-settings-for-clear-diffusers-without-cloudiness",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "Translucent PETG Print Settings for Clear Diffusers Without Cloudiness",
+  "metaTitle": "Translucent PETG Print Settings for Clear Diffusers (No Haze)",
+  "metaDescription": "Eliminate milky haze and micro-bubbles in clear PETG light diffusers. See exact speed, cooling, flow, and machine-time pricing math.",
+  "primaryKeyword": "clear petg transparent print settings",
+  "excerpt": "Default 150 mm/s slicer profiles turn clear PETG into cloudy frosted milk. Here are the exact settings—and machine-hour pricing—for glass-like diffusers.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/translucent-petg-print-settings-for-clear-diffusers-without-cloudiness.webp",
+  "imageAlt": "Two 3D printed clear PETG LED light diffusers side by side showing a cloudy fast-printed part versus a glass-clear slow-printed part",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-clear-and-translucent-petg-filaments-for-light-diffusers",
+  "relatedSlugs": [
+    "best-clear-and-translucent-petg-filaments-for-light-diffusers",
+    "petg-stringing-causes-and-how-cleanup-time-eats-into-profit",
+    "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Default Speed Profiles Make Clear PETG Look Cloudy"
+    },
+    {
+      "type": "p",
+      "text": "Clear PETG looks milky for two physical reasons: microscopic air gaps trapped between extruded lines, and rapid cooling that freezes internal stress and tiny moisture bubbles. Standard high-speed profiles (150–250 mm/s with 50%+ fan) whip air into the melt and cool each bead before it can fuse optically with its neighbor."
+    },
+    {
+      "type": "p",
+      "text": "To achieve true glass-like transparency, you must print slow, hot, dry, and slightly over-extruded—which doubles or triples print time and must be reflected in your machine-hour quote."
+    },
+    {
+      "type": "table",
+      "caption": "Standard PETG vs. Optical Clear PETG Profile (80g LED Lens Cover)",
+      "headers": ["Setting / Cost Metric", "Standard Fast PETG", "Optical Clear PETG", "Impact on Part & Quote"],
+      "rows": [
+        ["Print Speed", "150 mm/s", "20–30 mm/s", "+140% print time"],
+        ["Nozzle Temp / Fan", "240°C / 40% fan", "255°C–265°C / 0%–10% fan", "Fuses layer seams optically"],
+        ["Flow Ratio & Infill", "98% / 20% Gyroid", "102%–104% / 100% Aligned Rectilinear", "Eliminates internal air refraction"],
+        ["Print Time (80g lens)", "1h 55m", "4h 45m", "+2h 50m machine time"],
+        ["Material Cost ($22/kg)", "$1.76", "$2.10 (100% solid)", "+$0.34 filament"],
+        ["Machine Time (@ $2.00/hr)", "$3.83", "$9.50", "+$5.67 machine overhead"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 5 Optical Settings That Remove Haze"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dry the spool for 6–8 hours at 65°C",
+          "text": "Even 0.1% moisture creates micro-steam bubbles that scatter light like frosted glass."
+        },
+        {
+          "name": "Drop print speed to 20–30 mm/s everywhere",
+          "text": "Slow movement gives the 260°C melt time to wet out and eliminate microscopic air pockets."
+        },
+        {
+          "name": "Turn part cooling fan to 0% (or 10% max on bridges)",
+          "text": "Slow cooling lets adjacent extrusions fuse into a single optically continuous slab."
+        },
+        {
+          "name": "Use 100% Aligned Rectilinear infill at 0° angle",
+          "text": "Criss-crossing 45°/-45° layers create a moiré lattice; single-direction lines align light cleanly."
+        },
+        {
+          "name": "Increase flow ratio to 102%–104% and use 0.12mm layers",
+          "text": "Slight over-extrusion fills tiny triangular voids between rounded beads (use a smooth PEI sheet for a glossy bottom face)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Price Clear Prints by Machine Hours, Not Grams",
+      "text": "An 80g clear PETG lens uses only $2.10 of filament but ties up your printer for nearly 5 hours. Always bill optical-clear jobs at 2.5x your normal machine-hour time so you don't subsidize slow speeds out of pocket.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use a 0.4mm or 0.8mm nozzle for clear PETG?",
+      "a": "A 0.6mm or 0.8mm nozzle actually produces clearer thick parts because there are fewer perimeter and layer boundaries to refract light, and it cuts that 5-hour print down to ~2.5 hours."
+    },
+    {
+      "q": "Does clear coat spray make cloudy PETG transparent?",
+      "a": "A light mist of clear gloss acrylic lacquer (like Krylon UV-Resistant Clear) fills surface layer grooves and boosts outer clarity, though it cannot fix internal air bubbles."
+    },
+    {
+      "q": "Can I use natural PLA instead of clear PETG for light diffusers?",
+      "a": "Natural PLA stays slightly amber/milky and softens near warm LED drivers (>55°C). Clear PETG stays more neutral and handles LED heat safely."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": 109,
+  "slug": "how-to-charge-for-cad-design-and-stl-modification-time",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Charge for CAD Design and STL Modification Time",
+  "metaTitle": "How to Charge for CAD Design & STL Modification Time (US Rates)",
+  "metaDescription": "Stop doing free Fusion 360 or SolidWorks edits. Learn US hourly CAD rates ($45–$95/hr), flat STL-repair tiers, and how to separate design from print quotes.",
+  "primaryKeyword": "how to charge for 3d cad design time",
+  "excerpt": "A 'quick 10-minute tweak' in Fusion 360 usually takes 45 minutes with revisions. Here is how US makers price CAD modeling and STL edits separately.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-charge-for-cad-design-and-stl-modification-time.webp",
+  "imageAlt": "Dual-monitor CAD workstation in a US 3D printing shop displaying a Fusion 360 bracket model beside digital calipers",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-dual-monitor-desk-setups-for-cad-and-print-farm-management",
+  "relatedSlugs": [
+    "best-dual-monitor-desk-setups-for-cad-and-print-farm-management",
+    "how-to-price-b2b-prototype-runs-for-local-us-machine-shops",
+    "how-to-price-functional-replacement-parts-vs-decorative-gifts"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Never Bundle Custom CAD Work Into a Cheap Print Quote"
+    },
+    {
+      "type": "p",
+      "text": "One of the fastest ways to burn out as a 3D printing service is absorbing CAD time into the part price. Measuring a broken automotive clip with digital calipers, modeling it in Fusion 360, printing a fit-check prototype, and adjusting a 0.4mm snap-fit tab is skilled engineering work—not $15 of plastic."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US CAD & STL Modification Rate Benchmarks",
+      "headers": ["Service Tier", "Typical Scope", "US Rate / Flat Fee", "Revisions Included"],
+      "rows": [
+        ["STL Cleanup / Scaling / Boolean Cut", "Resize, add text, split large mesh", "$15–$30 flat", "1 minor tweak"],
+        ["Simple Functional Part (Parametric)", "Brackets, spacers, mounts from sketch", "$45–$65/hr ($35 min)", "1–2 fit revisions"],
+        ["Reverse-Engineered Broken Part", "Caliper measurement + test print", "$65–$95/hr ($65 min)", "Up to 2 test iterations"],
+        ["Organic / Sculpted Mesh Editing", "Blender/ZBrush cosplay or figurine", "$75–$120/hr", "Milestone approvals"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Present CAD + Print Quotes Clearly"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Quote Design and Printing as two separate line items",
+          "text": "Line 1: 'CAD Modeling & Fit Prototype — $65.00'. Line 2: 'Production Print (PETG, 4 units) — $38.00'. This shows why unit #1 costs more and why reorders are cheap."
+        },
+        {
+          "name": "Define file ownership upfront",
+          "text": "Decide whether the client receives the STEP/STL source files (standard if they pay full CAD hourly rates) or if you retain the file and discount CAD for exclusive repeat orders."
+        },
+        {
+          "name": "Cap free revisions at two rounds",
+          "text": "State in writing: 'Includes up to 2 dimensional adjustments after test fit. Additional design changes bill at $60/hr.'"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Charge for the Test Print Too",
+      "text": "Reverse-engineering almost always takes 1–2 draft prints to dial in tolerances. Bake 1–2 prototype prints directly into your initial CAD minimum so you aren't eating filament and bed time.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should I charge per hour for 3D CAD design in the US?",
+      "a": "Freelance makers and small US print shops typically charge $45 to $75 per hour for basic mechanical CAD (brackets, enclosures) and $75 to $110+ per hour for complex reverse-engineering or organic sculpting."
+    },
+    {
+      "q": "Should I give the customer the STL or STEP file after designing it?",
+      "a": "If they paid your full hourly CAD rate, yes—handing over the STEP/STL file is standard. If you discounted the design fee expecting repeat print orders, specify upfront that you retain the source CAD file."
+    },
+    {
+      "q": "What if a customer only wants text added to an existing STL?",
+      "a": "Charge a flat $10–$20 customization fee rather than hourly engineering rates, since embossing text in Bambu Studio, PrusaSlicer, or Tinkercad takes only 5–10 minutes."
+    }
+  ]
+}

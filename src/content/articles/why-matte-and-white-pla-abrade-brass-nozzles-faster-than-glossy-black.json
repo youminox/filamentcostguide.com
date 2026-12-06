@@ -1,0 +1,84 @@
+{
+  "id": 268,
+  "slug": "why-matte-and-white-pla-abrade-brass-nozzles-faster-than-glossy-black",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "Why Matte and White PLA Abrade Brass Nozzles Faster Than Glossy Black",
+  "metaTitle": "Why Matte & White PLA Wear Out Brass Nozzles So Fast",
+  "metaDescription": "Titanium dioxide in white PLA and mineral fillers in matte PLA act like sandpaper on brass nozzles. See the wear math and when to switch to hardened steel.",
+  "primaryKeyword": "matte white pla nozzle wear",
+  "excerpt": "You do not need carbon fiber to ruin a brass nozzle. Titanium dioxide in bright white PLA and mineral chalk in matte PLA grind down brass 2x–3x faster.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-matte-and-white-pla-abrade-brass-nozzles-faster-than-glossy-black.webp",
+  "imageAlt": "White and matte gray PLA spools beside a brass nozzle and a hardened steel nozzle on a workshop scale",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments",
+  "relatedSlugs": [
+    "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments",
+    "how-often-should-you-replace-a-brass-3d-printer-nozzle",
+    "why-brass-extruder-gears-slip-on-abrasive-filaments-after-200-hours"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Abrasive Inside White and Matte Filaments"
+    },
+    {
+      "type": "p",
+      "text": "Most makers know glow-in-the-dark (strontium aluminate) and carbon-fiber filaments chew through brass. Few realize that everyday opaque white PLA and matte-finish PLA are also mildly abrasive. Bright white filament relies on high concentrations of titanium dioxide (TiO2, Mohs hardness ~6.0–6.5), while matte PLA uses mineral fillers like calcium carbonate or fine silica to scatter light. Both are harder than soft C36000 brass (Mohs ~3.5)."
+    },
+    {
+      "type": "table",
+      "caption": "Pigment Hardness & Brass Nozzle Wear Rate Comparison",
+      "headers": ["Filament Type", "Primary Additive", "Additive Hardness (Mohs)", "Brass Nozzle Life (kg)"],
+      "rows": [
+        ["Glossy Black / Natural PLA", "Carbon black / none", "1–2 (very soft)", "7–10 kg"],
+        ["Opaque Bright White PLA", "Titanium dioxide (TiO2)", "6.0–6.5", "2.5–4 kg"],
+        ["Matte / Pastel PLA", "Mineral chalk / silica", "3.0–7.0", "2–3.5 kg"],
+        ["Marble / Wood / CF PLA", "Stone dust / fibers", "6.0–9.0", "0.3–1.2 kg"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why High-Speed Printing Accelerates Pigment Wear"
+    },
+    {
+      "type": "p",
+      "text": "Pushing white or matte PLA at 200+ mm/s doubles the velocity of microscopic TiO2 particles scraping past the 0.4mm orifice wall. On a busy print farm cranking out white lithophanes, signage, or matte architectural models, a brass nozzle can drift from 0.40mm to 0.48mm in just 3 spools—silently ruining Z-seams and snap-fit tolerances."
+    },
+    {
+      "type": "callout",
+      "title": "Switch White & Matte Printers to Hardened Steel",
+      "text": "A $16 hardened steel nozzle handles 50+ kg of white and matte PLA without measurable orifice growth, saving you from constant Z-offset tweaks and scrap parts.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Protect Your Print Farm from Pigment Wear"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Assign matte PLA and bright white PLA jobs to printers already equipped with hardened steel or tungsten carbide nozzles.",
+        "Keep a +5°C to +8°C temperature offset in your matte/white filament profile when running hardened steel.",
+        "Inspect any brass nozzle used on white PLA every 2 spools instead of waiting for 5 spools."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do white PETG and white ABS also contain titanium dioxide?",
+      "a": "Yes. Virtually all opaque bright-white thermoplastics use titanium dioxide pigment and wear brass faster than translucent or black spools."
+    },
+    {
+      "q": "Will matte PLA wear down my extruder gears too?",
+      "a": "Over hundreds of hours, yes—especially soft brass extruder gears. Hardened steel drive gears last much longer on matte and white production lines."
+    },
+    {
+      "q": "Is silk PLA abrasive like matte PLA?",
+      "a": "Standard silk PLA uses elastomeric/shiny polymer blends rather than mineral chalk, so it is far less abrasive than matte PLA, though it still clogs more easily at low temps."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": 398,
+  "slug": "cost-breakdown-3d-printing-custom-model-train-scenery-and-buildings",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "Cost Breakdown: 3D Printing Custom Model Train Scenery and Buildings",
+  "metaTitle": "Cost to 3D Print Model Train Scenery & Buildings (2026)",
+  "metaDescription": "US cost breakdown for 3D printing HO, N, and O scale model railroad buildings, brick bridges, and detail kits using both FDM and 8K resin printers.",
+  "primaryKeyword": "cost to 3d print model train scenery",
+  "excerpt": "Model railroaders spend steadily on HO, N, and O scale bridges, depots, and tiny crate details. Here is how to price hybrid FDM + resin scenery kits.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/cost-breakdown-3d-printing-custom-model-train-scenery-and-buildings.webp",
+  "imageAlt": "3D printed HO scale model railroad brick depot building and resin-printed trackside crates on a US hobby workshop bench",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-resin-vs-fdm-printers-for-selling-custom-tabletop-miniatures",
+  "relatedSlugs": [
+    "best-resin-vs-fdm-printers-for-selling-custom-tabletop-miniatures",
+    "how-much-does-it-cost-to-3d-print-tabletop-terrain-and-dungeon-tiles",
+    "pricing-28mm-and-32mm-custom-miniatures-resin-material-washcure-labor"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hybrid Advantage: FDM Structures + Resin Details"
+    },
+    {
+      "type": "p",
+      "text": "Model railroaders in HO (1:87), N (1:160), and O (1:48) scales are perfectionists about brick mortar lines, roof shingles, and trackside clutter. Printing an entire HO-scale freight depot in resin is slow and brittle, whereas printing the walls on a 0.2mm/0.4mm FDM printer in matte gray PLA and pairing them with crisp resin-printed window frames, oil drums, and pallets gives you museum-grade detail at a fraction of the cost."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost Breakdown by Scale & Printer Type"
+    },
+    {
+      "type": "table",
+      "caption": "Model Train Scenery & Building Cost Breakdown (US Workshop Rates)",
+      "headers": ["Scenery Kit", "Process & Print Time", "Material + Consumables", "Wash/Cure/Clean ($30/hr)", "Total COGS", "Target Retail (Unpainted)"],
+      "rows": [
+        ["N-Scale Trackside Details (24-Piece Set)", "8K Resin (35g) / 1.8 hrs", "$1.40 + IPA/Gloves $0.85 + Wear $1.80", "10 min ($5.00)", "$9.05", "$22.95–$26.00"],
+        ["HO-Scale Brick Retaining Wall (4-Pack)", "FDM PLA (130g) / 4.2 hrs", "$2.86 + Wear $3.26 = $6.12", "4 min ($2.00)", "$8.12", "$24.00–$29.00"],
+        ["HO-Scale Freight Depot (Hybrid Kit)", "FDM (220g) + Resin (40g) / 8.5 hrs", "$4.84 + $1.60 + Wear $6.90 = $13.34", "16 min ($8.00)", "$21.34", "$49.95–$59.00"],
+        ["O-Scale Truss Bridge Section", "FDM PLA+ (460g) / 13 hrs", "$10.12 + Wear $10.08 = $20.20", "12 min ($6.00)", "$26.20", "$64.00–$75.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Forget Resin Wash, Cure & FEP Amortizing",
+      "text": "Resin itself is ~$0.035–$0.045/g, but IPA alcohol, nitrile gloves, paper towels, UV curing electricity, and FEP release film wear add $0.85–$1.50 per build plate. Always include consumables in your resin COGS.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "How to Price Unpainted Kits vs. Painted Diorama Pieces"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Sell unpainted gray-primed kits as your core catalog—model railroaders enjoy painting and weathering their own layouts, keeping your labor under 15 minutes per kit.",
+        "If a buyer requests custom hand-painted and weathered buildings, bill finishing labor separately at $35–$45/hr (typically +$45 to +$95 on top of the kit price).",
+        "Always check scale conversion math carefully: N (1:160), HO (1:87), S (1:64), and O (1:48) require adjusting wall thicknesses when scaling down so window mullions don't vanish below 0.6mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is resin or FDM better for 3D printing model train scenery?",
+      "a": "Use 8K resin for N-scale buildings and tiny HO/O-scale details (crates, figures, window sashes, streetlamps), and FDM PLA+ for large HO and O-scale bridges, tunnels, and building shells."
+    },
+    {
+      "q": "How much does it cost to 3D print an HO scale building?",
+      "a": "An average HO-scale depot or warehouse uses 180g–260g of PLA+ (~$4–$6 in filament) plus 6–9 hours of printer wear and cleanup, putting total unpainted COGS around $16–$22."
+    },
+    {
+      "q": "Should I ship 3D printed train buildings assembled or as flat-pack kits?",
+      "a": "Ship buildings as flat-pack wall/roof kits with alignment tabs. Flat-pack kits survive USPS shipping with zero breakage and cut box volume (and postage) by 50%."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": 174,
+  "slug": "petg-vs-asa-for-outdoor-us-signage-cost-uv-resistance-and-fumes",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "PETG vs ASA for Outdoor US Signage: Cost, UV Resistance, and Fumes",
+  "metaTitle": "PETG vs ASA for Outdoor US Signage: Cost, UV & Fumes",
+  "metaDescription": "Compare PETG vs. ASA for outdoor US signs, yard markers, and marine brackets—including spool price, UV lifespan, enclosure needs, and styrene fume control.",
+  "primaryKeyword": "petg vs asa outdoor cost comparison",
+  "excerpt": "ASA is the king of outdoor UV resistance, but it demands an enclosure and VOC filtration. Here is when $21/kg PETG is plenty—and when you must quote ASA.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/petg-vs-asa-for-outdoor-us-signage-cost-uv-resistance-and-fumes.webp",
+  "imageAlt": "Outdoor business house-number sign printed in black PETG beside an ASA sign on an enclosed 3D printer with an activated carbon exhaust filter",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-petg-filaments-for-functional-custom-brackets-and-mounts",
+  "relatedSlugs": [
+    "best-petg-filaments-for-functional-custom-brackets-and-mounts",
+    "when-to-switch-from-pla-to-petg-for-car-outdoor-and-kitchen-parts",
+    "pla-heat-deflection-temperature-55c-avoiding-warped-summer-shipments"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "PETG vs. ASA: Real Workshop Cost & Performance Comparison"
+    },
+    {
+      "type": "p",
+      "text": "When US small businesses order custom outdoor address plaques, trail markers, or solar-sensor brackets, sellers often debate between PETG and ASA. Both survive rain and freeze-thaw cycles far better than PLA, but they carry very different equipment, ventilation, and per-part pricing requirements."
+    },
+    {
+      "type": "table",
+      "caption": "Outdoor Signage & Bracket Comparison: PETG vs. ASA (200g Sign)",
+      "headers": ["Factor", "PETG", "ASA (Acrylonitrile Styrene Acrylate)", "Winner for Most Shops"],
+      "rows": [
+        ["2026 US Spool Price (1kg)", "$19.00–$24.00", "$28.00–$36.00", "PETG (saves ~$0.01/g)"],
+        ["Heat Deflection (HDT)", "~72°C (162°F)", "~95°C (203°F)", "ASA (black parts in Sun Belt)"],
+        ["UV / Sun Lifespan", "2–4 years (fades slowly)", "5–10+ years (UV stabilized)", "ASA"],
+        ["Enclosure & Ventilation", "Open frame, zero styrene fumes", "Enclosed 45°C+ chamber + HEPA/Carbon", "PETG (zero extra CapEx)"],
+        ["200g Sign Total Cost (Material + Power + Filter)", "$4.65", "$7.45 (+ warp scrap risk)", "PETG for shaded/mild zones"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When PETG Is the Smarter Commercial Choice"
+    },
+    {
+      "type": "p",
+      "text": "For shaded porch signs, garden stakes, mailbox brackets in northern states, or parts you can spray with a quick UV-blocking clear coat, PETG delivers 85% of ASA's outdoor durability at 35% lower cost—with zero toxic styrene fumes in a home workshop. A $6 can of Rust-Oleum Matte UV Clear Coat extends PETG's outdoor colorfastness dramatically."
+    },
+    {
+      "type": "h2",
+      "text": "When You Must Upgrade the Quote to ASA"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Direct-sun black/dark signage in AZ, TX, FL, or NV where surface temps exceed 160°F (71°C).",
+        "Commercial B2B exterior hardware requiring a 5+ year warranty without yellowing or embrittlement.",
+        "Parts needing acetone vapor smoothing or tight high-temp automotive engine-bay mounting."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Print ASA in an Unvented Living Space",
+      "text": "ASA emits styrene and ultrafine particles during printing. If you quote ASA orders, run an enclosed printer with an external window exhaust duct or a recirculating activated-carbon scrubber—and add $4–$6 per order to cover filter wear and 100°C bed electricity.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does white PETG yellow outdoors in the sun?",
+      "a": "Pure white PETG holds up better than PLA, though after 2–3 years of intense southern UV it can slightly dull or chalk. Black or gray PETG hides UV aging much longer."
+    },
+    {
+      "q": "Is ASA harder to print than PETG?",
+      "a": "Yes. ASA requires a 95°C–105°C heated bed, a warm enclosed chamber to stop large flat signs from warping, and careful draft control."
+    },
+    {
+      "q": "How much more electricity does ASA use than PETG?",
+      "a": "Holding a bed at 100°C instead of 75°C adds roughly 60W–90W continuous draw—about $0.06–$0.09 extra on a 5-hour print at $0.16/kWh."
+    }
+  ]
+}

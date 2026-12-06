@@ -1,0 +1,90 @@
+{
+  "id": 153,
+  "slug": "how-to-use-leftover-50g150g-spool-ends-without-wasting-material",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How to Use Leftover 50g–150g Spool Ends Without Wasting Material",
+  "metaTitle": "How to Use Leftover 50g–150g Spool Ends Without Wasting Material",
+  "metaDescription": "Turn 50g–150g filament spool ends into high-margin small parts, swatches, and multi-plate runs instead of writing off $3–$5 per spool.",
+  "primaryKeyword": "using leftover filament spool ends",
+  "excerpt": "Tossing or shelving 80g spool ends silently adds 8%–12% to your effective filament cost. Here is how US print farms monetize every last gram.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-use-leftover-50g150g-spool-ends-without-wasting-material.webp",
+  "imageAlt": "Rack of nearly empty 1kg filament spools with 50g to 150g tails next to a tray of small 3D printed cable clips and keychains",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-filament-sample-packs-for-client-color-matching",
+  "relatedSlugs": [
+    "best-filament-sample-packs-for-client-color-matching",
+    "how-spool-tare-weight-varies-by-brand-plastic-vs-cardboard-spools",
+    "how-to-build-a-paid-client-filament-swatch-library-under-40"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Cost of Shelved Spool Tails"
+    },
+    {
+      "type": "p",
+      "text": "Most home-based 3D print shops have a shelf of spools with 60g to 140g left on them—too little for a 200g paid order, too much to throw away. On a $22.00 1kg spool, leaving 100g unused means you paid $2.20 for nothing and effectively raised your material cost on the first 900g from $0.022/g to $0.0244/g. Across 50 spools a year, that is $110 in dead inventory."
+    },
+    {
+      "type": "h2",
+      "text": "5 Profitable Ways to Burn Through 50g–150g Ends"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Batch small add-on SKUs: Cable combs, bag clips, SD card holders, and keycaps use 6g–18g each and bundle cleanly as $4–$8 upsells.",
+        "Print client color swatches and test coupons: A 12g swatch card lets you build a sales kit without cutting into fresh full spools.",
+        "Run AMS or runout-sensor auto-continue on hidden/internal parts: Combine two 120g tails of the same material (e.g., two PLA+ colors) for internal jigs, prototypes, or painted props.",
+        "Produce workshop fixtures: Calibration blocks, desiccant pods, and gridfinity bins for your own packing station absorb odd colors.",
+        "Offer 'Mystery Color' discount listings: Many Etsy buyers happily pay 15% less for organizers or planters printed in random studio colors."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Value Recovery From a 100g Leftover Tail ($22/kg Spool = $2.20 Material)",
+      "headers": ["Use Strategy", "Grams Used", "Output Yield", "Est. Retail / Value", "Net Material Recovery"],
+      "rows": [
+        ["Throw away / shelf indefinitely", "0g", "0 parts", "$0.00", "-$2.20 sunk cost"],
+        ["Workshop Gridfinity bins", "95g", "2 bins", "$12.00 avoided purchase", "+$12.00 shop value"],
+        ["Small Etsy add-ons (12g cable clips)", "96g", "8 clips", "$24.00 (@ $3/ea)", "+$21.80 gross margin"],
+        ["Client color swatch cards (10g ea)", "90g", "9 swatches", "Closes $150+ B2B quotes", "High conversion ROI"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Guess Remaining Grams by Eye",
+      "text": "Keep a laminated tare-weight chart next to your gram scale. Subtracting the empty spool weight (typically 135g–240g) tells you within 3g whether a tail can finish a 78g plate without mid-print runout.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Safe Runout Workflow for Unattended Prints"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Weigh the partial spool on a 0.1g digital scale and subtract the manufacturer's empty spool tare weight.",
+        "Verify your slicer's total filament estimate—including purge line, skirt, and supports—is at least 10g below your net remaining weight.",
+        "If using a filament runout sensor to splice into a fresh spool, confirm both spools are the exact same brand and resin (e.g., eSUN PLA+ to eSUN PLA+) so nozzle temps and shrinkage match."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I weld filament ends together with a splicer tool?",
+      "a": "Filament welders work for non-cosmetic prototypes, but a slightly thick weld joint can jam inside tight PTFE bowden tubes or AMS gears. Using a runout sensor or dedicating tails to small single-plate SKUs is far more reliable."
+    },
+    {
+      "q": "Can I mix PLA and PETG on the same print using auto-runout?",
+      "a": "No. PLA and PETG do not bond well to each other and require different nozzle and bed temperatures, which will cause delamination right at the transition layer."
+    },
+    {
+      "q": "How much buffer should I leave between scale weight and slicer weight?",
+      "a": "Always leave at least a 10g–15g safety buffer to account for slicer rounding, purge lines, and minor tare-weight variance between spool batches."
+    }
+  ]
+}

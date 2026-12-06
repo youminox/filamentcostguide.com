@@ -1,0 +1,85 @@
+{
+  "id": 304,
+  "slug": "using-support-interface-z-distance-tuning-to-slash-post-processing-time",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Using Support Interface Z-Distance Tuning to Slash Post-Processing Time",
+  "metaTitle": "Support Interface Z-Distance Tuning to Cut Cleanup Time",
+  "metaDescription": "Dial in Top Z Distance, interface spacing, and cooling in OrcaSlicer and PrusaSlicer so supports pop off in seconds instead of gouging parts.",
+  "primaryKeyword": "support z distance tuning easy removal",
+  "excerpt": "Default slicer support settings often fuse to overhangs, turning a 30-second cleanup into 15 minutes of gouging and sanding. Here is the Z-distance math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/using-support-interface-z-distance-tuning-to-slash-post-processing-time.webp",
+  "imageAlt": "Close-up of a freshly printed PLA bracket on a workbench with tree supports popping off cleanly in one piece beside precision flush cutters",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-flush-cutters-for-clean-3d-print-support-removal",
+  "relatedSlugs": [
+    "best-flush-cutters-for-clean-3d-print-support-removal",
+    "how-to-remove-tree-supports-cleanly-without-gouging-outer-walls",
+    "how-to-use-plapetg-dual-material-support-interface-for-zero-scar-bottoms"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Top Z Distance Controls 80% of Your Cleanup Labor"
+    },
+    {
+      "type": "p",
+      "text": "Top Z Distance (called Top Contact Z Distance in PrusaSlicer and Top Z Distance in Bambu Studio / OrcaSlicer) is the vertical air gap between the top of your support interface roof and the bottom of your model's overhang. If the gap is too small, the hot nozzle welds the overhang to the support; if it is too large, the overhang droops into spaghetti. Dialing this single number to match your layer height cuts manual pry-and-sand time dramatically."
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Top Z Distance Starting Points (0.20mm Layer Height, 0.4mm Nozzle)",
+      "headers": ["Material", "Top Z Distance", "Interface Layers", "Interface Pattern Spacing", "Expected Removal Effort"],
+      "rows": [
+        ["Standard PLA / PLA+", "0.20mm – 0.24mm", "2 – 3 layers", "0.2mm – 0.3mm", "Pops off by hand in 10–20 sec"],
+        ["Matte / Silk PLA", "0.22mm – 0.25mm", "2 layers", "0.25mm", "Clean peel, minimal whitening"],
+        ["PETG (Sticky)", "0.25mm – 0.28mm", "2 layers", "0.35mm – 0.40mm", "Needs flush cutters, avoids tearing"],
+        ["ABS / ASA", "0.20mm – 0.22mm", "2 – 3 layers", "0.25mm", "Crisp snap while warm"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four Slicer Tweaks That Work Together with Z-Distance"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Set Support/Object XY Distance to 0.35mm–0.45mm so vertical walls don't weld to adjacent tree branches.",
+        "Enable 100% fan speed on support interfaces (or at least 70% on PETG) so the bridge layer cools slightly before touching the support roof.",
+        "Use Concentric or Rectilinear interface patterns at 0.25mm spacing for flat undersides instead of zero-spacing solid roofs that act like glue.",
+        "Test on a 15-minute 25mm overhang coupon whenever switching filament brands—moisture-soaked PLA bonds noticeably harder than dry PLA."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Batch Farm Math: 4 Minutes Saved Per Part",
+      "text": "On a 100-unit Etsy order, shaving just 4 minutes of support-scraping and sanding per part saves 6.67 hours of manual labor. At a $30/hour US shop rate, one 15-minute Z-distance calibration test saves $200 on a single batch.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "When to Use Flush Cutters Instead of Pulling"
+    },
+    {
+      "type": "p",
+      "text": "Even with a tuned 0.24mm Z-distance, never yank supports sideways off thin 2-wall features or delicate pegs. Slide micro flush cutters under the support interface edge to break the perimeter bond first, then peel the remaining roof away from the center."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should Top Z Distance be a multiple of my layer height?",
+      "a": "Modern slicers like OrcaSlicer and PrusaSlicer can adjust the support top height independently of the model layer grid, so values like 0.22mm or 0.24mm work even when printing at 0.20mm layer height."
+    },
+    {
+      "q": "Why do my supports still fuse to PETG at 0.20mm Z-distance?",
+      "a": "PETG has high layer-to-layer adhesion and stays molten longer. Increase Top Z Distance to 0.26mm–0.28mm and widen interface spacing to 0.35mm–0.40mm."
+    },
+    {
+      "q": "Does increasing Top Z Distance make the bottom of overhangs rougher?",
+      "a": "Slightly—a 0.24mm gap leaves rounder bottom extrusions than a 0.15mm gap, which is why you balance it with a denser 0.25mm interface pattern and high bridge cooling."
+    }
+  ]
+}

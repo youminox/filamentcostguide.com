@@ -1,0 +1,80 @@
+{
+  "id": 299,
+  "slug": "super-glue-vs-2-part-epoxy-vs-plastic-welding-for-multi-part-props",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Super Glue vs 2-Part Epoxy vs Plastic Welding for Multi-Part Props",
+  "metaTitle": "Super Glue vs 2-Part Epoxy vs Plastic Welding for 3D Prints",
+  "metaDescription": "Joining large multi-part PLA helmets or props? Compare CA super glue, 2-part epoxy, and plastic welding on bond strength, seam gap filling, and cost.",
+  "primaryKeyword": "best method to glue multi part 3d prints",
+  "excerpt": "Choosing the wrong adhesive means a $180 cosplay prop snapping at a convention. Here is how CA glue, epoxy, and plastic welding compare.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/super-glue-vs-2-part-epoxy-vs-plastic-welding-for-multi-part-props.webp",
+  "imageAlt": "Workbench setup showing CA super glue gel, 2-part epoxy syringe, and a plastic welding iron joining two 3D printed helmet halves",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-glues-and-epoxies-for-bonding-multi-part-pla-and-petg-prints",
+  "relatedSlugs": [
+    "best-glues-and-epoxies-for-bonding-multi-part-pla-and-petg-prints",
+    "why-super-glue-leaves-white-fogging-on-dark-pla-and-how-to-prevent-it",
+    "how-to-friction-weld-3d-prints-using-a-rotary-tool-and-scrap-filament"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Matching the Bonding Method to the Joint Load"
+    },
+    {
+      "type": "p",
+      "text": "Large helmets, swords, and architectural models get split into 4 to 12 bed-sized pieces. A lot of makers reach for thin super glue on every seam—only to discover that cyanoacrylate (CA) is brittle under impact and fails completely across slightly warped 0.5mm gaps."
+    },
+    {
+      "type": "table",
+      "caption": "Adhesive & Welding Comparison for Multi-Part PLA and PETG Prints",
+      "headers": ["Bonding Method", "Gap-Filling Ability", "Impact / Drop Strength", "Set Time", "US Cost Per Prop"],
+      "rows": [
+        ["CA Super Glue (Gel + Activator)", "Poor–Fair (<0.2 mm)", "Brittle (snaps if dropped)", "5–15 seconds", "$1.50 – $2.50"],
+        ["5-Min / 30-Min 2-Part Epoxy", "Excellent (up to 2 mm)", "High (tough & slightly flexy)", "5–30 min clamp", "$2.50 – $4.00"],
+        ["Soldering / Filament Plastic Welding", "Excellent (melts own plastic)", "Very High (monolithic seam)", "Instant (once cool)", "<$0.25 (scrap filament)"],
+        ["3D Gloop! / Solvent Weld (PLA/ABS)", "Fair (thick gel)", "Highest (chemical fusion)", "10–20 min", "$3.00 – $5.00"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Hybrid Pro Method for Large Cosplay Helmets"
+    },
+    {
+      "type": "p",
+      "text": "Full-time US prop builders rarely rely on just one method. Combining alignment pins, CA gel for instant tacking, and epoxy or interior plastic welding gives you fast assembly AND bombproof durability:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Always add 4mm alignment dowel holes or printed keys in your slicer split so halves lock flush without sliding.",
+        "Use thick CA gel + activator on 2–3 small tack spots—or 2-part epoxy along the main flange—to align the outside seam cleanly.",
+        "Reinforce the unseen interior seam by melting scrap PLA filament across the joint with a flat-tip soldering iron (at 220C) or backing it with fiberglass drywall tape + epoxy."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "PETG Doesn't Like Standard Super Glue",
+      "text": "PETG's slick, chemically resistant surface often pops loose from regular CA super glue. For multi-part PETG brackets or props, always scuff with 120-grit sandpaper and use 2-part epoxy or plastic welding.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does 5-minute epoxy hold as well as 30-minute epoxy?",
+      "a": "30-minute epoxy penetrates slightly better and cures a bit tougher, while 5-minute epoxy is plenty strong for PLA props and saves 25 minutes of clamping labor per joint."
+    },
+    {
+      "q": "Should I sand the glue seam before applying epoxy?",
+      "a": "Yes—a quick 5-second scuff with 120-grit paper and an IPA wipe doubles mechanical grip on smooth bottom-layer or PEI-side faces."
+    },
+    {
+      "q": "Is plastic welding safe indoors?",
+      "a": "Melt PLA at 210C–230C (not 400C!) so it doesn't smoke or burn, and always run a fume extractor or open window."
+    }
+  ]
+}

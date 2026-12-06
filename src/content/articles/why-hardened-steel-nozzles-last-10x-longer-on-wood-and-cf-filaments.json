@@ -1,0 +1,86 @@
+{
+  "id": 287,
+  "slug": "why-hardened-steel-nozzles-last-10x-longer-on-wood-and-cf-filaments",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "Why Hardened Steel Nozzles Last 10x Longer on Wood and CF Filaments",
+  "metaTitle": "Hardened Steel Nozzle Lifespan on Wood & Carbon-Fiber Filaments",
+  "metaDescription": "Brass nozzles wear out in under 250g of carbon-fiber or glow filament. See the hardness math and cost per kg of hardened steel vs brass.",
+  "primaryKeyword": "hardened steel nozzle lifespan abrasive",
+  "excerpt": "A single 1kg spool of CF-PETG or wood PLA can destroy three brass nozzles. Here is the Rockwell hardness math behind hardened steel's 10x+ lifespan.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-hardened-steel-nozzles-last-10x-longer-on-wood-and-cf-filaments.webp",
+  "imageAlt": "Worn oval-orifice brass nozzle beside a fresh dark hardened steel nozzle and a spool of matte carbon-fiber filament",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments",
+  "relatedSlugs": [
+    "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments",
+    "brass-vs-hardened-steel-vs-tungsten-carbide-nozzle-cost-per-1000-hours",
+    "why-hardened-steel-nozzles-need-5c-to-10c-higher-temperature"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Abrasive Fillers Chew Through Soft Brass"
+    },
+    {
+      "type": "p",
+      "text": "Standard C360 brass sits around 120–150 Vickers hardness (roughly 3–4 on the Mohs scale). Chopped carbon fibers, glass fibers, strontium aluminate (glow-in-the-dark), and even wood-flour particles act like liquid sandpaper as they are forced through a 0.4mm bore under extruder pressure."
+    },
+    {
+      "type": "p",
+      "text": "After just 150g to 300g of CF-PETG or glow PLA, a brass nozzle's 0.40mm hole erodes to 0.55mm+ and the tip flat rounds off—ruining dimensional tolerances and causing sudden stringing mid-order."
+    },
+    {
+      "type": "table",
+      "caption": "Nozzle Lifespan & Consumable Cost Per 1kg Abrasive Spool (US Pricing)",
+      "headers": ["Nozzle Type", "Hardness (HRC / Vickers)", "Lifespan on CF / Glow Filament", "Nozzle Cost", "Nozzle Cost Per 1kg Spool"],
+      "rows": [
+        ["Standard Brass", "~130 HV (Soft)", "0.2 – 0.4 kg", "$2.00", "$5.00 – $10.00/kg"],
+        ["Hardened Tool Steel (SKD11)", "60–64 HRC (~750 HV)", "4 – 10+ kg", "$11.00", "$1.10 – $2.75/kg"],
+        ["Tungsten Carbide", "~1,600 HV", "50+ kg", "$40.00", "<$0.80/kg"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Cost of Brass Wear: Failed Tolerances"
+    },
+    {
+      "type": "p",
+      "text": "The nozzle itself only costs $2, so beginners think swapping brass frequently is cheap. What actually kills margin is scrap: when a brass orifice widens from 0.40mm to 0.52mm halfway through a $45 carbon-fiber drone frame batch, every press-fit bearing hole prints undersized and goes straight into the trash."
+    },
+    {
+      "type": "callout",
+      "title": "Use 0.6mm Hardened Steel for Wood & CF Blends",
+      "text": "Long wood fibers and chopped carbon strands bridge across a 0.4mm bore and cause random jams. A 0.6mm hardened steel nozzle gives fibers room to pass cleanly while still holding crisp walls.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "2 Quick Adjustments When Switching to Hardened Steel"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Bump nozzle temperature by +5C to +10C because hardened steel conducts heat ~5x slower than brass.",
+        "Also upgrade brass extruder gears to hardened steel gears—abrasive filaments chew up brass drive gears just as fast as brass nozzles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does matte PLA count as an abrasive filament?",
+      "a": "Yes, mildly. Matte and white PLAs use mineral fillers and titanium dioxide that wear brass noticeably faster than glossy black PLA, though not as aggressively as carbon fiber."
+    },
+    {
+      "q": "Can I leave a hardened steel nozzle installed for regular PLA too?",
+      "a": "Yes. Just keep a separate hardened-steel filament profile that adds +5C to +8C and caps Max Volumetric Speed slightly lower than brass."
+    },
+    {
+      "q": "How do I know when a hardened steel nozzle is finally worn out?",
+      "a": "Check Z-offset and outer wall gloss after every 5kg of abrasive filament. If you have to lower Z-offset by >0.10mm or holes start printing tight, the tip has finally worn."
+    }
+  ]
+}

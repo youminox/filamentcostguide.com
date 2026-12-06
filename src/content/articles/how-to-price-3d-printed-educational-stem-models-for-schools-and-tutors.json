@@ -1,0 +1,84 @@
+{
+  "id": 395,
+  "slug": "how-to-price-3d-printed-educational-stem-models-for-schools-and-tutors",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price 3D Printed Educational STEM Models for Schools and Tutors",
+  "metaTitle": "Pricing 3D Printed STEM Models for Schools & Tutors (2026)",
+  "metaDescription": "How to quote classroom sets of 3D printed anatomy models, molecule kits, and geometry manipulatives for US K-12 schools, tutors, and universities.",
+  "primaryKeyword": "pricing 3d printed stem models schools",
+  "excerpt": "Teachers and STEM tutors buy classroom sets of 15–30 manipulatives on purchase orders. Here is how to price batch PLA+ kits, magnet assembly, and Net-30 terms.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-3d-printed-educational-stem-models-for-schools-and-tutors.webp",
+  "imageAlt": "Colorful 3D printed PLA+ educational STEM geometry manipulatives, molecule models, and anatomical cross-sections on a US classroom prep table",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-3d-printers-for-starting-a-profitable-etsy-print-shop",
+  "relatedSlugs": [
+    "best-3d-printers-for-starting-a-profitable-etsy-print-shop",
+    "how-to-price-batch-3d-printed-calibration-and-sample-kits-for-startups",
+    "how-to-quote-architectural-scale-models-for-real-estate-developers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Classroom-Grade Durability & School Purchase Order Math"
+    },
+    {
+      "type": "p",
+      "text": "K-12 teachers, homeschool co-ops, and STEM tutors rarely buy single models—they buy classroom sets of 15 to 30 fraction blocks, magnetic DNA helices, or snap-together planetary gearboxes. Because 30 middle-schoolers will drop these models on linoleum floors, printing thin 2-wall PLA leads to instant breakage. You must budget for tough PLA+ or PETG ($0.024/g) with 4 perimeters and 25%+ infill."
+    },
+    {
+      "type": "p",
+      "text": "Selling to public schools also introduces administrative overhead: W-9 vendor onboarding, itemized PDF quotes, and sometimes Net-30 purchase orders (POs) instead of instant credit card checkout."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost Breakdown: Single Tutor Kit vs. 20-Student Class Pack"
+    },
+    {
+      "type": "table",
+      "caption": "Educational STEM Model Pricing Matrix (PLA+ / PETG @ $0.024/g)",
+      "headers": ["STEM Kit", "Weight & Print Time", "Filament + Power + Wear", "Magnets, Bins & Labor", "Total COGS", "Quote (Single / 20-Pack)"],
+      "rows": [
+        ["Magnetic Fraction & Geometry Tile Set", "95g / 2.4 hrs", "$2.28 + $1.86 = $4.14", "Magnets + Bag + 5 min = $3.40", "$7.54", "$22.00 / $320.00 ($16/ea)"],
+        ["Snap-Together Gear Ratio Kit (8 Gears)", "110g / 2.8 hrs", "$2.64 + $2.17 = $4.81", "Pins + Box + 6 min = $3.80", "$8.61", "$24.95 / $360.00 ($18/ea)"],
+        ["Color-Coded Animal Cell Cross-Section", "230g / 6.5 hrs", "$5.52 + $5.04 = $10.56", "Labels + 10 min = $5.60", "$16.16", "$44.00 / $680.00 ($34/ea)"],
+        ["Braille & Tactile Map Learning Plate", "160g / 4.8 hrs", "$3.84 + $3.72 = $7.56", "QC Sanding + 8 min = $4.50", "$12.06", "$34.00 / $520.00 ($26/ea)"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Age-Safety & Choking Hazard Labeling",
+      "text": "Any STEM kit with small loose gears, pins, or neodymium magnets must carry a clear 'Ages 8+ / Not for Children Under 3: Small Parts Choking Hazard' warning on the storage tub and invoice. For elementary classrooms, design single-piece captured or oversized (>1.75 in) parts.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "How to Win School District & Tutor Reorders"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pack classroom sets inside labeled latching plastic tote bins ($3.50 each) so teachers can stack and store them without losing pieces.",
+        "Add a 10% administrative buffer on Net-30 school district POs to cover waiting 30–45 days for check/ACH settlement.",
+        "Include a free 1-page printable worksheet PDF or replacement-part guarantee ('Lost a gear? We mail spares for $2') to lock in annual school budgets."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much discount should I give schools for a 20-unit STEM kit order?",
+      "a": "A 20%–25% volume discount on 20-student classroom packs keeps your gross margin around 50% while fitting nicely inside typical $300–$500 teacher classroom supply grants."
+    },
+    {
+      "q": "Should I accept Net-30 Purchase Orders from US schools?",
+      "a": "Yes, for established public school districts or universities over $300, provided you get a signed official PO first. For orders under $300, ask for a school P-card (credit card) upfront."
+    },
+    {
+      "q": "What filament is best for classroom STEM manipulatives?",
+      "a": "Matte or standard PLA+ in bright primary colors is easy to print in bulk and rigid enough for gears and geometry tiles. Use PETG if parts will be sanitized frequently in warm water."
+    }
+  ]
+}

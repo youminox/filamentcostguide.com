@@ -1,0 +1,101 @@
+{
+  "id": 103,
+  "slug": "profit-margin-vs-markup-in-3d-printing-why-makers-undercharge",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "Profit Margin vs Markup in 3D Printing: Why Makers Undercharge",
+  "metaTitle": "Profit Margin vs Markup in 3D Printing: Stop Undercharging",
+  "metaDescription": "Confusing 50% markup with 50% profit margin quietly cuts your 3D printing profit by a third. Learn the exact US pricing formulas and conversion table.",
+  "primaryKeyword": "profit margin vs markup 3d printing",
+  "excerpt": "A 50% markup only gives you a 33.3% profit margin—barely enough to survive marketplace fees and failed prints. Here is how to fix your math.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/profit-margin-vs-markup-in-3d-printing-why-makers-undercharge.webp",
+  "imageAlt": "Maker workshop notebook with margin vs markup equations beside a calculator and a finished 3D printed gear",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-printing-business-books-and-pricing-guides-for-makers",
+  "relatedSlugs": [
+    "best-3d-printing-business-books-and-pricing-guides-for-makers",
+    "how-to-calculate-3d-print-cost-complete-formula-for-us-makers",
+    "how-to-price-custom-3d-prints-on-etsy-after-2026-seller-fees"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Math Mistake That Costs Makers Thousands"
+    },
+    {
+      "type": "p",
+      "text": "Ask ten Etsy or local 3D print sellers how they price a $12.00 production cost, and most say: 'I add 50% for a 50% profit margin, so I charge $18.00.' That is a 50% markup, not a 50% margin. Your actual gross margin on an $18.00 sale with $12.00 cost is ($18 − $12) / $18 = 33.3%."
+    },
+    {
+      "type": "p",
+      "text": "Once Etsy or Shopify fees (10%–14%) and occasional reprints hit that 33.3% margin, you are left working for near-minimum wage."
+    },
+    {
+      "type": "table",
+      "caption": "Markup vs Gross Margin Conversion Table (Assuming $12.00 Production Cost)",
+      "headers": ["Desired Gross Margin", "Required Markup %", "Formula Multiplier", "Selling Price on $12 Cost", "Gross Profit"],
+      "rows": [
+        ["33.3%", "50%", "Cost × 1.50", "$18.00", "$6.00"],
+        ["40.0%", "66.7%", "Cost / 0.60", "$20.00", "$8.00"],
+        ["50.0%", "100%", "Cost / 0.50", "$24.00", "$12.00"],
+        ["60.0%", "150%", "Cost / 0.40", "$30.00", "$18.00"],
+        ["66.7%", "200%", "Cost / 0.333", "$36.00", "$24.00"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Two Formulas Every Print Shop Should Memorize"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Margin Formula: Price = Total Cost / (1 − Desired Margin). For a 55% margin on a $10.00 part, $10.00 / 0.45 = $22.22.",
+        "Markup Check: Markup % = (Price − Cost) / Cost. On that $22.22 sale, your markup is 122.2%, not 55%."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Why Margin Matters More Than Markup for Platforms",
+      "text": "Marketplaces like Etsy, eBay, and Amazon take their percentage cut from your final selling price (top-line revenue), not from your cost. Calculating your own profit as a margin of the selling price keeps your math apples-to-apples with platform fees.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Audit Your Current Catalog in 10 Minutes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "List your top 5 best-selling prints",
+          "text": "Write down your true landed cost (filament, electricity, machine wear, labor, and packaging) for each item."
+        },
+        {
+          "name": "Subtract marketplace and payment fees",
+          "text": "Deduct Etsy/Shopify fees (~10%–13%) from your selling price to find your net revenue per order."
+        },
+        {
+          "name": "Check net margin against a 40% floor",
+          "text": "Any SKU yielding under 40% net margin before income tax needs a price increase, faster print profile, or multi-pack bundling."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between 50% markup and 50% margin?",
+      "a": "A 50% markup multiplies your cost by 1.50 (a $10 cost sells for $15, giving $5 profit = 33.3% margin). A 50% margin divides cost by 0.50 (a $10 cost sells for $20, giving $10 profit = 50% margin)."
+    },
+    {
+      "q": "Is a 100% markup too high for 3D printed products?",
+      "a": "No. A 100% markup equals a 50% gross margin, which is standard for small-batch US manufacturing and e-commerce once you account for platform fees, ad spend, and failed prints."
+    },
+    {
+      "q": "Should I calculate margin before or after shipping?",
+      "a": "Calculate product margin on the item price plus any built-in handling buffer, and treat actual carrier postage as a pass-through—unless you offer 'free shipping,' in which case postage must be added to your cost."
+    }
+  ]
+}

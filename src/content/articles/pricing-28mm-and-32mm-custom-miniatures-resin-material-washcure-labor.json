@@ -1,0 +1,86 @@
+{
+  "id": 364,
+  "slug": "pricing-28mm-and-32mm-custom-miniatures-resin-material-washcure-labor",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "Pricing 28mm and 32mm Custom Miniatures: Resin Material + Wash/Cure Labor",
+  "metaTitle": "Pricing 28mm & 32mm Resin Miniatures (Resin + Wash/Cure Math)",
+  "metaDescription": "A 32mm resin mini only uses $0.28 of photopolymer resin, yet shops go broke pricing them at $2. See the real IPA, FEP wear, and support-removal labor math.",
+  "primaryKeyword": "pricing 3d printed tabletop miniatures",
+  "excerpt": "A 32mm tabletop hero uses just 10ml of resin ($0.30)—but gloved support removal, IPA wash cycles, UV curing, and failed-print risk are 85% of your real cost.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/pricing-28mm-and-32mm-custom-miniatures-resin-material-washcure-labor.webp",
+  "imageAlt": "Row of cured gray 32mm resin tabletop miniatures beside an automated wash and cure station and nitrile gloves on a US print shop bench",
+  "amazonProductFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-wash-and-cure-stations-for-commercial-resin-print-shops",
+  "relatedSlugs": [
+    "best-wash-and-cure-stations-for-commercial-resin-print-shops",
+    "best-resin-vs-fdm-printers-for-selling-custom-tabletop-miniatures",
+    "how-much-does-it-cost-to-3d-print-tabletop-terrain-and-dungeon-tiles"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Resin Volume Is the Smallest Part of Miniature Cost"
+    },
+    {
+      "type": "p",
+      "text": "At $28 per 1,000ml bottle of ABS-like tough resin ($0.028/ml), a standard 32mm D&D miniature plus supports uses only 8ml to 14ml—just $0.22 to $0.39 in liquid resin. That misleadingly low number tricks new sellers into listing minis for $2.50 each."
+    },
+    {
+      "type": "p",
+      "text": "Unlike FDM prints that pop off a PEI sheet ready to ship, every resin build plate requires nitrile gloves, two-stage 99% IPA washing, warm-water support removal, UV curing, and periodic FEP/ACF film and LCD screen replacement."
+    },
+    {
+      "type": "h2",
+      "text": "True Per-Miniature Cost Breakdown (12-Mini Plate Batch)"
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Resin Shop Cost Per 32mm Miniature (Batched 12 Per Plate, $30/hr Labor)",
+      "headers": ["Cost Component", "Batch Math (12 Minis)", "Cost Per Mini", "Notes"],
+      "rows": [
+        ["ABS-Like Resin (incl. supports)", "144ml x $0.028/ml", "$0.34", "Includes 25% support & drain waste"],
+        ["99% IPA + Gloves + Shop Towels", "$1.80 per wash cycle", "$0.15", "2-stage dirty + clean IPA bath"],
+        ["FEP Film, LCD & Machine Wear", "3.5 hr print @ $1.10/hr", "$0.32", "Accounts for $25 FEP & $120 LCD life"],
+        ["Post-Processing & Support Removal", "24 min batch (2 min/mini)", "$1.00", "Warm water soak, clip, cure, inspect"],
+        ["10% Misprint / Broken Sword Buffer", "10% of $1.81", "$0.18", "Thin spears & capes snap easily"],
+        ["Total Production Cost Per Mini", "Before Etsy fees & box", "$1.99", "Never sell below $5.50–$8.00 retail"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Always Pack the Build Plate Full",
+      "text": "MSLA resin printers cure an entire layer at once, so printing 12 miniatures takes the exact same 3.5 hours as printing 1 miniature. Batching orders onto full plates cuts your machine wear and wash/cure labor per mini by over 75%.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Recommended US Retail Tiers by Scale"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Standard 28mm/32mm Hero or Monster: $6.50 – $9.50 each (or $24–$32 for a 5-pack squad).",
+        "Large 50mm–75mm Boss / Cavalry Model: $16.00 – $28.00 (uses 45ml–90ml hollowed resin + 8 min support cleanup).",
+        "Huge 100mm+ Display Dragon / Diorama: $45.00 – $85.00+ (requires drain holes, multi-part test-fitting, and double-boxed foam)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use standard resin or ABS-like resin for paid miniatures?",
+      "a": "Always use ABS-like or a 80/20 ABS-like + tough resin blend. Standard brittle resin shatters in USPS mailers when a sword or staff takes a light bump."
+    },
+    {
+      "q": "How much does an automated Wash & Cure station save per batch?",
+      "a": "A dedicated commercial wash-and-cure station cuts active hands-on agitation and curing time by 8–12 minutes per plate—saving $4 to $6 in labor every single run."
+    },
+    {
+      "q": "Do I charge extra for curing and removing supports?",
+      "a": "Never ship uncured resin—it is a toxic skin irritant and cracks in transit. Build wash, cure, and support removal into your base price, and offer 'Unassembled Multi-Part' only on huge 100mm+ kits."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": 267,
+  "slug": "how-input-shaping-and-pressure-advance-let-you-print-faster-without-ringing",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How Input Shaping and Pressure Advance Let You Print Faster Without Ringing",
+  "metaTitle": "Input Shaping & Pressure Advance: Fast Prints Without Ringing",
+  "metaDescription": "Stop slowing down to 60 mm/s just to hide ghosting and bulged corners. Learn how Input Shaping and Pressure Advance cut print times 35%+ cleanly.",
+  "primaryKeyword": "input shaping pressure advance speed",
+  "excerpt": "High speed without calibration produces rippled walls and rounded corners. Input Shaping and Pressure Advance fix both so your farm can run 200+ mm/s cleanly.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-input-shaping-and-pressure-advance-let-you-print-faster-without-ringing.webp",
+  "imageAlt": "Two 3D printed calibration cubes side by side: one with rippled ringing corners and one with crisp sharp edges from input shaping",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-high-flow-cht-style-nozzles-for-cutting-print-time",
+  "relatedSlugs": [
+    "best-high-flow-cht-style-nozzles-for-cutting-print-time",
+    "volumetric-flow-rate-mm3s-explained-the-real-limit-on-print-speed",
+    "how-acceleration-limits-3000-vs-10000-mms2-affect-real-print-time"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Raw Speed Causes Ghosting and Bulged Corners"
+    },
+    {
+      "type": "p",
+      "text": "When a printer accelerates at 5,000–10,000 mm/s2 around a 90-degree corner, two separate physics problems show up on your part. First, frame and belt vibration creates faint wave echoes ('ringing' or 'ghosting') after every sharp turn. Second, nozzle melt-zone pressure lags behind rapid deceleration, leaving fat, bulged corners and thin, starved lines right after acceleration."
+    },
+    {
+      "type": "table",
+      "caption": "Input Shaping vs. Pressure Advance: What Each Calibration Fixes",
+      "headers": ["Calibration Feature", "Problem Solved", "Typical Setting Range", "Speed & Cost Impact"],
+      "rows": [
+        ["Input Shaping (ADXL345 / Built-in)", "Frame vibration & wall ghosting", "ZV / MZV @ 35–65 Hz", "Unlocks 4,000–10,000 mm/s2 accel"],
+        ["Pressure Advance (Linear Advance)", "Bulged corners & seam blobs", "0.02–0.06 (Direct) / 0.3–0.6 (Bowden)", "Clean 150–250 mm/s outer walls"],
+        ["Combined Result (200g Enclosure)", "Sellable quality at 2x speed", "3 hr 10 min -> 1 hr 55 min", "Saves $3.12 machine time/part"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How They Work Together in Klipper & Marlin 2.1+"
+    },
+    {
+      "type": "h3",
+      "text": "1. Input Shaping Cancels Mechanical Resonance"
+    },
+    {
+      "type": "p",
+      "text": "Using an accelerometer (or a printed ringing tower), Input Shaping measures the exact resonant frequency of your X and Y axes and injects tiny counter-pulses into stepper motion—canceling out frame shake before it reaches the nozzle."
+    },
+    {
+      "type": "h3",
+      "text": "2. Pressure Advance Synchronizes Extrusion Pressure"
+    },
+    {
+      "type": "p",
+      "text": "Pressure Advance (Klipper PA or Marlin Linear Advance) pre-compresses filament right before acceleration and eases off pressure slightly before a corner—giving you razor-sharp 90-degree edges even at 200 mm/s."
+    },
+    {
+      "type": "callout",
+      "title": "Retune Pressure Advance Per Material—Not Just Once",
+      "text": "PLA (0.025), PETG (0.045), and TPU (0.12+) compress very differently inside the melt zone. Store a calibrated PA value inside each slicer filament profile.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Quick 3-Step Calibration Order"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check belt tension first",
+          "text": "Pluck X and Y belts to even tension before measuring resonance—loose belts shift your Input Shaping frequency."
+        },
+        {
+          "name": "Run Input Shaping resonance calibration",
+          "text": "Run SHAPER_CALIBRATE (or your printer's built-in vibration test) and save the recommended MZV or ZV filter."
+        },
+        {
+          "name": "Run Pressure Advance per filament family",
+          "text": "Print a 15-minute PA pattern for PLA, PETG, and ASA so corners stay crisp at 180–250 mm/s."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "If I turn on Input Shaping and Pressure Advance, do I still need a high-flow nozzle?",
+      "a": "Input Shaping lets your gantry move fast without ringing, while a high-flow CHT nozzle lets your hotend actually melt enough plastic to keep up with those speeds."
+    },
+    {
+      "q": "Does Pressure Advance eliminate the need for retraction?",
+      "a": "No. Pressure Advance manages melt pressure during continuous extrusion, while retraction still prevents oozing during non-printing travel moves."
+    },
+    {
+      "q": "How long does it take to calibrate Pressure Advance in OrcaSlicer?",
+      "a": "OrcaSlicer's built-in PA Tower or PA Pattern test prints in under 15 minutes and uses less than 10 grams of filament ($0.20)."
+    }
+  ]
+}

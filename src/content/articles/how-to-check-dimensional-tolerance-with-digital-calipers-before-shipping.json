@@ -1,0 +1,89 @@
+{
+  "id": 334,
+  "slug": "how-to-check-dimensional-tolerance-with-digital-calipers-before-shipping",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Check Dimensional Tolerance with Digital Calipers Before Shipping",
+  "metaTitle": "How to Check 3D Print Tolerance With Calipers Before Shipping",
+  "metaDescription": "Prevent costly B2B returns and bad Etsy reviews. Learn how to measure OD, ID, Z-height, and elephant's foot with digital calipers in 60 seconds per order.",
+  "primaryKeyword": "checking 3d print tolerance with calipers",
+  "excerpt": "Shipping an out-of-spec bracket costs twice—once for the return label and once for the reprint. A 60-second caliper QC check catches drift before the box is taped.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-check-dimensional-tolerance-with-digital-calipers-before-shipping.webp",
+  "imageAlt": "Stainless steel digital calipers measuring the bore diameter of a 3D printed black nylon-CF mounting bracket on a QC mat",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+  "relatedSlugs": [
+    "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+    "how-to-measure-bearing-press-fit-clearances-015mm-vs-025mm-in-prints",
+    "how-to-calibrate-xyz-steps-and-shrinkage-using-a-20mm-calibration-cube"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Cost of Skipping a 60-Second QC Check"
+    },
+    {
+      "type": "p",
+      "text": "When a functional bracket or GoPro mount arrives 0.4mm undersized on an ID bore, the customer can't bolt it together. On a $28 US order, issuing a prepaid USPS return/replacement label ($5.20), reprinting the part ($3.50), and spending 15 minutes handling support messages ($7.50) wipes out $16.20—turning a profitable sale into a loss. A disciplined 60-second caliper check before packing eliminates 95% of dimensional returns."
+    },
+    {
+      "type": "table",
+      "caption": "Standard FDM Tolerance Targets for Commercial US Print Shops",
+      "headers": ["Feature Type", "Target Tolerance (PLA / PETG)", "Target Tolerance (ABS / ASA)", "Common Cause of Failure"],
+      "rows": [
+        ["Outer Dimensions (X/Y)", "±0.15mm", "±0.25mm", "Thermal shrinkage or loose belt tension"],
+        ["Vertical Height (Z)", "±0.10mm", "±0.15mm", "Squished Z-offset or leadscrew binding"],
+        ["Small Screw Holes (<10mm ID)", "±0.15mm (often prints tight)", "±0.20mm", "Polygon chord shrinkage & over-extrusion"],
+        ["First-Layer Brim / Elephant's Foot", "<0.10mm flare", "<0.15mm flare", "Nozzle too close to bed or high bed temp"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Properly Without Crushing Plastic"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Zero the jaws and wipe off plastic dust",
+          "text": "Close the stainless jaws gently until they meet, verify 0.00mm, and confirm no tiny filament strand is trapped between the flats."
+        },
+        {
+          "name": "Measure mid-wall X and Y, not just the bottom layer",
+          "text": "Place the wide flat jaws across the middle of the part height first, then check the bottom 1mm separately to catch elephant's foot."
+        },
+        {
+          "name": "Use the upper inside-jaws carefully on circular bores",
+          "text": "Insert the thin ID blades past any top/bottom chamfer, wiggle gently to find the true maximum diameter, and take two readings 90 degrees apart to spot belt ovality."
+        },
+        {
+          "name": "Use the depth rod for blind pockets and counterbores",
+          "text": "Rest the caliper's flat tail squarely across the rim and extend the depth blade to verify M3/M4 screw head countersink depth."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Clamp Hard on 3D-Printed Parts",
+      "text": "Squeezing the thumb wheel too hard flexes thin 2-wall prints by 0.10mm–0.20mm and gives falsely small readings. Use light, consistent thumb pressure—just enough for the jaws to seat flat.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need $150 Mitutoyo calipers for 3D printing quality control?",
+      "a": "No. A solid $25–$35 stainless-steel digital caliper with 0.01mm resolution and ±0.02mm accuracy is 10x more precise than FDM layer tolerances require."
+    },
+    {
+      "q": "Why do small printed holes always measure smaller on calipers than in CAD?",
+      "a": "FDM nozzles drag molten filament slightly inward around tight arcs, shrinking holes by 0.15mm–0.30mm. Enable 'XY Hole Compensation' (+0.10mm to +0.15mm) in your slicer."
+    },
+    {
+      "q": "How often should I check calibration on a batch print run?",
+      "a": "Measure the very first part off the bed, then spot-check 1 out of every 10 parts on long batch plates to catch belt slip or nozzle wear early."
+    }
+  ]
+}

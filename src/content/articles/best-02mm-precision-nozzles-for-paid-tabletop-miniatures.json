@@ -1,0 +1,136 @@
+{
+  "id": 60,
+  "slug": "best-02mm-precision-nozzles-for-paid-tabletop-miniatures",
+  "cluster": "nozzles-and-print-speed",
+  "type": "transactional",
+  "title": "Best 0.2mm Precision Nozzles for Paid Tabletop Miniatures",
+  "metaTitle": "Best 0.2mm Precision Nozzles for Paid Tabletop Miniatures (2026)",
+  "metaDescription": "Compare 0.2mm brass and steel nozzles for FDM tabletop miniatures and D&D terrain. Layer-height math, clog prevention, and top Amazon picks.",
+  "primaryKeyword": "best 0.2mm nozzle for miniatures",
+  "excerpt": "Capture resin-like sword edges, facial details, and tiny 28mm textures on FDM printers without constant orifice jams.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/best-02mm-precision-nozzles-for-paid-tabletop-miniatures.webp",
+  "imageAlt": "Tiny 0.2mm nozzle next to a high-detail unpainted tabletop miniature",
+  "amazonFocus": "0.2mm brass and steel fine-detail nozzles",
+  "targetTransactionalSlug": "best-02mm-precision-nozzles-for-paid-tabletop-miniatures",
+  "relatedSlugs": [
+    "04mm-vs-06mm-nozzle-kits-which-saves-more-print-farm-money",
+    "best-brass-wire-brushes-and-nozzle-cleaning-needle-kits",
+    "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments"
+  ],
+  "transactionalPicks": [
+    {
+      "name": "Precision 0.2mm Multi-Nozzle Kit (Assorted 0.2–0.8mm)",
+      "badge": "Best Entry Detail Kit",
+      "bestFor": "Testing 0.06–0.08mm layer heights on 28mm–32mm D&D minis",
+      "priceTier": "$ (~$12–$20)",
+      "specs": "0.2mm precision orifice · Includes 0.15mm cleaning needles · Hardened/steel-ready",
+      "pros": [
+        "Resolves thin cloak edges, fingers, and rivets impossible on 0.4mm tips",
+        "Includes ultra-fine 0.15mm–0.2mm cleaning needles for quick dust-clog clears",
+        "Low cost per nozzle lets you keep fresh 0.2mm spares on hand"
+      ],
+      "cons": [
+        "0.2mm orifices clog immediately with glitter, wood, or matte-filled filaments",
+        "Print times jump 2.5x–3.5x compared to 0.4mm nozzles"
+      ],
+      "costImpactNote": "Remember to price 0.2mm minis by machine hours, not grams—a 12g mini can take 4.5 hours of printer time.",
+      "amazonKey": "HARDENED_NOZZLE_KIT"
+    },
+    {
+      "name": "eSUN PLA+ 1.75mm (Unfilled High-Detail Gray)",
+      "badge": "Best Clog-Free Mini Filament",
+      "bestFor": "Clean 0.2mm miniature printing without mineral fillers",
+      "priceTier": "$$ (~$19–$23/kg)",
+      "specs": "1.75mm ±0.03mm · Unfilled PLA+ · High toughness for thin swords",
+      "pros": [
+        "Zero mineral or wood particles that jam 0.2mm bores",
+        "Added PLA+ toughness keeps spear tips and ankles from snapping in shipping",
+        "Consistent ±0.03mm diameter prevents over-extrusion blobs on tiny faces"
+      ],
+      "cons": [
+        "Slightly glossier than matte PLA until primed",
+        "Needs dry storage to avoid fine wispy stringing between mini limbs"
+      ],
+      "costImpactNote": "Prevents 4-hour miniature failures caused by brittle standard PLA or particle-filled matte blends.",
+      "amazonKey": "ESUN_PLA_PLUS"
+    },
+    {
+      "name": "Precision Flush Cutters & Needle File Finishing Set",
+      "badge": "Essential Mini Cleanup Kit",
+      "bestFor": "Removing tree supports cleanly from delicate 28mm limbs",
+      "priceTier": "$ (~$15–$25)",
+      "specs": "Micro flush cutters · Fine needle files · Precision tweezers",
+      "pros": [
+        "Micro-tips reach between shields, bows, and bases without snapping parts",
+        "Cuts post-processing labor to 2–3 minutes per miniature",
+        "Delivers tabletop-ready minis straight out of the box"
+      ],
+      "cons": [
+        "Flush cutters dull quickly if used on thick steel wire",
+        "Requires steady hand around thin 1mm staffs"
+      ],
+      "costImpactNote": "Saving 5 minutes of careful cleanup per mini adds $2.00+ net margin on $10–$15 Etsy figures.",
+      "amazonKey": "FLUSH_CUTTER_FINISHING_SET"
+    }
+  ],
+  "buyersGuidePoints": [
+    "Only run clean, unfilled PLA or PLA+ through a 0.2mm nozzle—matte, marble, glitter, and wood-fill PLAs contain particulates that clog 0.2mm tips fast.",
+    "Pair a 0.2mm nozzle with 0.06mm–0.08mm layer heights and organic/tree supports for near-resin detail without toxic resin washing.",
+    "Price 0.2mm miniatures primarily on machine hours ($1.50–$2.50/hr) plus finishing labor rather than filament weight."
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 0.2mm Nozzles Require Machine-Hour Pricing (Not Gram Pricing)"
+    },
+    {
+      "type": "p",
+      "text": "A 28mm tabletop hero weighs only 8 to 14 grams—roughly $0.25 of PLA+. If you quote by filament weight, you will lose money fast: at 0.06mm layer height with a 0.2mm nozzle, that single 12g miniature occupies your printer for 3.5 to 5 hours. Commercial FDM mini sellers stay profitable by charging for machine time and support-cleanup labor."
+    },
+    {
+      "type": "table",
+      "caption": "28mm Tabletop Miniature: 0.4mm vs. 0.2mm Nozzle Economics",
+      "headers": ["Nozzle & Layer Height", "Print Time", "Filament Used", "Machine Overhead ($1.50/hr)", "Recommended Retail"],
+      "rows": [
+        ["0.4mm @ 0.12mm Layer", "1h 40m", "11g ($0.21)", "$2.50", "$6–$8 (Terrain / Troops)"],
+        ["0.2mm @ 0.08mm Layer", "3h 45m", "12g ($0.23)", "$5.63", "$12–$16 (Heroes / Bosses)"],
+        ["0.2mm @ 0.06mm Layer", "5h 10m", "12g ($0.23)", "$7.75", "$16–$22 (Display Minis)"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Run Matte or Glitter PLA in a 0.2mm Nozzle",
+      "text": "Many matte and marble PLAs use mineral powders or speckles up to 0.15mm wide. Two speckles meeting at a 0.20mm orifice will jam your nozzle two hours into a 5-hour hero print.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "3 Settings That Prevent 0.2mm Miniature Failures"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Mount a filament dust filter sponge on the incoming spool line—even workshop dust can clog a 0.2mm bore.",
+        "Keep retraction distance conservative (0.4–0.8mm direct drive) to avoid heat creep during thousands of micro-retractions.",
+        "Print minis in batches of 4–6 on one plate only after dialing in your single-mini profile so one detachment doesn't ruin five figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 0.2mm nozzle replace a resin printer for selling D&D miniatures?",
+      "a": "At 0.06–0.08mm layers in gray PLA+, FDM minis look remarkably crisp from tabletop distance and are much tougher than brittle standard resin—making them great for kids, travel, and zero-fume home shops."
+    },
+    {
+      "q": "Why does my 0.2mm nozzle jam halfway through a print?",
+      "a": "The two most common culprits are particle-filled filaments (matte/glitter/wood) and heat creep from slow volumetric flow paired with high retraction counts."
+    },
+    {
+      "q": "What filament color is best for selling unpainted 0.2mm miniatures?",
+      "a": "Medium neutral gray PLA+ is the industry favorite because it shows off fine surface detail in product photos and takes hobby primer cleanly."
+    }
+  ]
+}

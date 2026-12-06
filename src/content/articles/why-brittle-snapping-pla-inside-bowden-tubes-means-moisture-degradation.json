@@ -1,0 +1,83 @@
+{
+  "id": 242,
+  "slug": "why-brittle-snapping-pla-inside-bowden-tubes-means-moisture-degradation",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Why Brittle Snapping PLA Inside Bowden Tubes Means Moisture Degradation",
+  "metaTitle": "Why Brittle PLA Snaps Inside Bowden Tubes (Moisture Fix)",
+  "metaDescription": "Learn why damp PLA turns brittle like dry spaghetti, snaps inside PTFE Bowden tubes overnight, and when a 45°C dryer restores flexibility vs when to toss it.",
+  "primaryKeyword": "brittle pla snapping in bowden tube",
+  "excerpt": "When PLA snaps inside your Bowden tube overnight, it isn't 'too dry'—it is moisture-driven hydrolysis. Here is how to test and save your spool.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-brittle-snapping-pla-inside-bowden-tubes-means-moisture-degradation.webp",
+  "imageAlt": "Snapped pieces of brittle PLA filament next to a PTFE Bowden tube and a spool inside a filament dryer",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-filament-vacuum-storage-bags-and-electric-pumps",
+  "relatedSlugs": [
+    "best-filament-vacuum-storage-bags-and-electric-pumps",
+    "how-to-tell-if-pla-has-absorbed-too-much-moisture-before-printing",
+    "how-over-drying-pla-above-55c-causes-spool-softening-and-jamming"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Wet PLA Snaps Like Uncooked Spaghetti"
+    },
+    {
+      "type": "p",
+      "text": "It sounds backward, but moisture makes PLA brittle—not flexible. Water molecules diffuse into amorphous regions of polylactic acid and act as both a hydrolysis agent (slowly cleaving polymer chains) and a stress concentrator when filament is bent inside a curved PTFE Bowden tube. Leaving damp PLA under constant curve tension in an idle printer overnight often causes it to snap in two or three places by morning."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnosing Brittle PLA: Recoverable Moisture vs. Permanent Aging",
+      "headers": ["Symptom on Bend Test", "Root Cause", "Can a 45°C Dryer Fix It?", "Action"],
+      "rows": [
+        ["Snaps only on outer 2 meters (after sitting in PTFE)", "Localized moisture + bending stress", "Yes (90% recovery)", "Clip outer 2m, dry 4–5 hrs at 45°C"],
+        ["Snaps cleanly anywhere on outer wrap, milky/chalky", "Moderate moisture absorption", "Usually yes (4–6 hrs at 45°C)", "Dry and re-test bend"],
+        ["Snaps deep inside spool even after 6 hrs at 45°C", "Severe UV / thermal hydrolysis", "No (chain breakdown is permanent)", "Discard ($20) to protect print farm uptime"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 10-Second Bend Test Before Loading Any Job"
+    },
+    {
+      "type": "p",
+      "text": "Before starting an overnight paid print, bend the leading 4 inches of PLA to a 90-degree angle. Fresh or properly dried PLA bends smoothly and whitens slightly at the crease without snapping. If it snaps with a sharp 'tick', do not load it into a Bowden tube or AMS—you will wake up to a failed print and broken filament stuck inside your PTFE path."
+    },
+    {
+      "type": "callout",
+      "title": "Unload PLA Between Multi-Day Idle Gaps",
+      "text": "If a printer will sit idle for more than 48 hours in a humid room, retract the PLA out of the curved Bowden tube and seal the spool in a vacuum bag with desiccant.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Clear Snapped PLA From a Bowden or AMS Path"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Release the pneumatic couplers at both ends of the PTFE tube and push the broken fragments out using a fresh length of straight filament.",
+        "Inspect the inside of the PTFE tube for white plastic dust or kinks before reassembling.",
+        "Dry the spool at 45°C for 5 hours before reloading."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does drying brittle PLA actually make it flexible again?",
+      "a": "In most cases, yes. Driving out absorbed water at 45°C–50°C for 4 to 6 hours restores ductility—unless the spool is years old and has undergone permanent chemical hydrolysis."
+    },
+    {
+      "q": "Why does PLA snap inside my Bambu AMS PTFE tubes when the printer is off?",
+      "a": "Even inside an AMS, tight PTFE bend radii hold the filament under constant bending stress. If the spool was already slightly damp when loaded, it will fracture at the tightest curve."
+    },
+    {
+      "q": "Can matte PLA be more brittle than standard glossy PLA?",
+      "a": "Yes. Matte PLA contains mineral or chalk-like fillers that reduce tensile elongation, making it snap sooner when exposed to humidity."
+    }
+  ]
+}

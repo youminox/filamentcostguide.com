@@ -1,0 +1,88 @@
+{
+  "id": 301,
+  "slug": "filler-primer-vs-uv-resin-coating-which-smooths-large-prints-faster",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Filler Primer vs UV Resin Coating: Which Smooths Large Prints Faster?",
+  "metaTitle": "Filler Primer vs UV Resin Coating for Smoothing 3D Prints (2026)",
+  "metaDescription": "Compare automotive filler primer and brushed UV resin on smoothing speed, sanding labor, PPE cost, and margin for large PLA props and helmets.",
+  "primaryKeyword": "filler primer vs uv resin smoothing 3d prints",
+  "excerpt": "Brushing UV resin onto FDM prints promises instant glass-smooth surfaces—but does it actually beat automotive filler primer once you count curing and sanding?",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/filler-primer-vs-uv-resin-coating-which-smooths-large-prints-faster.webp",
+  "imageAlt": "Split comparison of a 3D printed helmet dome smoothed with gray automotive filler primer versus brushed UV resin",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-filler-primers-and-high-build-sprays-for-painted-3d-props",
+  "relatedSlugs": [
+    "best-filler-primers-and-high-build-sprays-for-painted-3d-props",
+    "step-by-step-guide-to-sanding-priming-and-painting-pla-cosplay-props",
+    "why-dry-sanding-pla-melts-layer-lines-and-clogs-sandpaper"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Bottleneck: Build Thickness vs Cure & Sanding Time"
+    },
+    {
+      "type": "p",
+      "text": "Smoothing a large 0.20mm-layer FDM prop comes down to filling tiny 0.10mm valleys between layer lines. Automotive high-build filler primer sprays on fast and sands effortlessly, while brushed UV resin (or UV resin mixed with baby powder) fills deep stair-stepping in a single coat—at the cost of messy PPE, sticky drips, and harder sanding."
+    },
+    {
+      "type": "table",
+      "caption": "Filler Primer vs UV Resin Coating on a Full-Size Helmet (US Shop Benchmark)",
+      "headers": ["Metric", "High-Build Filler Primer (2–3 Coats)", "Brushed UV Resin (1–2 Coats)"],
+      "rows": [
+        ["Application Time", "10 min total (spray)", "20–30 min (brush + drip watch)"],
+        ["Cure / Dry Wait", "60–90 min air dry", "5–10 min under 405nm UV lamp / sun"],
+        ["Sanding Effort", "Easy (powdery, 320–400 grit)", "Harder (tough cured acrylic, 220–400 grit)"],
+        ["Sharp Detail Preservation", "High (thin uniform mist)", "Moderate (pools in tight recesses)"],
+        ["Supply + PPE Cost / Helmet", "$10–$14 (spray + respirator)", "$8–$12 (resin + nitrile gloves + IPA)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Filler Primer Wins"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Detailed armor plates with crisp panel lines, rivets, or embossed logos that thick resin would flood.",
+        "Batch orders of 5+ props where spraying 5 parts on a turntable takes the same 5 minutes as spraying 1.",
+        "Cold or rainy weeks when you don't have a large UV curing box big enough for a full helmet."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When UV Resin Coating Wins"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Coarse 0.28mm–0.32mm draft prints with heavy stair-stepping on dome tops that would otherwise take 5 coats of primer.",
+        "Seamless organic statues or smooth sci-fi visors where you want a glossy base fast."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Sand Uncured Sticky UV Resin",
+      "text": "Always cure UV-coated prints thoroughly in sunlight or under a 405nm UV array and wipe any tacky film with 91% IPA before sanding. Liquid uncured resin is a skin sensitizer—wear nitrile gloves and a respirator.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I combine UV resin on rough domes and filler primer everywhere else?",
+      "a": "Yes—many pro prop makers brush a thin coat of UV resin only on steep 0.20mm dome stair-steps, cure it, wet-sand flush, and then spray 1–2 coats of filler primer over the entire prop."
+    },
+    {
+      "q": "Does UV resin stick well to PLA and PETG?",
+      "a": "It bonds well to raw layer-lined PLA and scuffed PETG, though flexing a thin 1mm PLA wall too hard can crack a thick brittle resin shell. Use 'tough' or ABS-like UV resin for flexible parts."
+    },
+    {
+      "q": "Which filler primer brand is easiest to wet-sand?",
+      "a": "Rust-Oleum 2-in-1 Filler & Sandable Primer and SEM High Build Primer are US workshop staples because they dry fast and sand smoothly without gumming up 320-grit paper."
+    }
+  ]
+}

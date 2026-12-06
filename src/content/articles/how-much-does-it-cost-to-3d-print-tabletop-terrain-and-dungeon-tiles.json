@@ -1,0 +1,84 @@
+{
+  "id": 363,
+  "slug": "how-much-does-it-cost-to-3d-print-tabletop-terrain-and-dungeon-tiles",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How Much Does It Cost to 3D Print Tabletop Terrain and Dungeon Tiles?",
+  "metaTitle": "Cost to 3D Print Tabletop Terrain & Dungeon Tiles (2026 Guide)",
+  "metaDescription": "A 2x2-inch OpenLOCK dungeon tile costs just $0.32 in PLA, while a multi-story tavern runs $11–$16. See full US print farm batch math and Etsy bundle pricing.",
+  "primaryKeyword": "cost to 3d print tabletop terrain",
+  "excerpt": "Tabletop terrain is one of the highest-margin FDM niches because D&D and Warhammer players buy in 20-tile bundles. Here is the exact per-tile and building cost math.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-much-does-it-cost-to-3d-print-tabletop-terrain-and-dungeon-tiles.webp",
+  "imageAlt": "Full build plate of gray FDM 3D printed 2x2 inch cobblestone dungeon tiles and ruined stone walls beside a 1kg PLA spool",
+  "amazonProductFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-resin-vs-fdm-printers-for-selling-custom-tabletop-miniatures",
+  "relatedSlugs": [
+    "best-resin-vs-fdm-printers-for-selling-custom-tabletop-miniatures",
+    "pricing-28mm-and-32mm-custom-miniatures-resin-material-washcure-labor",
+    "how-to-price-board-game-inserts-and-card-organizers-by-filament-weight"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why FDM Terrain Beats Resin on Profit Per Print Hour"
+    },
+    {
+      "type": "p",
+      "text": "Unlike 28mm miniatures that demand 8K–12K resin detail, 28mm–32mm tabletop terrain looks great off a dialed-in FDM printer at 0.16mm–0.20mm layer height. You avoid isopropyl alcohol washing, UV curing, nitrile gloves, and toxic resin disposal—keeping your labor under 5 minutes per full build plate."
+    },
+    {
+      "type": "p",
+      "text": "Using bulk gray PLA at $16.00/kg ($0.016/g), a standard 2x2-inch dungeon floor tile weighs 18g–22g ($0.32 in filament), while a multi-level ruined stone watchtower weighs 420g ($6.72 in filament)."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost & Retail Pricing by Terrain Piece"
+    },
+    {
+      "type": "table",
+      "caption": "FDM Tabletop Terrain Cost Breakdown ($16/kg Gray PLA, $0.16/kWh, $0.35/hr Machine Wear)",
+      "headers": ["Terrain Item", "Filament Weight", "Print Time (Batch)", "Total Shop Cost (incl. Clips/Labor)", "Typical US Etsy Price"],
+      "rows": [
+        ["1x 2x2\" Dungeon Tile", "20g ($0.32)", "0.6 hr (16/plate)", "$0.65", "$2.25 – $3.00"],
+        ["20-Piece Dungeon Starter Set", "420g ($6.72)", "11.5 hrs", "$14.50", "$38.00 – $49.00"],
+        ["Ruined Stone Watchtower", "380g ($6.08)", "9.5 hrs", "$12.20", "$29.00 – $39.00"],
+        ["Full 2-Story Fantasy Tavern", "760g ($12.16)", "18.0 hrs", "$23.80", "$58.00 – $75.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Print Support-Free Terrain Sets Only for Wholesale",
+      "text": "Support-free Kickstarter and Patreon terrain lines (like Fat Dragon Games or Printable Scenery) let you clear a 16-tile build plate in 90 seconds flat. Avoid terrain requiring heavy internal tree supports—support removal destroys your hourly margin on $40 bundles.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Batch-Printing Tips to Maximize Plate Density"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Fill every 256x256mm plate with 16x 2x2-inch tiles so your printer runs 11+ hours unattended overnight.",
+        "Print OpenLOCK or Dragonlock clips in bulk from leftover 40g–80g gray spool tails—each clip uses under 1.5g ($0.024).",
+        "Offer a simple 'Primed Gray' or 'Dry-Brushed Stone' upsell (+$12 to +$20 per bundle) using cheap rattle-can gray primer and acrylic craft paint."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What nozzle size is best for 3D printing tabletop terrain?",
+      "a": "A 0.4mm nozzle at 0.16mm or 0.20mm layer height gives crisp brick and wood-grain textures, while a 0.6mm nozzle with 0.24mm layers cuts large scatter terrain print times by 35%–40%."
+    },
+    {
+      "q": "Should I use matte PLA or standard PLA for dungeon tiles?",
+      "a": "Matte gray PLA hides layer lines far better than glossy PLA and takes acrylic washes and dry-brushing without needing heavy primer."
+    },
+    {
+      "q": "How do I ship heavy 1kg+ terrain sets cheaply in the US?",
+      "a": "Use USPS Ground Advantage Cubic or Pirate Ship commercial rates in snug corrugated boxes—bubble-wrap protruding roof peaks and ship multi-story buildings unassembled."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": 379,
+  "slug": "how-to-price-reverse-engineered-appliance-knobs-and-vintage-plastic-parts",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price Reverse-Engineered Appliance Knobs and Vintage Plastic Parts",
+  "metaTitle": "Pricing Reverse-Engineered Appliance Knobs & Parts (2026)",
+  "metaDescription": "Stop undercharging for custom replacement parts. Learn how to price CAD reverse-engineering, heat-resistant PETG/ASA filament, and test prints in the US.",
+  "primaryKeyword": "pricing reverse engineered plastic parts",
+  "excerpt": "A broken dishwasher latch or 1970s stereo knob costs $0.60 in plastic, but the real value is 90 minutes of caliper work and CAD tolerances.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-reverse-engineered-appliance-knobs-and-vintage-plastic-parts.webp",
+  "imageAlt": "Digital calipers measuring a broken vintage appliance knob next to a freshly 3D printed black ASA replacement part on a US workbench",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-3d-scanners-for-reverse-engineering-paid-replacement-parts",
+  "relatedSlugs": [
+    "best-3d-scanners-for-reverse-engineering-paid-replacement-parts",
+    "pricing-functional-automotive-clips-and-interior-brackets-for-local-mechanics",
+    "how-to-price-3d-printed-sim-racing-steering-wheel-mods-and-button-boxes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The $0.50 Plastic Trap in Reverse Engineering"
+    },
+    {
+      "type": "p",
+      "text": "When a local customer hands you a snapped Sub-Zero refrigerator hinge cam or a missing 1984 Porsche dash knob, the printer only uses 12g of ASA or Nylon. If you quote based on filament weight, you lose money before the first test print finishes. Customers are not buying 12 grams of plastic—they are buying the ability to avoid replacing a $1,200 appliance or hunting eBay for months."
+    },
+    {
+      "type": "p",
+      "text": "Reverse engineering almost always requires 2 to 3 iterative test prints to dial in D-shaft interference fits, spline teeth, and snap-tab flex. Your quote must separate non-recurring engineering (NRE) from unit production."
+    },
+    {
+      "type": "h2",
+      "text": "US Pricing Structure: NRE Design Fee + Per-Part Rate"
+    },
+    {
+      "type": "table",
+      "caption": "2026 Reverse-Engineered Replacement Part Pricing Model",
+      "headers": ["Part Complexity", "CAD & Caliper Time", "Test Prints Included", "Material (PETG / ASA / PA-CF)", "NRE Design Fee", "Additional Unit Price"],
+      "rows": [
+        ["Simple D-Shaft Appliance Knob", "30–45 min", "2 test prints", "15g ASA ($0.52)", "$45.00", "$12.00 each"],
+        ["Threaded Cap or Gear Cam", "60–90 min", "3 test prints", "25g PETG-CF ($1.10)", "$75.00", "$16.00 each"],
+        ["Organic / Scanned Vintage Trim", "2–3 hrs (3D scan + mesh)", "3 test prints", "60g ASA ($2.10)", "$140.00–$195.00", "$24.00 each"],
+        ["High-Temp Dishwasher / Dryer Clip", "45–60 min", "2 test prints", "18g PA6-CF ($1.80)", "$65.00", "$18.00 each"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Who Owns the STL File?",
+      "text": "Specify on your invoice whether the customer is paying for a physical replacement part (you retain the STL and can list it on eBay/Etsy for future buyers) or exclusive CAD ownership (charge 2x the NRE fee to hand over the native STEP/STL file).",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Workshop Checklist for Quoting Broken Parts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match Thermal & Mechanical Loads First",
+          "text": "Never use PLA for stove knobs, dishwasher racks, or car interiors—it softens at 130°F–140°F. Quote PETG ($0.026/g), ASA ($0.035/g), or PA6-CF ($0.095/g) depending on heat exposure."
+        },
+        {
+          "name": "Require the Mating Shaft or Good Part",
+          "text": "Measuring a shattered knob alone leads to 4+ failed iterations. Ask the client for the metal shaft diameter or an intact twin knob before locking in a fixed NRE quote."
+        },
+        {
+          "name": "Sell Multi-Pack Spares at Checkout",
+          "text": "Once the CAD is dialed in, printing 3 extra knobs on the same build plate adds 40 minutes and $1.50 in COGS. Offer a 'Buy 1, Get 2 Spares for +$18' upsell."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should I charge per hour for CAD reverse engineering in the US?",
+      "a": "Most US 3D print shops bill $50–$85/hr for caliper measurement, CAD modeling, and tolerance testing, with a $40–$50 minimum NRE fee even for simple knobs."
+    },
+    {
+      "q": "Which filament is best for replacement stove and dishwasher parts?",
+      "a": "Use ASA or Polycarbonate for high-heat appliance knobs and dryer clips (195°F–230°F deflection), and Nylon-CF (PA6-CF) for high-torque gears and mechanical latches."
+    },
+    {
+      "q": "Is a 3D scanner worth it for pricing vintage replacement parts?",
+      "a": "For flat brackets and D-shaft knobs, digital calipers are faster and more accurate. A 3D scanner pays for itself on organic curves, sculpted automotive trim, and broken multi-piece housings where caliper-only modeling takes 3+ hours."
+    }
+  ]
+}

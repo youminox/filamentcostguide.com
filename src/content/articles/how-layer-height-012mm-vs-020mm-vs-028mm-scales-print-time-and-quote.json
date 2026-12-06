@@ -1,0 +1,75 @@
+{
+  "id": 270,
+  "slug": "how-layer-height-012mm-vs-020mm-vs-028mm-scales-print-time-and-quote",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How Layer Height (0.12mm vs 0.20mm vs 0.28mm) Scales Print Time and Quote",
+  "metaTitle": "Layer Height vs Print Time & Price: 0.12mm vs 0.20mm vs 0.28mm",
+  "metaDescription": "Halving layer height from 0.24mm to 0.12mm doubles print time without using extra filament. See the exact US quoting math for 0.12mm, 0.20mm, and 0.28mm.",
+  "primaryKeyword": "layer height impact on print time and price",
+  "excerpt": "Customers often ask for 'maximum detail' without realizing 0.12mm layers nearly double machine hours. Here is the exact US quoting table for 3 quality tiers.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-layer-height-012mm-vs-020mm-vs-028mm-scales-print-time-and-quote.webp",
+  "imageAlt": "Three identical gray PLA curved brackets lined up showing 0.12mm fine, 0.20mm standard, and 0.28mm draft layer lines",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "04mm-vs-06mm-nozzle-kits-which-saves-more-print-farm-money",
+  "relatedSlugs": [
+    "04mm-vs-06mm-nozzle-kits-which-saves-more-print-farm-money",
+    "04mm-vs-06mm-nozzle-print-time-and-cost-savings-on-custom-brackets",
+    "when-02mm-nozzles-make-sense-for-high-ticket-tabletop-miniatures"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Layer Height Controls Machine Cost—Not Filament Cost"
+    },
+    {
+      "type": "p",
+      "text": "Whether you slice a 100g bracket at 0.12mm, 0.20mm, or 0.28mm layer height, the part still weighs roughly 100 grams ($2.00 in PLA). What changes dramatically is the number of Z-layers your toolhead must trace: 0.12mm requires 67% more layers than 0.20mm, and 133% more layers than 0.28mm. If you price by weight, 'fine detail' requests destroy your hourly profit."
+    },
+    {
+      "type": "table",
+      "caption": "100g Custom Enclosure Quoting Tiers (0.4mm Nozzle, $2.50/hr Machine + 50% Margin)",
+      "headers": ["Quality Tier", "Layer Height", "Print Time", "Filament ($20/kg)", "Machine + Elec", "Suggested US Quote"],
+      "rows": [
+        ["Draft / Functional", "0.28mm", "2 hr 10 min", "$2.00", "$5.46", "$14.90"],
+        ["Standard Commercial", "0.20mm", "3 hr 05 min", "$2.00", "$7.78", "$19.55"],
+        ["Fine Display / Detail", "0.12mm", "5 hr 15 min", "$2.00", "$13.25", "$30.50"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Offer 3 Clear Pricing Tiers to Customers"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Default industrial brackets, jigs, and hidden mounts to 0.24mm–0.28mm Draft (or 0.6mm nozzle @ 0.30mm) for fast turnaround and lower quotes.",
+        "Use 0.20mm Standard for everyday Etsy decor, desk organizers, and consumer housings.",
+        "Charge a +45% to +60% 'Fine Detail (0.12mm)' upcharge whenever a client requests near-invisible layer lines on curved surfaces."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Use Adaptive Layer Height as a Secret Margin Booster",
+      "text": "Instead of printing an entire 150mm-tall part at 0.12mm, enable Adaptive Layer Height so vertical walls run at 0.24mm and only shallow sloped domes drop to 0.12mm—cutting print time by ~25% while keeping the premium look.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are 0.28mm layers weaker than 0.12mm layers on a 0.4mm nozzle?",
+      "a": "Actually, 0.20mm–0.24mm is typically strongest on a 0.4mm nozzle. At 0.28mm (70% of nozzle diameter), the bead has slightly less squish area; at 0.12mm, too many thin interfaces can slightly reduce impact strength unless printed hot."
+    },
+    {
+      "q": "What is the maximum safe layer height for a 0.4mm nozzle?",
+      "a": "Stay at or below 75% of your nozzle diameter—0.30mm max for a 0.4mm nozzle, or 0.45mm max for a 0.6mm nozzle."
+    },
+    {
+      "q": "Why doesn't 0.12mm take exactly twice as long as 0.24mm?",
+      "a": "First-layer calibration, bed heating, purge lines, and travel moves stay constant, and at 0.24mm your hotend may hit its volumetric flow limit slightly sooner than at 0.12mm."
+    }
+  ]
+}

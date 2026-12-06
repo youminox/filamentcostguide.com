@@ -1,0 +1,88 @@
+{
+  "id": 169,
+  "slug": "petg-bed-adhesion-tips-preventing-glass-bed-chipping-and-lost-plates",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "PETG Bed Adhesion Tips: Preventing Glass Bed Chipping and Lost Plates",
+  "metaTitle": "PETG Bed Adhesion Tips: Prevent Glass Chipping & Lost Plates",
+  "metaDescription": "Stop PETG from ripping chunks out of glass beds or fusing to smooth PEI. Use glue stick release agents, Z-offset tweaks, and plate math to save $35 plates.",
+  "primaryKeyword": "petg sticking too well to bed fix",
+  "excerpt": "PETG loves glass and smooth PEI so much it can rip $35 build plates apart on cooldown. Here is how to use release barriers and save your plates.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/petg-bed-adhesion-tips-preventing-glass-bed-chipping-and-lost-plates.webp",
+  "imageAlt": "Textured gold PEI spring-steel plate and a chipped glass build plate beside a glue stick and black PETG print",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-bulk-petg-multi-packs-for-lowering-production-cost",
+  "relatedSlugs": [
+    "best-bulk-petg-multi-packs-for-lowering-production-cost",
+    "petg-stringing-causes-and-how-cleanup-time-eats-into-profit",
+    "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why PETG Destroys Bare Glass and Smooth PEI"
+    },
+    {
+      "type": "p",
+      "text": "Unlike PLA, which pops off cleanly as a glass or PEI bed cools, PETG chemically bonds to bare borosilicate glass and smooth PEI sheets when squished too hard. As the PETG shrinks during cooldown, it exerts enough shear force to tear microscopic glass flakes—or entire PEI sticker bubbles—straight out of a $25–$45 build plate."
+    },
+    {
+      "type": "table",
+      "caption": "Build Plate Cost & PETG Release Performance",
+      "headers": ["Build Surface", "Plate Cost (US)", "Release Agent Needed?", "Plate Lifespan (PETG)", "Bottom Surface Finish"],
+      "rows": [
+        ["Textured Gold PEI Spring Steel", "$22–$32", "No (pops off when cool)", "1,000+ prints", "Clean satin-pebble texture"],
+        ["Smooth PEI Sheet", "$20–$30", "Yes (PVA glue stick / Windex)", "200–400 prints w/ glue", "Glass-smooth matte"],
+        ["Bare Glass / Carborundum", "$18–$28", "Mandatory (PVA glue / hairspray)", "High chip risk if bare", "Mirror glossy"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Rules to Stop Ruining Plates on PETG Orders"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch production PETG to Textured PEI spring steel",
+          "text": "A $25 textured PEI sheet pays for itself the first time you flex it and a 12-piece PETG batch pops off in 5 seconds without scraping."
+        },
+        {
+          "name": "Raise Z-offset by +0.03mm to +0.05mm compared to PLA",
+          "text": "PETG prefers to be laid gently onto the bed rather than squished into the texture; too much squish causes both nozzle buildup and over-adhesion."
+        },
+        {
+          "name": "Apply a thin PVA glue-stick barrier on smooth PEI or glass",
+          "text": "On smooth surfaces, glue stick acts as a sacrificial release layer—not extra glue—so the part separates from the glue instead of ripping the plate."
+        },
+        {
+          "name": "Wait until the bed cools below 40°C before prying",
+          "text": "Yanking PETG off a hot 75°C bed stretches warm plastic and pulls PEI coatings upward."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include Consumable Plate Amortization in Farm Overhead",
+      "text": "Even textured PEI plates wear out after ~800–1,200 PETG cycles. Budgeting $0.03–$0.05 per print for build-surface wear keeps your overhead math honest across a multi-printer farm.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use isopropyl alcohol (IPA) to clean a glass bed before PETG?",
+      "a": "Cleaning glass with IPA makes PETG stick even harder! If printing PETG on glass, clean first and then always apply a layer of washable PVA glue stick or hairspray as a release barrier."
+    },
+    {
+      "q": "Why does PETG curl up at the corners on textured PEI if I don't squish it?",
+      "a": "Set bed temperature to 75°C–80°C, keep cooling fan off for the first 3 layers, and add small mouse-ear tabs on sharp 90° corners rather than over-squishing the nozzle."
+    },
+    {
+      "q": "How do I wash PVA glue stick off finished PETG parts?",
+      "a": "A 15-second rinse under warm tap water dissolves washable school glue stick completely without harming PETG."
+    }
+  ]
+}

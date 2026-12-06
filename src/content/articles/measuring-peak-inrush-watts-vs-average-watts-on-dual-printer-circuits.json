@@ -1,0 +1,84 @@
+{
+  "id": 349,
+  "slug": "measuring-peak-inrush-watts-vs-average-watts-on-dual-printer-circuits",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Measuring Peak Inrush Watts vs Average Watts on Dual-Printer Circuits",
+  "metaTitle": "Peak Inrush Watts vs Average Watts on Dual 3D Printer Circuits",
+  "metaDescription": "Two printers averaging 150W each can still trip a 15A US breaker if both AC heated beds start together. Learn how to measure peak watts with a Kill A Watt.",
+  "primaryKeyword": "measuring printer inrush watts kill a watt",
+  "excerpt": "Your printers may average only 140W over 10 hours, yet pull 1,100W+ each during the first 3 minutes of bed heat-up—enough to trip a shared 15A US bedroom breaker.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/measuring-peak-inrush-watts-vs-average-watts-on-dual-printer-circuits.webp",
+  "imageAlt": "Kill A Watt meter reading 1180W peak heat-up draw connected to a CoreXY 3D printer on a US 120V workshop power strip",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-kill-a-watt-electricity-meters-for-measuring-printer-power",
+  "relatedSlugs": [
+    "best-kill-a-watt-electricity-meters-for-measuring-printer-power",
+    "how-to-measure-real-printer-kwh-over-a-10-hour-print-with-a-watt-meter",
+    "comparing-power-factor-and-phantom-load-on-switched-off-printers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 15-Amp US Circuit Trap: Average Draw vs. Simultaneous Heat-Up"
+    },
+    {
+      "type": "p",
+      "text": "A standard 120V / 15A US household breaker is rated for 1,800W peak and 1,440W continuous (80% NEC safety rule). If you read that a CoreXY printer averages 120W–150W, it feels safe to plug four printers into one bedroom or garage outlet. Then you hit 'Print All' at 8:00 AM—and if two or three printers use 1,000W AC silicone bed heaters (common on Bambu X1/P1, Voron, and large 300mm+ machines), their simultaneous 3-minute heat-up surge hits 2,200W+ and snaps the breaker."
+    },
+    {
+      "type": "table",
+      "caption": "Peak Heat-Up Watts vs. Steady-State Average (US 120V Circuit Planning)",
+      "headers": ["Printer Class", "Peak Heat-Up Watts", "Steady-State Avg Watts", "Max Units on One 15A (1,440W Safe) Circuit If Started Together"],
+      "rows": [
+        ["220mm DC-Bed Printer (350W PSU)", "320W–360W", "85W–110W", "Up to 4 units"],
+        ["256mm AC-Bed CoreXY (120V)", "1,050W–1,150W", "105W–145W", "1 unit cold-start (2 if staggered by 5 min)"],
+        ["350mm Large AC-Bed (750W–1000W Pad)", "900W–1,200W", "220W–320W", "1 unit per 15A circuit (2 on 20A if staggered)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Your Printer's True Peak Watts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Plug one printer into a Kill A Watt meter set to 'Watts' (or Peak Watts)",
+          "text": "Make sure the bed and nozzle are at room temperature (20C–22C) before testing."
+        },
+        {
+          "name": "Start a 100C ABS/ASA preheat (bed + hotend simultaneously)",
+          "text": "Watch the wattage display for the first 90 seconds—this captures the worst-case cold-start surge."
+        },
+        {
+          "name": "Check what else shares that breaker!",
+          "text": "A garage freezer, space heater, or 800W laser/vacuum on the same 15A breaker leaves far less headroom than you think."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "The Zero-Cost Fix: Staggered Start Times",
+      "text": "If you run two 1,100W AC-bed printers on one 15A US circuit, simply start Printer #1, wait 4 minutes until its bed hits temp and drops to ~150W duty cycle, then start Printer #2. Combined peak stays under 1,300W.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does a 120V AC heated bed draw over 1,000W when my print only uses 110W average?",
+      "a": "AC bed heaters are designed for rapid 60-to-90 second heat-up times. Once at temperature, the Solid State Relay (SSR) pulses power on for only ~10%–25% of each second."
+    },
+    {
+      "q": "Can a UPS battery backup handle a 1,100W AC-bed printer?",
+      "a": "Only if the UPS is rated for 1,500VA / 900W–1,000W+ continuous—otherwise the cold-start bed surge will immediately overload the UPS and shut your printer off."
+    },
+    {
+      "q": "How many printers can I run on a dedicated 20A / 120V garage circuit?",
+      "a": "A 20A circuit gives 1,920W continuous (2,400W peak). With staggered starts, you can safely run 4–6 standard CoreXY printers simultaneously."
+    }
+  ]
+}

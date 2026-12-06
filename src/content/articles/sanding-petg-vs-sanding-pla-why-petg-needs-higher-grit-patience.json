@@ -1,0 +1,93 @@
+{
+  "id": 306,
+  "slug": "sanding-petg-vs-sanding-pla-why-petg-needs-higher-grit-patience",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Sanding PETG vs Sanding PLA: Why PETG Needs Higher Grit Patience",
+  "metaTitle": "Sanding PETG vs PLA: Why PETG Takes Longer & How to Smooth It",
+  "metaDescription": "Understand why PETG gums up coarse sandpaper, smears under dry sanding, and takes 40%–60% more finishing labor than PLA in US print shops.",
+  "primaryKeyword": "sanding petg vs pla difficulty",
+  "excerpt": "PETG is tougher and more heat-resistant than PLA, which makes it a nightmare to sand if you treat it the same way. Here is the grit progression and labor math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/sanding-petg-vs-sanding-pla-why-petg-needs-higher-grit-patience.webp",
+  "imageAlt": "Comparison of a wet-sanded blue PETG enclosure and a matte gray PLA bracket beside silicon carbide wet/dry sandpaper sheets",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+  "relatedSlugs": [
+    "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+    "why-dry-sanding-pla-melts-layer-lines-and-clogs-sandpaper",
+    "why-primer-paint-peels-off-unscuffed-petg-and-how-to-prep-it"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why PETG Smears Instead of Powdering Like PLA"
+    },
+    {
+      "type": "p",
+      "text": "PLA is stiff and relatively brittle, so abrasive grit shears off clean micro-chips that turn into dry dust. PETG is ductile and gummy—even at 75°C–80°C glass transition, friction heat softens the surface enough that coarse 80-grit or 120-grit paper tears and smears microscopic strings across the surface instead of cutting them flat. Those smeared burrs immediately load up your sandpaper and leave fuzzy scratches."
+    },
+    {
+      "type": "table",
+      "caption": "Workshop Sanding Comparison: 200g Curved Enclosure (PLA vs. PETG)",
+      "headers": ["Metric", "Standard PLA+", "PETG", "Impact on US Shop Quotes"],
+      "rows": [
+        ["Starting Grit", "120–150 grit", "220–240 grit (wet)", "Skips coarse tearing"],
+        ["Sandpaper Sheets Consumed", "2 sheets (~$1.10)", "4 sheets (~$2.20)", "2x abrasive wear"],
+        ["Active Sanding Time", "22 minutes", "36 minutes (+63%)", "+$8.15 labor at $35/hr"],
+        ["Dry Sanding Viability", "Fair at slow hand speed", "Poor (gums immediately)", "Wet sanding mandatory for PETG"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Right Grit Progression for PETG"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Knock down high blobs with a sharp scraper or needle file first",
+          "text": "Don't try to grind away Z-seam zits on PETG with 100-grit paper; shave them flush with a sharp #11 hobby blade or chisel blade before touching abrasives."
+        },
+        {
+          "name": "Start wet-sanding at 220 or 240 grit",
+          "text": "Use silicon carbide wet/dry sandpaper submerged in soapy water. Starting at 220 grit keeps abrasive grains small enough to slice PETG cleanly without gouging."
+        },
+        {
+          "name": "Step through 320, 400, and 600 grit with light pressure",
+          "text": "Let the fresh grit cut—heavy downward pressure creates friction heat and dulls PETG into a hazy smear. Rinse the paper every 20–30 seconds."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Quote 40%–60% More Finishing Time for PETG",
+      "text": "If a customer requests an outdoor or car-interior prop in PETG with a smooth painted finish, never copy-paste your PLA sanding estimate. Add 40%–60% extra bench labor and an adhesion-promoting scuff before priming.",
+      "tone": "warning"
+    },
+    {
+      "type": "h2",
+      "text": "When to Choose ASA or ABS Instead of Sanded PETG"
+    },
+    {
+      "type": "p",
+      "text": "If you have an enclosed printer and need both heat resistance (95°C–100°C) and easy sanding, ASA sands much closer to PLA than PETG does—producing fine dry powder without gummy smearing—and can even be lightly smoothed with acetone vapor if your shop is ventilated for it."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a powered orbital sander on PETG?",
+      "a": "Only with extreme caution on flat panels at the lowest speed with wet 320+ grit paper; powered sanders generate heat in seconds and will melt PETG faster than PLA."
+    },
+    {
+      "q": "Why does sanded PETG turn cloudy white?",
+      "a": "Micro-scratches scatter light on glossy or translucent PETG. Stepping up to 1000–2000 grit wet sanding followed by a gloss clear coat restores clarity."
+    },
+    {
+      "q": "Does filler primer hide PETG scratches as easily as PLA?",
+      "a": "Yes, once PETG is scuffed evenly at 240–320 grit and wiped with isopropyl alcohol, high-build automotive filler primer levels the remaining micro-scratches well."
+    }
+  ]
+}

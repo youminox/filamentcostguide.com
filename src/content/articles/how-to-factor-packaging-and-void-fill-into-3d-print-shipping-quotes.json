@@ -1,0 +1,84 @@
+{
+  "id": 110,
+  "slug": "how-to-factor-packaging-and-void-fill-into-3d-print-shipping-quotes",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Factor Packaging and Void Fill into 3D Print Shipping Quotes",
+  "metaTitle": "Packaging & Void Fill Costs for 3D Print Shipping Quotes",
+  "metaDescription": "Don't eat $1.75 per box in hidden shipping supplies. See real US costs for corrugated boxes, poly mailers, bubble wrap, and thermal labels.",
+  "primaryKeyword": "packaging cost for 3d print shipping",
+  "excerpt": "Carrier postage is only part of shipping. Corrugated boxes, void fill, tape, and 4x6 thermal labels quietly cost $0.65 to $2.90 per order.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-factor-packaging-and-void-fill-into-3d-print-shipping-quotes.webp",
+  "imageAlt": "US print shop packing table with corrugated shipping boxes, kraft void fill, bubble wrap, and a 3D printed part",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-corrugated-shipping-boxes-and-mailers-for-3d-printed-parts",
+  "relatedSlugs": [
+    "best-corrugated-shipping-boxes-and-mailers-for-3d-printed-parts",
+    "best-poly-mailers-and-fragile-packaging-supplies-for-etsy-3d-shops",
+    "how-to-price-custom-3d-prints-on-etsy-after-2026-seller-fees"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The True Cost of Packing a 3D Print in the US"
+    },
+    {
+      "type": "p",
+      "text": "3D prints—especially thin-walled PLA planters, lithophanes, and multi-part cosplay pieces—snap easily if tossed into an unpadded envelope. When you quote USPS Ground Advantage or UPS Ground, forgetting the box, void fill, and packing time turns a $1.50–$2.50 expense into a silent margin leak."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Packaging Supply Cost Benchmarks (Bought in 50–100 Packs)",
+      "headers": ["Packaging Format", "Box / Mailer Cost", "Void Fill + Tape + Label", "Total Material Cost", "Best For"],
+      "rows": [
+        ["6x9\" Bubble Mailer + Poly Bag", "$0.28", "$0.14", "$0.42", "Flat brackets, keychains, clips"],
+        ["6x4x4\" Corrugated Box + Kraft", "$0.58", "$0.32", "$0.90", "Planters, desk organizers, mugs"],
+        ["10x8x6\" Corrugated Box + Bubble", "$1.15", "$0.55", "$1.70", "Medium multi-part kits, figurines"],
+        ["14x12x10\" Double-Wall + Foam", "$2.40", "$0.95", "$3.35", "Cosplay helmets, fragile props"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Recover Packaging Costs Without Sticker Shock"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Bake $0.90–$1.75 directly into your product's landed cost if you offer 'Free Shipping' or calculated carrier rates.",
+        "Add a $1.50–$2.50 Handling Fee in Shopify/Etsy calculated shipping profiles if you bill actual postage separately.",
+        "Print a 3D-printed crush-rib insert or use crumpled kraft paper instead of pricey foam peanuts—kraft paper is cheaper and recyclable."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Watch Dimensional Weight on Large, Light Prints",
+      "text": "A 14x12x10\" box carrying a 400g PLA helmet only weighs ~2 lbs on the scale, but UPS and USPS charge dimensional weight (~11 lbs). Always measure your packed box dimensions before quoting shipping!",
+      "tone": "warn"
+    },
+    {
+      "type": "h3",
+      "text": "Save 30% on Postage With Commercial Rates"
+    },
+    {
+      "type": "p",
+      "text": "Never pay retail post-office counter rates. Use Pirate Ship, Etsy Labels, or Shopify Shipping to access USPS Ground Advantage Commercial pricing and a 4x6 thermal label printer—saving $1.20–$3.50 per package and 3 minutes of tape-and-scissors time."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should I add for packaging on a shipped 3D print?",
+      "a": "Add $0.50 for bubble-mailer small parts, $0.90–$1.50 for standard small corrugated boxes, and $2.50–$3.50 for large multi-part or fragile props requiring heavy bubble wrap."
+    },
+    {
+      "q": "Can I ship 3D prints in poly mailers instead of boxes?",
+      "a": "Only thick, solid parts like chunky brackets or keychains wrapped in bubble sleeves. Hollow PLA prints, thin tabs, and planters should always ship in rigid corrugated boxes."
+    },
+    {
+      "q": "Does Etsy or Shopify charge fees on my shipping/handling charge?",
+      "a": "Etsy charges its 6.5% transaction fee and 3% + $0.25 payment processing fee on your shipping charge, so mark up your shipping/packaging buffer by ~11% to break even."
+    }
+  ]
+}

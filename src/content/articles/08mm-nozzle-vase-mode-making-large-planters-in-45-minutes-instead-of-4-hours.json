@@ -1,0 +1,76 @@
+{
+  "id": 265,
+  "slug": "08mm-nozzle-vase-mode-making-large-planters-in-45-minutes-instead-of-4-hours",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "0.8mm Nozzle Vase Mode: Making Large Planters in 45 Minutes Instead of 4 Hours",
+  "metaTitle": "0.8mm Nozzle Vase Mode: 45-Min Planters vs 4-Hour Prints",
+  "metaDescription": "A 0.8mm nozzle in spiral vase mode prints thick, watertight 1.0mm-wall planters in 45 minutes instead of 4 hours. See the slicer math and profit impact.",
+  "primaryKeyword": "0.8mm nozzle vase mode speed",
+  "excerpt": "Printing decorative planters or bins with a 0.4mm nozzle takes 4+ hours per unit. A 0.8mm nozzle in spiral vase mode cuts that to 45 minutes with stronger walls.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/08mm-nozzle-vase-mode-making-large-planters-in-45-minutes-instead-of-4-hours.webp",
+  "imageAlt": "Large ribbed terracotta-colored PLA planter printed in spiral vase mode with a 0.8mm nozzle on a textured PEI build plate",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-08mm-draft-nozzles-for-large-custom-bins-and-organizers",
+  "relatedSlugs": [
+    "best-08mm-draft-nozzles-for-large-custom-bins-and-organizers",
+    "04mm-vs-06mm-nozzle-print-time-and-cost-savings-on-custom-brackets",
+    "volumetric-flow-rate-mm3s-explained-the-real-limit-on-print-speed"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 0.8mm + Spiral Vase Mode Is a Print Farm Goldmine"
+    },
+    {
+      "type": "p",
+      "text": "Standard 0.4mm vase mode produces a flimsy 0.45mm single wall that cracks easily and leaks water. By stepping up to a 0.8mm nozzle and setting extrusion width to 1.0mm–1.2mm in spiral vase mode, you print a rigid, seamless, watertight shell in one continuous Z-spiral—eliminating Z-seams, travel moves, and retractions while slashing print time from 4 hours to ~45 minutes."
+    },
+    {
+      "type": "table",
+      "caption": "150mm Tall Geometric Planter: 0.4mm Standard vs. 0.8mm Vase Mode",
+      "headers": ["Metric", "0.4mm (2 Walls, 0.20mm LH)", "0.8mm Vase Mode (1.1mm Width, 0.36mm LH)", "Business Impact"],
+      "rows": [
+        ["Print Time", "4 hr 15 min", "44 minutes", "5.8x higher daily output"],
+        ["Filament Weight (Matte PLA @ $22/kg)", "145g ($3.19)", "118g ($2.60)", "$0.59 material saved"],
+        ["Machine Cost (@ $2.50/hr)", "$10.63", "$1.83", "$8.80 machine time saved"],
+        ["Parts Per 8-Hr Workday (1 Printer)", "1–2 planters", "9–10 planters", "+$120+ daily revenue capacity"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3 Rules for Watertight, Rigid 0.8mm Vase Prints"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Set Outer Wall Line Width to 1.0mm–1.15mm (125%–140% of the 0.8mm nozzle) so the nozzle shoulder squishes each layer firmly onto the one below.",
+        "Keep Layer Height at 0.32mm–0.40mm (not 0.60mm): moderate layer height gives better inter-layer overlap and hides stepping on curved rims.",
+        "Cap print speed to match your hotend's volumetric limit: 1.1mm width x 0.36mm height x 45 mm/s = 17.8 mm3/s—fast enough for a 45-minute planter without outrunning your heater."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Bump Temperature +10°C for 0.8mm Vase Mode",
+      "text": "Because spiral vase mode never pauses for retractions or travel, the hotend is melting plastic continuously at peak flow. Raise PLA from 205°C to 215°C–220°C so layers fuse gloss-strong.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are 0.8mm vase-mode PETG planters actually waterproof?",
+      "a": "Yes, when printed hot (+10°C), with 1.0mm+ line width, 3–4 bottom layers, and low part-cooling fan (20%–30%) so there are zero micro-pinholes."
+    },
+    {
+      "q": "Can any printer run a 0.8mm nozzle?",
+      "a": "Yes, any printer with a compatible 0.8mm nozzle can run it, though standard non-CHT hotends will simply cap linear speed around 35–50 mm/s to stay within ~15–18 mm3/s flow."
+    },
+    {
+      "q": "Why does vase mode fail on designs with drainage holes in the side?",
+      "a": "Spiral vase mode requires a single continuous perimeter per layer. Put drainage holes only in the bottom solid layers, or drill them after printing."
+    }
+  ]
+}

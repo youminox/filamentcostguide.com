@@ -1,0 +1,103 @@
+{
+  "id": 209,
+  "slug": "how-to-calculate-true-failed-print-cost-material-lost-machine-hours",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How to Calculate True Failed-Print Cost (Material + Lost Machine Hours)",
+  "metaTitle": "True Cost of a Failed 3D Print: Material + Lost Machine Hours",
+  "metaDescription": "Stop valuing failed 3D prints at filament weight alone. Learn the US formula combining scrapped grams, wasted kWh, labor, and lost machine-hour opportunity cost.",
+  "primaryKeyword": "true cost of failed 3d print",
+  "excerpt": "A spaghetti failure at hour 7 of an 8-hour job doesn't just waste $3 of PLA—it steals 7 hours of billable printer capacity and forces a rush reprint.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-true-failed-print-cost-material-lost-machine-hours.webp",
+  "imageAlt": "Failed spaghetti PLA 3D print on a digital gram scale beside a UPS battery backup and a notepad with cost calculations",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-ups-battery-backups-for-preventing-power-outage-print-failures",
+  "relatedSlugs": [
+    "how-one-power-flicker-can-ruin-an-80-job-without-a-ups-backup",
+    "what-failure-rate-percentage-should-you-add-to-custom-print-quotes",
+    "best-ups-battery-backups-for-preventing-power-outage-print-failures"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Filament Weight Is the Smallest Part of a Print Failure"
+    },
+    {
+      "type": "p",
+      "text": "When a 140g print detaches from the bed or fails from a 2-second power flicker at 85% completion, most hobbyists sigh and say, \"Well, that only cost me $2.80 in filament.\" For a commercial shop, that math is dangerously wrong. You also lost electricity, operator cleanup time, and—most expensively—the machine hours you cannot sell twice."
+    },
+    {
+      "type": "h2",
+      "text": "The Complete Failed-Print Cost Formula"
+    },
+    {
+      "type": "p",
+      "text": "To measure what a failure actually costs your business, add four buckets:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Scrapped Filament Cost: Actual grams on the scale (part + supports + spaghetti) × effective $/gram.",
+        "Wasted Electricity & Overhead: Failed print hours × (kWh cost/hr + facility overhead/hr + depreciation/hr).",
+        "Recovery & Cleanup Labor: Minutes spent scraping the plate, clearing a nozzle blob, or re-slicing × your hourly shop labor rate ($25–$40/hr).",
+        "Lost Machine-Hour Opportunity Cost (when backlogged): Hours wasted × the net profit per hour that printer normally earns."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Real Cost Breakdown of a Single 8-Hour Job Failing at Hour 7 (US Commercial Shop)",
+      "headers": ["Cost Component", "Calculation", "Unbacklogged Shop", "Backlogged Shop (Full Queue)"],
+      "rows": [
+        ["Scrapped PETG Filament", "145g × $0.024/g", "$3.48", "$3.48"],
+        ["Wasted Electricity + Overhead", "7 hrs × ($0.02 + $0.20 + $0.35)/hr", "$3.99", "$3.99"],
+        ["Cleanup & Restart Labor", "12 min @ $30/hr", "$6.00", "$6.00"],
+        ["Lost Profit Opportunity", "7 hrs × $2.25/hr net margin", "$0.00", "$15.75"],
+        ["True Cost of 1 Failure", "Sum of all buckets", "$13.47", "$29.22"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Why a $140 UPS Pays for Itself Quickly",
+      "text": "In storm-prone US states (Florida, Texas, Midwest), a single 1-second grid brownout can wipe out 4 to 6 overnight prints simultaneously—a $60–$175 loss in one night. Putting your farm's mainboards or full printers on a pure sine wave UPS eliminates outage failures.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "How to Bake Failure Cost Into Every Quote"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Track your 30-day failure rate by hours, not just part count",
+          "text": "Divide total failed machine hours by total printed machine hours. A healthy farm runs at 3%–6%; uncalibrated farms often hit 12%–18%."
+        },
+        {
+          "name": "Apply a failure multiplier in the calculator",
+          "text": "If your failure rate is 6%, multiply your production cost (material + machine time + electricity) by 1.064 (1 / 0.94) so every successful part funds the occasional scrap."
+        },
+        {
+          "name": "Attack the top 3 failure causes first",
+          "text": "Dirty PEI plates, wet filament, and brief power flickers cause over 75% of mid-print failures—and cost pennies per part to prevent."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I charge a customer extra if their custom part fails on my printer?",
+      "a": "No—never bill a client surprise reprints for your own machine failure. Instead, build a standard 5%–8% failure buffer into your quoting formula upfront so your margins stay healthy."
+    },
+    {
+      "q": "What if my printers are sitting idle half the week—is lost machine time still a cost?",
+      "a": "If you have spare capacity, you don't lose opportunity profit, but you still lose filament, electricity, depreciation, and cleanup labor ($13+ in the example above)."
+    },
+    {
+      "q": "Can I recover failed prints using power-loss recovery (PLR)?",
+      "a": "PLR often leaves an ugly horizontal layer line or fails completely if the bed cools and the part detaches. A UPS battery backup prevents the outage altogether."
+    }
+  ]
+}

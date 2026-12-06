@@ -1,0 +1,90 @@
+{
+  "id": 114,
+  "slug": "how-to-calculate-machine-hourly-rate-for-your-3d-printer",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Calculate Machine Hourly Rate for Your 3D Printer",
+  "metaTitle": "How to Calculate Machine Hourly Rate for Your 3D Printer (2026)",
+  "metaDescription": "Calculate your true 3D printer hourly cost ($0.35–$1.20/hr internal cost) including depreciation, maintenance, belts, nozzles, and electricity—plus target billing rate.",
+  "primaryKeyword": "3d printer hourly rate calculation",
+  "excerpt": "A $800 printer does not run for free. Here is the exact US depreciation, maintenance, and kWh formula to find your printer's real hourly cost and billing rate.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-machine-hourly-rate-for-your-3d-printer.webp",
+  "imageAlt": "US print farm rack with CoreXY 3D printers monitored by Raspberry Pi Klipper screens and a Kill-A-Watt meter",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-octoprint-and-klipper-raspberry-pi-kits-for-remote-farm-control",
+  "relatedSlugs": [
+    "best-octoprint-and-klipper-raspberry-pi-kits-for-remote-farm-control",
+    "hourly-printer-rate-benchmarks-across-us-3d-printing-services",
+    "how-to-calculate-break-even-volume-for-a-500-vs-1200-3d-printer"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Internal Machine Cost vs Customer Hourly Billing Rate"
+    },
+    {
+      "type": "p",
+      "text": "Makers often confuse two very different numbers: your internal machine operating cost (what it costs you per hour to run and eventually replace the printer) and your customer hourly billing rate (what you charge clients per print hour to generate profit)."
+    },
+    {
+      "type": "callout",
+      "title": "Internal Hourly Machine Cost Formula",
+      "text": "Machine Cost/hr = (Printer Purchase Price / Expected Productive Hours) + (Annual Maintenance & Consumables / Annual Print Hours) + (Avg kW × $/kWh).",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Worked US Math for a $750 CoreXY Printer (2,500-Hour Lifespan)"
+    },
+    {
+      "type": "table",
+      "caption": "Hourly Operating Cost Breakdown ($750 Printer Running 1,250 hrs/Year)",
+      "headers": ["Expense Category", "Annual / Lifespan Math", "Cost Per Hour"],
+      "rows": [
+        ["Hardware Depreciation", "$750 / 2,500 productive hours (2 yrs)", "$0.30/hr"],
+        ["Consumables (PEI plates, nozzles, PTFE, grease)", "$175/year / 1,250 hrs", "$0.14/hr"],
+        ["Major Spare Parts (belts, hotend, fans)", "$125/year / 1,250 hrs", "$0.10/hr"],
+        ["Electricity (0.14 kW @ $0.16/kWh US avg)", "0.14 × $0.16", "$0.022/hr"],
+        ["Total Internal Machine Cost", "Sum of all 4 components", "$0.56/hr"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Turn $0.56/hr Internal Cost Into a Billing Rate"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Account for idle capacity (utilization)",
+          "text": "Even busy small farms rarely run 24/7. If your printer runs 40%–55% of available hours, divide depreciation by realistic billable hours—not theoretical 8,760 hours/year."
+        },
+        {
+          "name": "Add machine profit margin + risk",
+          "text": "Multiply your $0.56/hr internal cost by 4x–6x to set a customer machine rate of $2.25–$3.50/hr for standard PLA/PETG, or $5.00–$8.00/hr for enclosed ASA/Nylon."
+        },
+        {
+          "name": "Keep filament and labor separate",
+          "text": "Never try to bury filament or 20 minutes of sanding inside a $2.50/hr machine rate—always bill filament and hands-on labor as separate components."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many hours does a 3D printer last before needing major overhaul?",
+      "a": "Most prosumer desktop FDM printers run 2,000 to 4,000 hours before major frame, rail, or board wear makes replacement more economical than rebuilding—so depreciating over 2,500 hours is a safe US benchmark."
+    },
+    {
+      "q": "Why is my machine hourly rate higher for ABS and Nylon than PLA?",
+      "a": "High-temp filaments run hotter beds (doubling electricity), wear hardened nozzles and enclosure filters faster, and carry higher warp/failure rates."
+    },
+    {
+      "q": "Should I include software subscriptions like OctoPrint/Klipper/Fusion in my hourly rate?",
+      "a": "If you pay $50–$60/month for CAD, quoting software, or farm management, divide that monthly overhead by your total farm print hours (e.g., $60 / 400 hrs = $0.15/hr) and add it to your machine rate."
+    }
+  ]
+}

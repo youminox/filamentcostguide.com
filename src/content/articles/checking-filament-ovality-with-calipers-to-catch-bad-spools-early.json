@@ -1,0 +1,84 @@
+{
+  "id": 343,
+  "slug": "checking-filament-ovality-with-calipers-to-catch-bad-spools-early",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Checking Filament Ovality with Calipers to Catch Bad Spools Early",
+  "metaTitle": "Check Filament Diameter & Ovality With Calipers (Catch Bad Spools)",
+  "metaDescription": "Out-of-round 1.75mm filament causes sudden jams in PTFE tubes and ugly Z-banding. Learn the 60-second caliper ovality check before starting 14-hour prints.",
+  "primaryKeyword": "measuring filament diameter ovality calipers",
+  "excerpt": "A spool can average 1.75mm on paper yet still jam an AMS feeder if it is squished into a 1.62mm × 1.88mm oval. Two quick caliper pinches catch bad spools before print #1.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/checking-filament-ovality-with-calipers-to-catch-bad-spools-early.webp",
+  "imageAlt": "Digital calipers measuring 1.75mm black filament diameter at 90-degree angles beside a freshly unsealed 1kg spool",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+  "relatedSlugs": [
+    "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+    "how-to-check-dimensional-tolerance-with-digital-calipers-before-shipping",
+    "why-slicer-gram-estimates-differ-by-512-from-actual-scale-weight"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Diameter Tolerance (±0.02mm) Isn't the Whole Story"
+    },
+    {
+      "type": "p",
+      "text": "During extrusion, if a filament manufacturer pulls warm PLA or PETG slightly too fast over a cooling roller, the strand flattens into an ellipse instead of a true circle. A cross-section measuring 1.86mm wide by 1.64mm tall averages 1.75mm, yet that 1.86mm wide axis can wedge inside a tight 1.90mm ID Capricorn Bowden tube or cause random 12% over-extrusion ripples on flat client walls."
+    },
+    {
+      "type": "table",
+      "caption": "1.75mm Filament Diameter & Ovality Quality Standards",
+      "headers": ["Spool Grade", "Diameter Tolerance", "Max Ovality (Max - Min)", "Workshop Action"],
+      "rows": [
+        ["Premium Commercial (±0.02mm)", "1.73mm–1.77mm", "≤ 0.03mm", "Safe for overnight AMS & tight-tolerance B2B parts"],
+        ["Standard Value (±0.03mm)", "1.72mm–1.78mm", "≤ 0.04mm", "Adjust slicer filament diameter/flow if needed"],
+        ["Out-of-Spec / Oval Spool", "<1.69mm or >1.81mm", "> 0.06mm", "Return to Amazon or demote to non-critical shop jigs"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 60-Second 6-Point Ovality Check"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull 1 meter of filament off a newly opened spool",
+          "text": "Skip the first 15cm tail (which is often bent from the spool hole) and inspect a clean section."
+        },
+        {
+          "name": "Measure at Point A, then rotate the filament 90 degrees",
+          "text": "Rest the flat caliper jaws lightly on the strand (don't squeeze hard enough to dent soft TPU or PLA), note the reading, rotate 90°, and read again."
+        },
+        {
+          "name": "Repeat at 3 spots spaced 30cm apart (6 readings total)",
+          "text": "Subtract the smallest reading from the largest reading at each spot to find ovality. Average all 6 readings to get your true slicer Filament Diameter."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Return Bad Spools Before Burning 14 Hours of Print Time",
+      "text": "If a brand-new $18 spool measures 1.83mm or 0.08mm oval right out of the vacuum bag, return it immediately. Discovering a jam 9 hours into a 250g print wastes $4.50 of plastic plus an entire night of lost machine capacity.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I fix slightly oversized 1.79mm filament in my slicer without returning it?",
+      "a": "Yes—if the filament is round (low ovality) and consistently 1.79mm, simply enter 1.79 in your slicer's Filament Diameter field and the slicer will automatically reduce linear feed to match."
+    },
+    {
+      "q": "Why does oval filament cause horizontal lines on my prints?",
+      "a": "As the oval strand twists off the spool, the extruder gear grips different effective diameters, causing subtle cyclic over- and under-extrusion that looks like Z-wobble."
+    },
+    {
+      "q": "Is 2.85mm filament less sensitive to ±0.03mm diameter error than 1.75mm?",
+      "a": "Yes mathematically—a +0.03mm error increases cross-sectional area by ~3.5% on 1.75mm filament versus ~2.1% on 2.85mm filament."
+    }
+  ]
+}

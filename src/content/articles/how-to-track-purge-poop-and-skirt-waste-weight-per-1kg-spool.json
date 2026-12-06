@@ -1,0 +1,85 @@
+{
+  "id": 341,
+  "slug": "how-to-track-purge-poop-and-skirt-waste-weight-per-1kg-spool",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Track Purge Poop and Skirt Waste Weight Per 1kg Spool",
+  "metaTitle": "Track Purge Poop & Skirt Waste Weight Per 1kg Spool (US Math)",
+  "metaDescription": "Multi-color AMS poop, prime towers, and tree supports silently eat 10%–45% of your spool. Learn how to weigh waste per spool and update your quote multiplier.",
+  "primaryKeyword": "measuring filament purge waste per spool",
+  "excerpt": "In single-color printing, purge and support waste eats 6%–12% of a spool. In multi-color AMS jobs, poop chutes can burn 35%+—if you don't weigh it, you're eating the cost.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-track-purge-poop-and-skirt-waste-weight-per-1kg-spool.webp",
+  "imageAlt": "Clear bin full of colorful 3D printer purge poop and prime towers sitting on a digital gram scale beside a 1kg spool",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+  "relatedSlugs": [
+    "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+    "why-slicer-gram-estimates-differ-by-512-from-actual-scale-weight",
+    "how-to-weigh-remaining-filament-on-a-partial-spool-accurately"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Your $20 Spool Only Yields $15 Worth of Sellable Parts"
+    },
+    {
+      "type": "p",
+      "text": "Every 1kg spool starts with 1,000 grams of plastic, but a surprising share never reaches a customer's box. Purge lines, skirts, brims, prime towers, multi-color flush poop, tree supports, and failed first-layer restarts all come off the same spool. If you quote at $0.020/g without tracking real waste, a heavy multi-color job can quietly wipe out your material margin."
+    },
+    {
+      "type": "table",
+      "caption": "Typical Waste Rate & Effective $/Gram on a $20.00 (1kg) US Spool",
+      "headers": ["Printing Style", "Avg Waste (Purge + Supports + Tail)", "Sellable Grams / 1kg Spool", "True Cost Per Sellable Gram"],
+      "rows": [
+        ["Single-Color Functional (No Supports)", "5%–8% (50g–80g)", "920g–950g", "$0.0211–$0.0217/g"],
+        ["Single-Color Props (Tree Supports + Brim)", "12%–20% (120g–200g)", "800g–880g", "$0.0227–$0.0250/g"],
+        ["2–4 Color AMS (Optimized Flush 0.6x)", "22%–35% (220g–350g)", "650g–780g", "$0.0256–$0.0308/g"],
+        ["Heavy Multi-Color Miniatures (Full Flush)", "40%–55% (400g–550g)", "450g–600g", "$0.0333–$0.0444/g"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 1-Bucket Waste Audit Method"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dedicate one labeled purge/scrap bin per printer (or per material)",
+          "text": "Drop every purge line, brim, support tree, and poop pellet into the bin for one full week or one full 1kg spool cycle."
+        },
+        {
+          "name": "Weigh the bin's contents at the end of the spool",
+          "text": "Zero a kitchen gram scale with the empty bin, then dump in all scraps. If you collected 160g of waste from a 1,000g spool, your shop's real waste rate is 16%."
+        },
+        {
+          "name": "Plug your true waste factor into your quoting calculator",
+          "text": "Instead of multiplying model grams by $0.020/g, divide spool price by (1,000 - Waste Grams) — e.g., $20 / 840g = $0.0238/g."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Cut AMS Purge Waste by 30%–45% in 10 Seconds",
+      "text": "In Bambu Studio or OrcaSlicer, lower 'Flushing Volumes' multiplier from 1.00 to 0.60–0.70 for similar colors, and enable 'Flush into objects' infill' or 'Flush into support' so waste goes inside parts instead of the poop chute.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does one average multi-color purge poop weigh?",
+      "a": "A single color-change flush typically weighs 0.25g to 0.60g depending on flush volume. A print with 200 color swaps easily generates 70g–120g of purge pellets alone."
+    },
+    {
+      "q": "Should I weigh prime towers separately from poop?",
+      "a": "Combine them into your total waste audit—both the prime tower and the purged pellets are non-sellable plastic consumed by that job."
+    },
+    {
+      "q": "Can I sell or recycle PLA purge poop to recover money?",
+      "a": "Home filament extruders rarely pay back for small shops, but you can melt clean sorted PLA scraps in silicone molds into coasters or shop trays, or donate to local MakerSpaces with shredders."
+    }
+  ]
+}

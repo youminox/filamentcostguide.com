@@ -1,0 +1,83 @@
+{
+  "id": 245,
+  "slug": "how-ams-desiccant-pods-keep-multi-color-spools-dry-between-jobs",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How AMS Desiccant Pods Keep Multi-Color Spools Dry Between Jobs",
+  "metaTitle": "How AMS Desiccant Pods Keep Multi-Color Spools Dry (2026)",
+  "metaDescription": "Upgrade your Bambu Lab AMS or multi-spool enclosure with front desiccant pods and a hygrometer to hold 10%–18% RH between multi-color print jobs.",
+  "primaryKeyword": "ams desiccant pods humidity control",
+  "excerpt": "Factory AMS desiccant trays saturate fast. Adding 200g of orange silica gel in printed front pods drops AMS humidity below 15% RH for months.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-ams-desiccant-pods-keep-multi-color-spools-dry-between-jobs.webp",
+  "imageAlt": "Multi-color 4-spool AMS unit with 3D-printed front desiccant pods filled with orange silica gel beads and an embedded mini digital hygrometer",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-reusable-silica-gel-desiccant-beads-for-filament-storage",
+  "relatedSlugs": [
+    "best-reusable-silica-gel-desiccant-beads-for-filament-storage",
+    "how-to-recharge-indicating-silica-gel-beads-without-melting-plastic-pods",
+    "desiccant-bead-saturation-math-how-many-grams-of-silica-per-spool"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Stock AMS Desiccant Packs Fall Short"
+    },
+    {
+      "type": "p",
+      "text": "Multi-material units like the Bambu Lab AMS have a rubber lid seal, but they still ship with two small rear desiccant compartments holding non-reusable packets that turn into soggy gel within 3–4 weeks in humid US states. Once those stock packs saturate, the 4 spools sitting inside your AMS slowly absorb moisture between multi-color orders—causing brittle PLA snaps inside the internal PTFE hub."
+    },
+    {
+      "type": "table",
+      "caption": "Stock AMS Packets vs. Printed Front Desiccant Pods (4-Spool Unit)",
+      "headers": ["Setup", "Desiccant Weight", "Typical AMS RH", "Service Interval", "Annual Cost"],
+      "rows": [
+        ["Stock Rear Calcium Chloride Packs", "~50g total", "25%–40% RH", "3–4 weeks (replace)", "$25–$35/year"],
+        ["3x Printed Front Pods + Rear Trays (Orange Silica)", "200g–240g total", "10%–16% RH", "8–14 weeks (oven recharge)", "~$1.00/year electricity"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Best Practices for Printed AMS Pods"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Print pods in PETG, ASA, or ABS—not PLA",
+          "text": "While you shouldn't bake PETG pods in an oven, printing them in PETG or ASA prevents warping if your printer's heated chamber warms the AMS base."
+        },
+        {
+          "name": "Include a center hygrometer pod",
+          "text": "A snap-in rectangular mini hygrometer ($1.50) lets you check internal RH through the clear AMS lid without breaking the seal."
+        },
+        {
+          "name": "Add spool-hub desiccant cores for cardboard spools",
+          "text": "If you run cardboard spools (with printed plastic rim rings), a 45g spool-center pod adds extra localized protection."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Do Not Overfill Pods With Fine Silica Dust",
+      "text": "Sift your 2–4mm silica beads through a kitchen strainer before filling AMS pods. Fine silica dust can fall onto the AMS drive gears and rollers if a pod lid pops open.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will AMS desiccant pods dry out a wet spool I just put inside?",
+      "a": "No. Desiccant pods maintain dryness and prevent moisture uptake, but they cannot pull deeply absorbed water out of wet PETG or TPU. Always heat-dry wet spools first."
+    },
+    {
+      "q": "What filament should I use to print AMS desiccant pods?",
+      "a": "PETG is great for room-temp use, while ASA or Polycarbonate is best if you want to recharge the pods in a 70°C+ filament dryer without pouring the beads out."
+    },
+    {
+      "q": "Why does my AMS hygrometer still read 10% even when the beads are dark green?",
+      "a": "Cheap mini hygrometers often bottom out or stick at 10% RH. Always trust the color of the orange-to-green indicating beads over a $1.50 digital sensor."
+    }
+  ]
+}

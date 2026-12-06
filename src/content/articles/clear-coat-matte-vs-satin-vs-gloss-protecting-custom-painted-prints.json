@@ -1,0 +1,83 @@
+{
+  "id": 308,
+  "slug": "clear-coat-matte-vs-satin-vs-gloss-protecting-custom-painted-prints",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Clear Coat Matte vs Satin vs Gloss: Protecting Custom Painted Prints",
+  "metaTitle": "Matte vs Satin vs Gloss Clear Coat for 3D Prints (2026 Guide)",
+  "metaDescription": "Choose the right clear coat sheen for painted 3D prints. Compare matte, satin, and gloss durability, 1K vs 2K costs, and layer-line visibility.",
+  "primaryKeyword": "matte vs gloss clear coat 3d prints",
+  "excerpt": "A gloss topcoat can make hidden layer lines pop right back out, while a dead-matte coat can dull metallics. Here is how to match clear coat sheen to the job.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/clear-coat-matte-vs-satin-vs-gloss-protecting-custom-painted-prints.webp",
+  "imageAlt": "Three painted 3D printed test spheres on a US workshop bench showing matte, satin, and high-gloss clear coat finishes side by side",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-clear-coat-matte-and-gloss-sprays-for-protecting-painted-prints",
+  "relatedSlugs": [
+    "best-clear-coat-matte-and-gloss-sprays-for-protecting-painted-prints",
+    "how-to-price-fully-painted-vs-raw-unfinished-3d-printed-commissions",
+    "how-to-price-chrome-or-metallic-paint-finishes-on-cosplay-commissions"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Sheen Choice Changes Both Look and Perceived Print Quality"
+    },
+    {
+      "type": "p",
+      "text": "Clear coat does two jobs on a paid 3D print: it locks acrylic or lacquer base coats against fingernail scratches and UV fading, and it sets the final light reflection. High gloss acts like a magnifying glass on any leftover 400-grit sanding scratches or faint layer lines. Matte scatters light, hiding minor surface imperfections—making it a lifesaver on large helmets and tabletop terrain."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Clear Coat Comparison for Painted 3D Prints",
+      "headers": ["Clear Coat Sheen", "Best Use Cases", "Layer-Line Forgiveness", "Typical US Can Cost (12 oz)", "Cost Per Helmet (2 Coats)"],
+      "rows": [
+        ["Dead Matte / Flat", "Tabletop terrain, weathered armor, military props", "High (diffuses glare)", "$7 – $13 (1K spray)", "$1.75 – $3.25"],
+        ["Satin / Semi-Gloss", "Everyday functional housings, painted anime statues", "Medium", "$8 – $14 (1K spray)", "$2.00 – $3.50"],
+        ["High Gloss (1K Acrylic/Lacquer)", "Showroom helmets, visors, candy-coat prep", "Low (requires 800+ grit prep)", "$8 – $15 (1K spray)", "$2.00 – $3.75"],
+        ["2K Urethane Gloss (SprayMax)", "Heavy-wear cosplay, outdoor automotive/bike parts", "Low (mirror finish)", "$24 – $29 (48h pot life)", "$8.00 – $29.00*"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Avoiding the Two Most Expensive Clear-Coat Disasters"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Solvent wrinkling ('alligatoring'): Never spray a hot lacquer clear coat heavily over uncured enamel or water-based acrylics. Mist two ultra-light tack coats 10 minutes apart before applying a wet medium coat.",
+        "Humidity blushing (cloudy white matte): Spraying rattle-can clear coat when shop relative humidity exceeds 65% traps moisture in the drying film. Keep a cheap $10 digital hygrometer next to your spray booth."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "*2K Urethane Pot-Life Math",
+      "text": "Once you pop the hardener button on a $26 2K urethane aerosol can, you have 24–48 hours before the entire can turns solid. Batch 3 to 5 painted commissions together on '2K Clear Day' so your per-part coating cost drops from $26 to $5–$8.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Combine Sheens for Realistic Multi-Material Props"
+    },
+    {
+      "type": "p",
+      "text": "Instead of clearing an entire prop in one sheen, seal the whole piece in satin or matte, then brush gloss varnish selectively onto lenses, wet mud, or polished metal trims. That 5-minute detail step adds dramatic visual depth without any extra spray-booth setup."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does matte clear coat dull metallic silver or gold paint?",
+      "a": "Yes—flat matte coats scatter the reflection off metallic flakes and turn chrome or bright silver into dull pewter. Use satin or gloss clear over metallics, or mask metallic trim before spraying matte."
+    },
+    {
+      "q": "How long should acrylic paint dry before spraying clear coat?",
+      "a": "Wait at least 24 hours for water-based acrylics (or 48 hours in humid weather) before spraying solvent-based aerosol clear coats so trapped moisture doesn't bubble."
+    },
+    {
+      "q": "Can I clear coat bare unpainted PLA to make it stronger?",
+      "a": "Clear coat improves UV resistance and gives raw PLA a uniform sheen, though it won't add structural strength to thin walls."
+    }
+  ]
+}

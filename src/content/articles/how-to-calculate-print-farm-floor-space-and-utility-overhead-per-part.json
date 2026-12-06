@@ -1,0 +1,90 @@
+{
+  "id": 203,
+  "slug": "how-to-calculate-print-farm-floor-space-and-utility-overhead-per-part",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How to Calculate Print Farm Floor Space and Utility Overhead Per Part",
+  "metaTitle": "Print Farm Floor Space & Utility Overhead Per Part (Formula)",
+  "metaDescription": "Step-by-step US print farm overhead allocation formula covering rent per square foot, rack density, internet, HVAC, and utilities per machine hour.",
+  "primaryKeyword": "print farm overhead allocation per part",
+  "excerpt": "Material and direct printer watts are only half the bill. Here is how commercial US print shops allocate rent, racks, and facility utilities into every quote.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-print-farm-floor-space-and-utility-overhead-per-part.webp",
+  "imageAlt": "Steel wire shelving rack holding six CoreXY 3D printers plugged into heavy-duty surge protectors in a tidy US workshop",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-surge-protectors-for-multi-printer-print-farm-racks",
+  "relatedSlugs": [
+    "comparing-single-phase-workshop-wiring-costs-for-scaling-past-10-printers",
+    "how-much-electricity-does-a-3d-printer-use-per-hour-in-the-us",
+    "best-surge-protectors-for-multi-printer-print-farm-racks"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Machine-Hour Overhead Matters Once You Pass 3 Printers"
+    },
+    {
+      "type": "p",
+      "text": "When you run one printer on a spare desk, floor space feels free. The moment you lease a $1,200/month light-industrial bay—or dedicate a 200 sq ft garage room that represents real mortgage, insurance, and utility cost—ignoring facility overhead guarantees underpriced B2B quotes. Overhead allocation turns fixed monthly bills into a predictable per-machine-hour rate."
+    },
+    {
+      "type": "h2",
+      "text": "The 3-Step Overhead Allocation Formula"
+    },
+    {
+      "type": "p",
+      "text": "Divide your total monthly workshop overhead (space + non-printer utilities + insurance + shop supplies) by your realistic billable machine hours per month, not 720 theoretical hours. Most healthy US print farms achieve 55%–70% utilization (roughly 400–500 billable hours per printer per month)."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Sum Monthly Space & Facility Costs: Rent or home-office allocation, general liability insurance, business internet, shop lighting/HVAC, and trash/recycling.",
+        "Calculate Monthly Billable Farm Hours: (Number of Printers) × (30 days × 24 hrs × Utilization %). For 8 printers at 60% utilization: 8 × 720 × 0.60 = 3,456 hours.",
+        "Divide Total Overhead by Billable Hours: That gives your Facility Overhead Rate ($/hr) to add to every job alongside filament, direct electricity, and labor."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "US Workshop Overhead Per Machine-Hour: Home Studio vs. Leased Industrial Bay",
+      "headers": ["Expense Category", "8-Printer Home Garage", "16-Printer Leased Bay (600 sq ft)"],
+      "rows": [
+        ["Space / Rent Allocation", "$350 / mo (dedicated bay)", "$1,150 / mo ($23/sq ft/yr)"],
+        ["Facility HVAC, Lights & Internet", "$110 / mo", "$240 / mo"],
+        ["Business Insurance & Software", "$75 / mo", "$180 / mo"],
+        ["Total Monthly Fixed Overhead", "$535 / mo", "$1,570 / mo"],
+        ["Billable Hours (60% Utilization)", "3,456 machine-hrs", "6,912 machine-hrs"],
+        ["Overhead Rate Per Machine-Hour", "$0.15 / hr", "$0.23 / hr"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Vertical Racking Cuts Floor-Space Cost by 65%"
+    },
+    {
+      "type": "p",
+      "text": "A single 24×48-inch heavy-duty steel rack occupies 8 square feet of floor space (plus 12 sq ft of front walkway = 20 sq ft total) and safely holds four compact CoreXY printers across two shelves, with filament storage and surge-protected power distribution on the bottom tier. Placing printers on single-level workbenches triples your rent per printer."
+    },
+    {
+      "type": "callout",
+      "title": "Example Part Allocation",
+      "text": "A 6-hour bracket printed on a leased-bay farm at $0.23/hr facility overhead carries $1.38 in space, insurance, and utility overhead—before adding the $0.12 in direct printer electricity, filament, and operator time.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I include home mortgage or rent in my 3D print quotes?",
+      "a": "Yes. Even if you operate out of a spare bedroom or garage, assigning a fair per-square-foot rate (often $1.25–$2.50/sq ft/month) ensures your pricing remains sustainable if you ever scale into a commercial space."
+    },
+    {
+      "q": "What utilization rate should I use for a new print farm?",
+      "a": "Use 45%–55% (325–400 hours/month per printer) when starting out. Using 100% (720 hours) artificially shrinks your hourly overhead rate and leaves you short on cash during slow weeks."
+    },
+    {
+      "q": "How do I separate direct printer electricity from facility utility overhead?",
+      "a": "Measure individual printer draw with energy-monitoring smart plugs for direct kWh cost, and lump room lighting, HVAC, and internet into your monthly facility overhead pool."
+    }
+  ]
+}

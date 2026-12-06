@@ -1,0 +1,96 @@
+{
+  "id": 305,
+  "slug": "how-to-eliminate-elephants-foot-in-slicer-so-you-dont-have-to-deburr",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Eliminate Elephant's Foot in Slicer So You Don't Have to Deburr",
+  "metaTitle": "Eliminate Elephant's Foot in Slicer (Save Deburring Time)",
+  "metaDescription": "Fix first-layer squish and elephant's foot in OrcaSlicer, Bambu Studio, and PrusaSlicer using compensation and chamfers to cut manual deburring labor.",
+  "primaryKeyword": "elephant foot compensation slicer fix",
+  "excerpt": "Manual deburring works great for brims, but squished first-layer rims shouldn't exist at all. Here is how to dial in Elephant Foot Compensation in 10 minutes.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-eliminate-elephants-foot-in-slicer-so-you-dont-have-to-deburr.webp",
+  "imageAlt": "Digital calipers measuring the bottom edge of a black PLA mechanical gear next to a deburring tool on a US 3D printing workbench",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-deburring-tools-for-fast-3d-print-brim-removal",
+  "relatedSlugs": [
+    "best-deburring-tools-for-fast-3d-print-brim-removal",
+    "how-a-10-deburring-tool-cuts-brim-cleanup-time-by-70",
+    "how-to-batch-clean-50-keychains-in-one-assembly-line-session"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Causes Elephant's Foot on Commercial Print Farms"
+    },
+    {
+      "type": "p",
+      "text": "Elephant's foot is the outward 0.15mm–0.40mm flange on the first 1 to 3 layers of a print. It happens for two reasons: your Z-offset is squishing the first layer too close to the PEI sheet, or a 60°C–65°C bed keeps the bottom PLA layers soft while upper layers press down. On interlocking enclosures, Gridfinity bins, or gears, that tiny lip ruins tolerances and forces someone to hand-deburr every single part."
+    },
+    {
+      "type": "table",
+      "caption": "Slicer Elephant's Foot Compensation & First-Layer Calibration Matrix",
+      "headers": ["Measured Flange Overhang", "Slicer Compensation Value", "First-Layer Bed Temp (PLA)", "Z-Offset Adjustment"],
+      "rows": [
+        ["0.10mm (Light ridge)", "0.08mm – 0.10mm", "55°C – 60°C", "No change"],
+        ["0.20mm (Typical squish)", "0.15mm – 0.20mm", "55°C", "+0.02mm higher"],
+        ["0.35mm+ (Heavy flare)", "0.20mm max + fix Z-offset", "50°C – 55°C", "+0.04mm to +0.06mm higher"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Tune Compensation Without Losing Bed Adhesion"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Print a 20x20x10mm calibration cube without a brim",
+          "text": "Let the plate cool completely so you don't warp the base while removing it, then measure the bottom 1mm versus the middle of the cube with digital calipers."
+        },
+        {
+          "name": "Set Elephant Foot Compensation to half the total width difference",
+          "text": "If the bottom measures 20.30mm and the middle measures 20.00mm, the flare is 0.15mm per side—enter 0.15mm in OrcaSlicer, Bambu Studio, or PrusaSlicer."
+        },
+        {
+          "name": "Check 'Elephant foot compensation layers' (1–2 layers)",
+          "text": "Most modern slicers let you apply the inset to the first 1 or 2 layers; 1 layer fixes nozzle squish, while 2 layers helps when a hot bed causes thermal slump."
+        },
+        {
+          "name": "Add a 0.4mm x 45° bottom chamfer in CAD for functional parts",
+          "text": "For parts you design yourself, a built-in 0.4mm chamfer on the bottom perimeter gives the first layer room to spread without ever protruding past the outer wall."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Avoid Over-Compensating Thin Walls",
+      "text": "Setting Elephant Foot Compensation above 0.25mm on parts with 1-wall logos or small text can shrink narrow features enough that they detach mid-print. Fix Z-offset and bed temperature first before cranking compensation.",
+      "tone": "warning"
+    },
+    {
+      "type": "h2",
+      "text": "The Bottom-Line Labor Savings"
+    },
+    {
+      "type": "p",
+      "text": "Even with a fast $10 rotary deburring blade, trimming 50 small parts takes 20 to 30 minutes ($10–$15 in shop labor) and leaves a bright scraped chamfer on dark matte PLA. Eliminating elephant's foot in your slicer profile keeps the factory matte finish intact and turns build-plate removal into the final step."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where is Elephant Foot Compensation located in OrcaSlicer and Bambu Studio?",
+      "a": "Under the Quality tab in the Precision section, look for 'Elephant foot compensation' (measured in millimeters, typically 0.10mm to 0.18mm for PLA)."
+    },
+    {
+      "q": "Does Elephant Foot Compensation work when I also use an outer brim?",
+      "a": "Yes, but you should also set 'Brim-object gap' to 0.10mm–0.15mm so the brim still peels cleanly without leaving a ragged edge you have to deburr."
+    },
+    {
+      "q": "Why does PETG get worse elephant's foot than PLA?",
+      "a": "PETG prints at a higher 75°C–85°C bed temperature and stays soft near the plate, though PETG actually prefers less first-layer squish—raising your Z-offset by +0.02mm often fixes both bed sticking and bottom flare."
+    }
+  ]
+}

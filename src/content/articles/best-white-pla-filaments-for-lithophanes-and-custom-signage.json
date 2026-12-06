@@ -1,0 +1,136 @@
+{
+  "id": 21,
+  "slug": "best-white-pla-filaments-for-lithophanes-and-custom-signage",
+  "cluster": "pla-and-petg-filaments",
+  "type": "transactional",
+  "title": "Best White PLA Filaments for Lithophanes and Custom Signage",
+  "metaTitle": "Best White PLA Filaments for Lithophanes & Signage (2026)",
+  "metaDescription": "Avoid muddy yellow tones and inconsistent light transmission. Compare cold white vs warm white PLA spools and lightbox tools for profitable lithophanes.",
+  "primaryKeyword": "best white pla for lithophanes",
+  "excerpt": "White PLA varies wildly in titanium-dioxide opacity—the wrong spool ruins contrast on backlit lithophanes and custom LED signs.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/best-white-pla-filaments-for-lithophanes-and-custom-signage.webp",
+  "imageAlt": "Backlit white PLA lithophane panel glowing beside a 1kg white filament spool",
+  "amazonFocus": "Cold white and warm white PLA spools",
+  "targetTransactionalSlug": "best-white-pla-filaments-for-lithophanes-and-custom-signage",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "best-matte-pla-filaments-that-reduce-sanding-labor",
+    "best-clear-and-translucent-petg-filaments-for-light-diffusers"
+  ],
+  "transactionalPicks": [
+    {
+      "name": "eSUN PLA+ 1.75mm Filament (Cold White / Cool White)",
+      "badge": "Best Classic Lithophane White",
+      "bestFor": "High-contrast backlit photo lithophanes and crisp LED channel letters",
+      "priceTier": "$$ (~$19–$23/kg)",
+      "specs": "1.75mm ±0.03mm · Cold/Cool White · High opacity consistency",
+      "pros": [
+        "Balanced translucency between 0.8mm and 3.2mm thickness yields rich grayscale contrast",
+        "Cool white tone prevents faces from looking jaundiced under warm 2700K LEDs",
+        "Minimal stringing keeps fine 0.12mm lithophane ridges razor-sharp"
+      ],
+      "cons": [
+        "Slightly glossier surface than matte white when unlit",
+        "Requires hardened nozzle over many spools due to white pigment abrasiveness"
+      ],
+      "costImpactNote": "Consistent opacity across spools means you never have to recalibrate lithophane thickness curves mid-season.",
+      "amazonKey": "ESUN_PLA_PLUS"
+    },
+    {
+      "name": "OVERTURE PLA 1.75mm Filament (White / Matte White)",
+      "badge": "Best Value Signage White",
+      "bestFor": "Front-lit custom QR signs, wedding table numbers, and backlit sign faces",
+      "priceTier": "$ (~$16–$20/kg)",
+      "specs": "1.75mm ±0.03mm · Uniform white pigment · Cardboard spool",
+      "pros": [
+        "Clean neutral white that pairs well with colored raised lettering",
+        "Low cost per kg boosts margins on large 200g+ business signs",
+        "Flat, low-glare finish looks great in indoor retail lighting"
+      ],
+      "cons": [
+        "Matte white is slightly more opaque—thin max thickness to ~2.6mm for lithophanes",
+        "Keep dry to avoid tiny surface pimples on smooth sign faces"
+      ],
+      "costImpactNote": "At ~$0.017/g, OVERTURE White keeps custom café and wedding signage COGS under $3 per sign.",
+      "amazonKey": "OVERTURE_PLA"
+    },
+    {
+      "name": "Hardened Steel Nozzle Assortment (0.2 / 0.4 / 0.6 / 0.8mm)",
+      "badge": "Essential White-PLA Nozzle",
+      "bestFor": "Preventing titanium-dioxide pigment wear and printing 0.2mm ultra-fine lithophanes",
+      "priceTier": "$ (~$12–$20)",
+      "specs": "Hardened steel · Includes 0.2mm & 0.4mm precision nozzles",
+      "pros": [
+        "White PLA contains abrasive TiO2 pigment that wears brass nozzles quickly",
+        "0.2mm nozzle unlocks ultra-high-DPI portrait lithophanes for premium gifts",
+        "Keeps extrusion width accurate across long 12-hour lithophane runs"
+      ],
+      "cons": [
+        "0.2mm nozzles require spotless, dry filament to avoid clogs",
+        "Longer print times when stepping down from 0.4mm to 0.2mm"
+      ],
+      "costImpactNote": "A $15 nozzle kit prevents gradual line-width drift that washes out lithophane shadows.",
+      "amazonKey": "HARDENED_NOZZLE_KIT"
+    }
+  ],
+  "buyersGuidePoints": [
+    "Print a 5-step thickness calibration swatch (0.6mm to 3.2mm) for each new white PLA brand—what looks bright at 2.8mm in Cool White may look pitch-black in Matte White.",
+    "Always print vertical lithophanes oriented parallel to the Y-axis (on bedslingers) with 99%–100% rectilinear infill or 7+ walls so there are zero hollow infill gaps.",
+    "Use Cool/Cold White for warm LED backlights (2700K–3000K) and Warm/Ivory White for cool daylight LED strips (5000K+) to keep skin tones natural."
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why White PLA Opacity Controls Lithophane & Sign Profit"
+    },
+    {
+      "type": "p",
+      "text": "Custom backlit lithophanes and LED lightbox signs regularly sell for $35 to $85 on Etsy while using only 60g to 150g of filament ($1.20–$3.00). However, white PLA is one of the trickiest colors to standardize: manufacturers use varying concentrations of titanium dioxide (TiO2). Too little TiO2 washes out shadows; too much turns mid-tones muddy gray."
+    },
+    {
+      "type": "table",
+      "caption": "White PLA Types & Recommended Lithophane Thickness Settings",
+      "headers": ["White PLA Variant", "Min Thickness (Highlights)", "Max Thickness (Shadows)", "Best Backlight LED", "Best Application"],
+      "rows": [
+        ["eSUN PLA+ Cool White", "0.8mm", "3.0–3.2mm", "Warm White (3000K)", "Portrait lithophanes & nightlights"],
+        ["OVERTURE Standard White", "0.8mm", "2.8–3.0mm", "Neutral (4000K)", "Backlit signs & curved lithophanes"],
+        ["Matte White (TiO2-heavy)", "0.6mm", "2.2–2.5mm", "Bright Daylight (5000K)", "Front-lit signage & wedding plaques"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Use '100% Infill' Without Checking Wall Count",
+      "text": "Setting 99 walls (perimeters) instead of 100% infill forces the slicer to trace continuous smooth contours rather than zig-zagging short infill lines—cutting vibration artifacts and improving lithophane clarity dramatically.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Pricing Custom Lithophanes & LED Signs for Margin"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Include the $3–$6 USB LED puck or 5V COB strip, solder/heat-shrink time, and corrugated box in your COGS.",
+        "Charge a $10–$15 custom photo prep fee for cropping, contrast-boosting, and generating the curved STL.",
+        "Use a hardened steel nozzle if you print 5+ spools of white PLA per month to prevent TiO2 bore wear."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I print lithophanes flat on the bed or standing upright?",
+      "a": "Always print lithophanes standing upright (vertical). Printing flat limits resolution to your 0.12mm–0.20mm layer height steps, whereas standing upright uses X/Y stepper resolution for smooth photographic gradients."
+    },
+    {
+      "q": "Why does white PLA clog more often than black PLA?",
+      "a": "White PLA relies on dense titanium dioxide pigment particles that settle slightly faster in hotends if left baking idle at 220°C. Avoid leaving white PLA sitting hot between prints."
+    },
+    {
+      "q": "Can I use PLA for outdoor custom house-number signs?",
+      "a": "No—for outdoor signage exposed to sun and rain, switch to White PETG or ASA so the sign doesn't warp in summer heat."
+    }
+  ]
+}

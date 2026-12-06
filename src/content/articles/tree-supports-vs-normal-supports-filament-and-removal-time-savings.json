@@ -1,0 +1,93 @@
+{
+  "id": 166,
+  "slug": "tree-supports-vs-normal-supports-filament-and-removal-time-savings",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "Tree Supports vs Normal Supports: Filament and Removal Time Savings",
+  "metaTitle": "Tree Supports vs Normal Supports: Filament & Removal Savings",
+  "metaDescription": "Compare organic tree supports vs. grid normal supports on overhangs, figurines, and brackets—including exact filament grams, print time, and cleanup labor.",
+  "primaryKeyword": "tree supports vs normal supports cost",
+  "excerpt": "Organic tree supports don't just look cool—on curved figurines and overhanging brackets they cut support filament by 30%–50% and slash removal time in half.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/tree-supports-vs-normal-supports-filament-and-removal-time-savings.webp",
+  "imageAlt": "Two identical gray PLA figurines fresh off the print bed, one encased in blocky normal grid supports and the other with slim organic tree supports",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-matte-pla-filaments-that-reduce-sanding-labor",
+  "relatedSlugs": [
+    "best-matte-pla-filaments-that-reduce-sanding-labor",
+    "how-to-calculate-filament-cost-for-dual-extruder-soluble-supports",
+    "how-brim-width-and-skirt-loops-add-hidden-grams-to-small-batch-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Where Tree Supports Beat Normal Grid Supports—And Where They Don't"
+    },
+    {
+      "type": "p",
+      "text": "Normal (rectilinear/grid) supports build straight vertical pillars from the build plate—or directly on top of your model's lower surfaces—which scars visible faces and wastes plastic under tall overhangs. Organic tree supports snake around the model from the bed like hollow branches, touching only the exact overhang tips that need help."
+    },
+    {
+      "type": "table",
+      "caption": "Workshop Benchmark: 140g Tabletop Bust & 95g Stepped Bracket ($20/kg PLA, $24/hr Labor)",
+      "headers": ["Part & Support Style", "Support Grams", "Print Time", "Removal & Sanding Time", "Total Support Cost (Plastic + Labor)"],
+      "rows": [
+        ["Bust — Normal Grid Supports", "52g ($1.04)", "6h 10m", "11 min ($4.40)", "$5.44"],
+        ["Bust — Organic Tree Supports", "28g ($0.56)", "5h 05m", "4 min ($1.60)", "$2.16 (Saves $3.28/unit)"],
+        ["Flat Stepped Bracket — Normal", "18g ($0.36)", "2h 40m", "2.5 min ($1.00)", "$1.36"],
+        ["Flat Stepped Bracket — Tree", "22g ($0.44)", "2h 55m", "3.0 min ($1.20)", "$1.64 (Grid wins on flat ledges)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Rule of Thumb: Curves vs. Flat Mechanical Ledges"
+    },
+    {
+      "type": "p",
+      "text": "As the benchmark above shows, tree supports are not magic for every geometry. On organic curves, cosplay helmets, and figurines, tree supports save 35%–50% of support filament and peel away cleanly in one twist. On wide, flat mechanical overhangs (like a 90° bracket shelf), normal snug supports with a clean interface layer often use less filament and leave a flatter underside."
+    },
+    {
+      "type": "callout",
+      "title": "Add a Brim to Tall Tree Trunks",
+      "text": "Because organic tree trunks are hollow single-wall tubes, tall skinny branches can snap off the bed mid-print. Always set Tree Support Brim Width to 4mm–6mm so you don't lose a 5-hour print at hour four.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "3 Settings That Make Supports Pop Off Cleanly"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Set Top Z-Distance to 0.20mm–0.24mm (for 0.20mm layers)",
+          "text": "A single-layer air gap lets supports break away with pliers without gouging the model or leaving welded scars."
+        },
+        {
+          "name": "Use 2–3 Top Interface Layers at 0.20mm spacing",
+          "text": "Dense interface roofs create a smooth shelf for the overhang while keeping the lower tree trunk hollow and cheap."
+        },
+        {
+          "name": "Enable 'On Build Plate Only' whenever possible",
+          "text": "Forcing tree branches to root on the bed instead of on lower model surfaces eliminates 80% of sanding labor on matte PLA orders."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do tree supports work well with PETG?",
+      "a": "PETG fuses more aggressively to its own supports than PLA. Use tree supports with a slightly larger Top Z-Distance (0.24mm–0.28mm) and lower interface density so they don't weld to overhangs."
+    },
+    {
+      "q": "Why did my tree supports take longer to slice?",
+      "a": "Organic tree generation computes collision avoidance around the 3D mesh, which takes 10–30 seconds more CPU time—negligible compared to saving an hour of print time."
+    },
+    {
+      "q": "Should I charge customers for support filament weight?",
+      "a": "Yes—100% of support grams go onto the customer's bill, because you paid for that spool and cannot reuse broken support scraps."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": 190,
+  "slug": "pla-60c-bed-vs-petg-80c-bed-vs-abs-100c-bed-power-cost-comparison",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "PLA (60C Bed) vs PETG (80C Bed) vs ABS (100C Bed) Power Cost Comparison",
+  "metaTitle": "PLA 60C vs PETG 80C vs ABS 100C Bed Power Cost Comparison",
+  "metaDescription": "Compare real kWh and dollar costs for 60C PLA, 80C PETG, and 100C ABS heated beds. See why heat loss scales exponentially with bed temperature.",
+  "primaryKeyword": "pla vs petg vs abs electricity cost",
+  "excerpt": "Jumping from a 60C PLA bed to a 100C ABS bed does not just double the temperature delta—it more than doubles your heated bed electricity consumption.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/pla-60c-bed-vs-petg-80c-bed-vs-abs-100c-bed-power-cost-comparison.webp",
+  "imageAlt": "Three 3D printers side by side running PLA at 60C, PETG at 80C, and ABS at 100C with digital watt meters",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-insulated-3d-printer-enclosures-to-cut-heated-bed-power-draw",
+  "relatedSlugs": [
+    "best-insulated-3d-printer-enclosures-to-cut-heated-bed-power-draw",
+    "how-heated-bed-insulation-cuts-steady-state-printer-power-by-20",
+    "how-much-electricity-does-a-3d-printer-use-per-hour-in-the-us"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Bed Temperature Drives 75%+ of Printer Power"
+    },
+    {
+      "type": "p",
+      "text": "Heat loss from a build plate is proportional to the temperature difference between the bed and the surrounding air (Delta-T), plus radiative losses that climb sharply at higher temperatures. In a 21C (70F) US workshop, a 60C PLA bed has a 39C Delta-T, an 80C PETG bed has a 59C Delta-T (+51%), and a 100C ABS bed has a 79C Delta-T (+103%)."
+    },
+    {
+      "type": "table",
+      "caption": "250mm Unenclosed vs. Enclosed Power Draw by Material (at $0.165/kWh US Avg)",
+      "headers": ["Material & Bed Temp", "Delta-T (in 21C Room)", "Unenclosed Avg Watts", "Enclosed Avg Watts", "Annual Cost (2,000 hrs)"],
+      "rows": [
+        ["PLA (60C Bed / 210C Nozzle)", "39C", "110W", "95W", "$31.35 – $36.30"],
+        ["PETG (80C Bed / 240C Nozzle)", "59C", "165W", "130W", "$42.90 – $54.45"],
+        ["ABS/ASA (100C Bed / 260C Nozzle)", "79C", "250W+ (warps)", "175W", "$57.75 – $82.50"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Enclosures & Bed Insulation Narrow the Gap"
+    },
+    {
+      "type": "p",
+      "text": "Inside a sealed enclosure, ambient chamber air naturally warms to 40C–50C during PETG and ABS runs. That cuts the bed's Delta-T by 20C–25C, dropping steady-state power draw by 20%–30% while simultaneously eliminating corner warping and layer cracking."
+    },
+    {
+      "type": "callout",
+      "title": "Include Material Power Tiers in Your Pricing Sheet",
+      "text": "When quoting high-temp ABS, ASA, or Nylon jobs, add a $0.03–$0.05/hr energy and enclosure-wear surcharge above your standard PLA rate—especially if your utility charges over $0.25/kWh.",
+      "tone": "info"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use 60C (or 35C on cool-plate sheets) for PLA to keep steady draw near 95W–110W.",
+        "Enclose PETG (80C) and ABS (100C) printers to cut bed heater duty cycle by 20%–30%.",
+        "Add a 10mm foil-backed silicone insulation pad underneath bare aluminum beds."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does printing ABS at 100C bed temp cost twice as much in electricity as PLA?",
+      "a": "On an open printer, yes—roughly 2x to 2.3x as much kWh per hour. Inside an insulated enclosure, ABS uses about 1.6x to 1.8x the electricity of open-air PLA."
+    },
+    {
+      "q": "Can I print PLA inside a closed enclosure to save electricity?",
+      "a": "Be careful: if chamber air exceeds 38C–40C, PLA softens inside the extruder and can cause heat-creep clogs. Leave the top lid cracked or door ajar for PLA."
+    },
+    {
+      "q": "How much power does the nozzle heater use compared to the bed?",
+      "a": "A hotend averages only 15W–25W steady-state because its surface area is tiny, whereas a 250mm x 250mm heated bed radiates heat across 625 square centimeters."
+    }
+  ]
+}

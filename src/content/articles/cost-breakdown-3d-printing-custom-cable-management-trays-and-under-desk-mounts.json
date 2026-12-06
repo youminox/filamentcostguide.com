@@ -1,0 +1,84 @@
+{
+  "id": 382,
+  "slug": "cost-breakdown-3d-printing-custom-cable-management-trays-and-under-desk-mounts",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "Cost Breakdown: 3D Printing Custom Cable Management Trays and Under-Desk Mounts",
+  "metaTitle": "Cost to 3D Print Desk Cable Mounts & Trays (2026 US Guide)",
+  "metaDescription": "Detailed US cost breakdown for 3D printing custom under-desk Mac mini mounts, power-brick brackets, and modular cable trays with 0.6mm nozzles.",
+  "primaryKeyword": "cost to 3d print desk cable mounts",
+  "excerpt": "Under-desk mounts for Mac minis, CalDigit docks, and surge protectors are heavy, bulky prints. Switching to a 0.6mm nozzle is the key to keeping them profitable.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/cost-breakdown-3d-printing-custom-cable-management-trays-and-under-desk-mounts.webp",
+  "imageAlt": "Matte black PETG under-desk cable management tray and power-brick mounting brackets with wood screws on a US workshop table",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-gridfinity-and-modular-organizer-print-bundles-to-sell",
+  "relatedSlugs": [
+    "best-gridfinity-and-modular-organizer-print-bundles-to-sell",
+    "how-to-price-custom-gridfinity-drawer-organizers-by-grid-unit",
+    "pricing-custom-3d-printed-jigs-and-fixtures-for-local-woodworkers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Under-Desk Mounts Live or Die by Nozzle Size"
+    },
+    {
+      "type": "p",
+      "text": "Remote workers and studio builders happily pay $24–$38 for a custom-fit under-desk bracket for a CalDigit TS4 dock, Mac Studio, or Anker power brick. The production bottleneck is print time: a 220g tray printed with a 0.4mm nozzle at 0.20mm layers takes 6.5 hours. Switching to a 0.6mm nozzle at 0.32mm layer height cuts that cycle to 3.1 hours while actually increasing layer-to-layer strength."
+    },
+    {
+      "type": "p",
+      "text": "Heat also matters. Power bricks from gaming laptops and Thunderbolt docks easily reach 115°F–130°F under load. Printing under-desk brackets in matte PETG ($0.026/g) instead of basic PLA prevents gradual sagging over 6 months."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost Breakdown: 0.6mm Nozzle Production Math"
+    },
+    {
+      "type": "table",
+      "caption": "Under-Desk Cable Tray & Mount Unit Economics (PETG, 0.6mm Nozzle)",
+      "headers": ["Mount Type", "Weight & Print Time", "Material + Power + Wear", "Screws & Packing ($30/hr)", "Total COGS", "Target Retail (Etsy/Shopify)"],
+      "rows": [
+        ["Pair of Power-Brick Clips", "75g / 1.2 hrs", "$1.95 + $0.03 + $0.90 = $2.88", "4x #8 Screws + 4 min = $2.25", "$5.13", "$15.95–$18.95"],
+        ["Custom Thunderbolt Dock Bracket", "145g / 2.2 hrs", "$3.77 + $0.06 + $1.65 = $5.48", "Foam Pads + Screws + 5 min = $3.10", "$8.58", "$24.95–$29.00"],
+        ["Modular 12-Inch Cable Channel", "210g / 3.1 hrs", "$5.46 + $0.08 + $2.33 = $7.87", "Screws + Box + 6 min = $4.10", "$11.97", "$29.95–$36.00"],
+        ["Mac Mini / Studio Under-Desk Cradle", "260g / 3.8 hrs", "$6.76 + $0.10 + $2.85 = $9.71", "EVA Liner + Screws + 7 min = $4.85", "$14.56", "$36.00–$44.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include the Mounting Hardware",
+      "text": "A customer who has to drive to Home Depot for #8 x 5/8-inch pan-head wood screws or 3M VHB strips will hesitate to buy. Including 4 black-oxide screws ($0.20) raises conversion rates and justifies a $3–$5 higher price.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Shipping & Bundle Strategies for Bulky Brackets"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Design modular 2-piece interlocking trays so a 16-inch cable channel packs flat inside a 9x6x3 box instead of a pricey 18-inch long mailer.",
+        "Offer 'Dual-Mount Bundles' (Dock Mount + Power Brick Cradle) at $44.95—shipping cost stays nearly flat while gross profit jumps by $14.",
+        "Add stick-on EVA foam strips ($0.15/unit) inside aluminum Mac/dock cradles so your PETG never scratches anodized aluminum."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to 3D print an under-desk cable tray?",
+      "a": "A 210g PETG cable tray costs about $5.46 in filament, $2.41 in electricity and machine wear, and ~$4.10 in hardware, packaging, and packing labor—roughly $12.00 total COGS."
+    },
+    {
+      "q": "Should I use PLA or PETG for under-desk power brick mounts?",
+      "a": "Use PETG or ASA. Laptop and Thunderbolt power bricks run warm, and PLA will slowly creep and droop under constant weight and 110°F+ heat."
+    },
+    {
+      "q": "What nozzle size is best for printing desk mounts profitably?",
+      "a": "A 0.6mm nozzle is ideal. It cuts print time by 40%–50% compared to a 0.4mm nozzle and produces thicker, stronger perimeters for load-bearing brackets."
+    }
+  ]
+}

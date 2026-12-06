@@ -1,0 +1,85 @@
+{
+  "id": 222,
+  "slug": "how-much-electricity-does-a-filament-dryer-use-per-drying-cycle",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How Much Electricity Does a Filament Dryer Use Per Drying Cycle?",
+  "metaTitle": "Filament Dryer Electricity Cost Per Cycle (2026 US Math)",
+  "metaDescription": "See exact watt-hour and dollar costs for running single-spool, dual-spool, and 4-spool filament dryers in the US—plus why drying costs pennies per spool.",
+  "primaryKeyword": "filament dryer electricity cost per cycle",
+  "excerpt": "A 48W–150W filament dryer looks warm, but PID cycling keeps actual electricity use to just $0.03–$0.14 per drying cycle—or under 4 cents per spool.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-much-electricity-does-a-filament-dryer-use-per-drying-cycle.webp",
+  "imageAlt": "Single-spool filament dryer plugged into a digital watt-hour meter displaying 0.28 kWh next to a 1kg PETG spool",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-single-spool-filament-dryers-under-65-for-home-workshops",
+  "relatedSlugs": [
+    "optimal-filament-drying-temperatures-and-times-pla-petg-tpu-nylon",
+    "active-filament-dryer-vs-diy-desiccant-dry-box-cost-effectiveness",
+    "best-single-spool-filament-dryers-under-65-for-home-workshops"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Rated Peak Watts vs. Actual Cycling Draw"
+    },
+    {
+      "type": "p",
+      "text": "If you read the label on a single-spool dryer (48W–65W) or a 4-spool dryer (300W–330W), it is easy to overestimate your electric bill. Just like a 3D printer's heated bed, a PTC ceramic heater only pulls peak wattage for the first 10–15 minutes while bringing the chamber to 55°C–70°C. Once at temperature, the thermostat cycles the heater at 35%–55% duty cycle."
+    },
+    {
+      "type": "table",
+      "caption": "Real US Electricity Cost Per Filament Drying Cycle ($0.17/kWh Average)",
+      "headers": ["Dryer Size & Target Temp", "Avg Cycling Draw", "Cycle Length", "Total kWh", "Cycle Cost", "Cost Per Spool"],
+      "rows": [
+        ["1-Spool Dryer (PLA @ 50°C)", "32W", "5 hrs", "0.160 kWh", "$0.027", "$0.027 / spool"],
+        ["1-Spool Dryer (PETG @ 65°C)", "45W", "6 hrs", "0.270 kWh", "$0.046", "$0.046 / spool"],
+        ["2-Spool Dryer (PETG/TPU @ 65°C)", "82W", "6 hrs", "0.492 kWh", "$0.084", "$0.042 / spool"],
+        ["4-Spool Dryer (PETG @ 65°C)", "145W", "6 hrs", "0.870 kWh", "$0.148", "$0.037 / spool"],
+        ["High-Temp Dryer (Nylon @ 75°C)", "190W", "10 hrs", "1.900 kWh", "$0.323", "$0.16–$0.32 / spool"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Multi-Spool Dryers Lower Energy Cost Per Spool"
+    },
+    {
+      "type": "p",
+      "text": "Because heat escapes through the outer walls of a dryer, a 4-spool chamber does not use 4× the power of a 1-spool chamber—it typically uses ~2.8× to 3.2× the power while conditioning four spools at once. Running a full 4-spool batch drops your energy cost to about 3.7 cents per spool, or $0.000037 per gram of filament."
+    },
+    {
+      "type": "callout",
+      "title": "Don't Run a Dryer Empty—or Forever",
+      "text": "Leaving a 4-spool dryer on 24/7 in 'maintain' mode burns ~100W–130W continuously (~$12–$16/month). Dry spools in 5–6 hour timed batches, then transfer them into airtight cereal boxes or gasket totes with silica gel to hold 15% RH at zero watts.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut Drying Electricity by Another 25%"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Always fill every slot in a 2-spool or 4-spool dryer (even with spools that only need a quick refresh) rather than heating an empty chamber.",
+        "Crack the lid by 2–3mm for the first 2 hours to vent humid air efficiently, then close it slightly to retain heat.",
+        "Avoid using a 1,500W household kitchen oven—aside from melting PLA spools due to temperature overshoot, an electric oven burns ~$0.80–$1.20 per cycle."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it expensive to leave a filament dryer running overnight?",
+      "a": "No. An 8-hour overnight cycle on a single-spool dryer uses about 0.35 kWh—roughly 6 cents at the US average electricity rate ($0.17/kWh)."
+    },
+    {
+      "q": "Does a filament dryer use more electricity than a 3D printer?",
+      "a": "A single-spool dryer (35W–50W average) uses less than half the power of a typical 120W FDM printer. A 4-spool dryer (145W average) uses roughly the same power as one enclosed CoreXY printer."
+    },
+    {
+      "q": "Should I add filament drying electricity to my 3D print quotes?",
+      "a": "At ~$0.04 per 1kg spool ($0.00004/g), drying electricity is too tiny to itemize separately, though Nylon/PC shops often include a flat $0.25–$0.50 material-prep fee per job."
+    }
+  ]
+}

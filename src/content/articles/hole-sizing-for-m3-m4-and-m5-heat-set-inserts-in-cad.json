@@ -1,0 +1,76 @@
+{
+  "id": 315,
+  "slug": "hole-sizing-for-m3-m4-and-m5-heat-set-inserts-in-cad",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Hole Sizing for M3, M4, and M5 Heat-Set Inserts in CAD",
+  "metaTitle": "CAD Hole Sizes for M3, M4 & M5 Heat-Set Inserts (2026 Chart)",
+  "metaDescription": "Exact CAD bore diameters, boss wall thicknesses, and minimum hole depths for M3, M4, and M5 brass heat-set threaded inserts in PLA and PETG.",
+  "primaryKeyword": "cad hole size for heat set inserts",
+  "excerpt": "An undersized CAD hole squeezes molten plastic into the brass threads; an oversized hole pulls right out under torque. Here is the exact boss & bore chart.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/hole-sizing-for-m3-m4-and-m5-heat-set-inserts-in-cad.webp",
+  "imageAlt": "Brass M3, M4, and M5 knurled heat-set threaded inserts lined up beside a 3D printed PETG test block with stepped CAD bores",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-heat-set-threaded-insert-kits-and-soldering-tips",
+  "relatedSlugs": [
+    "best-heat-set-threaded-insert-kits-and-soldering-tips",
+    "soldering-iron-temperature-for-installing-brass-inserts-in-pla-vs-petg",
+    "how-to-install-brass-heat-set-inserts-without-crooked-threads"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Generic Drill Charts Fail for Knurled Brass Inserts"
+    },
+    {
+      "type": "p",
+      "text": "Heat-set inserts (like CNC Kitchen, Ruthex, or McMaster-Carr tapered brass inserts) rely on a smaller lead-in pilot diameter at the bottom and opposing helical knurls at the top. If you model the hole too small, displaced plastic has nowhere to go and wells up into the internal threads—forcing you to chase every thread with a tap. If you model it too large, the knurls never bite and the insert spins free the first time a customer tightens a screw."
+    },
+    {
+      "type": "table",
+      "caption": "2026 CAD Design Reference for Standard Tapered Heat-Set Inserts (0.4mm Nozzle)",
+      "headers": ["Thread Size", "Insert OD (Typical)", "CAD Hole Diameter", "Min. Outer Boss OD", "Min. Hole Depth (Insert Length + 1.5mm)"],
+      "rows": [
+        ["M2.5 x 4mm", "3.5mm", "3.2mm", "7.0mm", "5.5mm"],
+        ["M3 x 5.7mm (Voron Std)", "5.0mm", "4.0mm – 4.2mm", "8.5mm – 9.0mm", "7.2mm"],
+        ["M4 x 6.0mm", "6.3mm", "5.5mm – 5.6mm", "10.5mm – 11.0mm", "7.5mm"],
+        ["M5 x 8.0mm", "7.1mm", "6.4mm – 6.5mm", "12.5mm – 13.0mm", "9.5mm"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three CAD & Slicer Rules That Prevent Cracked Bosses"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use at least 4 perimeters (1.6mm–1.8mm solid wall) around insert bosses—infill alone collapses inward when the brass heats up.",
+        "Always add 1.5mm–2.0mm of extra blind-hole depth beyond the insert length so displaced molten plastic collects at the bottom instead of choking the screw tip.",
+        "Add a 0.5mm x 45° chamfer at the top opening in CAD to self-center the insert tip and keep the top surface flush without a raised volcano ring."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Verify Your Brand's Datasheet First",
+      "text": "Straight-wall 'short' Amazon assortment inserts often have a smaller OD (e.g., 4.2mm for M3) than tapered Voron-spec inserts (5.0mm OD). Always measure 3 inserts from your bin with calipers before locking a production CAD file.",
+      "tone": "warning"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I adjust CAD hole size when switching from PLA to PETG or ABS?",
+      "a": "ABS shrinks slightly more (~0.5%–0.8%) than PLA, so you may bump a 4.0mm M3 bore to 4.1mm for ABS if inserts feel overly tight, though calibrating X-Y hole compensation in your slicer keeps one CAD file working across materials."
+    },
+    {
+      "q": "What happens if my outer boss wall is thinner than 1.5mm?",
+      "a": "The heated insert will push outward and create a visible bulge—or split the outer wall completely—ruining the cosmetic exterior of an enclosure."
+    },
+    {
+      "q": "Is a vertical insert stronger than a horizontal (sideways) insert?",
+      "a": "Pull-out strength is highest when the screw pulls perpendicular to the layer lines, though 4-wall bosses handle both vertical and horizontal inserts well for M3–M5 hardware."
+    }
+  ]
+}

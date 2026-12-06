@@ -1,0 +1,77 @@
+{
+  "id": 314,
+  "slug": "how-to-price-chrome-or-metallic-paint-finishes-on-cosplay-commissions",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Price Chrome or Metallic Paint Finishes on Cosplay Commissions",
+  "metaTitle": "Pricing Chrome & Metallic Paint Finishes on 3D Props (2026)",
+  "metaDescription": "Mirror chrome and metallic finishes demand 800–2000 grit prep and 2K gloss black base coats. Learn how to price metallic cosplay commissions profitably.",
+  "primaryKeyword": "pricing metallic paint finish 3d props",
+  "excerpt": "Quoting a 'silver chrome' helmet at the same rate as matte gray armor is a guaranteed loss. Here is the extra grit, base-coat, and clear-coat math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-chrome-or-metallic-paint-finishes-on-cosplay-commissions.webp",
+  "imageAlt": "Mirror-chrome painted 3D printed Mandalorian-style helmet resting on a microfiber cloth beside gloss black base coat and graphite powder",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-clear-coat-matte-and-gloss-sprays-for-protecting-painted-prints",
+  "relatedSlugs": [
+    "best-clear-coat-matte-and-gloss-sprays-for-protecting-painted-prints",
+    "clear-coat-matte-vs-satin-vs-gloss-protecting-custom-painted-prints",
+    "how-to-price-fully-painted-vs-raw-unfinished-3d-printed-commissions"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Chrome and High-Gloss Metallics Double Your Prep Hours"
+    },
+    {
+      "type": "p",
+      "text": "Matte paint forgives 400-grit sanding marks and tiny primer pinholes. Mirror chrome—whether sprayed with Alclad II, Spaz Stix, Duralumen, or rubbed with graphite powder—requires a flawless, glass-smooth gloss black base coat first. Any dust nib, orange peel, or 0.02mm layer shadow under that gloss black turns into a glaring distortion in the chrome reflection."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Metallic Finish Cost & Labor Uplift (Full Wearable Helmet)",
+      "headers": ["Metallic Tier", "Required Prep Grit", "Consumable Cost", "Extra Labor vs. Matte Paint", "Recommended Quote Uplift"],
+      "rows": [
+        ["Brushed Gunmetal / Steel (Acrylic)", "400 grit + satin clear", "$16", "+0.5 hrs", "+$25 – $40"],
+        ["Rubbed Graphite Powder Over 2K Gloss", "1000–1500 grit wet", "$34", "+2.5 hrs", "+$110 – $140"],
+        ["Airbrushed Mirror Chrome (Alclad / Spaz Stix)", "1500–2000 grit + gloss black", "$42", "+3.5 hrs", "+$150 – $200"],
+        ["Automotive 2K Clear-Sealed Chrome", "2000 grit + water-based barrier", "$55", "+4.0 hrs", "+$180 – $240"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 4-Layer Stack That Eats Time (And Must Be Billed)"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "1000–2000 Grit Wet Sanding: You cannot stop at 400 grit; you must wet-sand filler primer through 800, 1000, and 1500 grit.",
+        "2K or Enamel Gloss Black Base Coat: Requires a dust-free booth and 24–48 hours of undisturbed curing before chrome passes.",
+        "Ultra-Light Chrome / Graphite Application: Multiple feather-light mist coats at 12–15 PSI, or 30 minutes of microfiber graphite buffing.",
+        "Non-Dulling Topcoat: Standard solvent clear coats melt mirror chrome into dull gray—you must use a water-based gloss barrier (like Alclad Aqua Gloss) before any protective topcoat."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Set Clear Expectations on Wear & Fingerprints",
+      "text": "Include a care note on chrome invoices: true mirror-chrome lacquers without a protective barrier scratch easily if handled bare-handed, while clear-coated chrome drops roughly 10%–15% in mirror reflectivity in exchange for wearable durability.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did my spray-can 'chrome' turn dull silver as soon as I clear-coated it?",
+      "a": "Solvent-based clear coats re-dissolve the microscopic floating aluminum platelets in chrome paint, causing them to sink and lose their mirror alignment. Always test a water-based gloss barrier on a spoon first."
+    },
+    {
+      "q": "Is graphite powder cheaper than airbrush chrome paint?",
+      "a": "A $10 jar of fine 99% graphite powder lasts for dozens of helmets, though you still pay for the gloss black 2K base coat and Aqua Gloss sealer."
+    },
+    {
+      "q": "Should I charge extra for masking metallic trim on a mostly matte helmet?",
+      "a": "Yes—fine-line tape masking around visor cheeks and earcaps adds 30–60 minutes of careful bench time plus a second clear-coat session, so add at least $35–$60."
+    }
+  ]
+}

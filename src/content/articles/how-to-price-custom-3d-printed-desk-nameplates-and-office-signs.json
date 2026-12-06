@@ -1,0 +1,84 @@
+{
+  "id": 367,
+  "slug": "how-to-price-custom-3d-printed-desk-nameplates-and-office-signs",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price Custom 3D Printed Desk Nameplates and Office Signs",
+  "metaTitle": "How to Price Custom 3D Printed Desk Nameplates & Office Signs",
+  "metaDescription": "Multi-color desk nameplates and B2B office door signs use just 65g–140g of PLA. Learn how to price personalization labor, AMS purge waste, and bulk corporate orders.",
+  "primaryKeyword": "pricing 3d printed desk nameplates",
+  "excerpt": "A two-color desk nameplate costs under $2.50 in filament, but custom typography setup and corporate invoice expectations justify $24 to $48 retail pricing.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-custom-3d-printed-desk-nameplates-and-office-signs.webp",
+  "imageAlt": "Matte black and gold multi-color 3D printed executive desk nameplate and office door sign on a US maker workbench",
+  "amazonProductFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-multi-color-ams-3d-printers-for-high-margin-custom-orders",
+  "relatedSlugs": [
+    "best-multi-color-ams-3d-printers-for-high-margin-custom-orders",
+    "how-to-price-multi-color-3d-printed-fridge-magnets-and-coasters-in-bulk",
+    "how-to-quote-architectural-scale-models-for-real-estate-developers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Personalization Turns $2 of PLA Into a $32–$45 Product"
+    },
+    {
+      "type": "p",
+      "text": "An 8-inch x 2.5-inch executive desk nameplate weighs 75g to 110g in matte black and silk gold PLA—roughly $1.80 to $2.60 in raw filament. Yet unlike generic knick-knacks, every nameplate requires typing custom names, checking kerning on tricky letters, and running a clean multi-color top layer."
+    },
+    {
+      "type": "p",
+      "text": "When you sell to US realtors, teachers, law offices, and corporate HR teams, buyers compare your 3D printed sign against $35–$65 engraved acrylic or brass desk plates—not against raw filament cost."
+    },
+    {
+      "type": "h2",
+      "text": "Single-Unit Etsy vs. Corporate B2B Batch Pricing"
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Desk Nameplate & Office Sign Pricing Model ($22/kg Matte/Silk PLA)",
+      "headers": ["Order Type", "Filament + Purge", "Text Setup + Print Time", "All-In Shop Cost", "Recommended US Price"],
+      "rows": [
+        ["1x Standard 8\" Desk Nameplate", "95g ($2.09)", "6 min CAD + 2.2 hr print", "$7.45 (incl. box)", "$26.00 – $34.00"],
+        ["1x Double-Sided Logo + Title Block", "145g ($3.19)", "12 min CAD + 3.5 hr print", "$12.10", "$38.00 – $48.00"],
+        ["10x Office Door Signs (Same Layout)", "680g ($14.96)", "15 min setup + 11 hr batch", "$42.50 total", "$160 – $210 ($16–$21 ea)"],
+        ["25x Corporate Onboarding Pack", "2.1kg ($46.20)", "25 min setup + 28 hr batch", "$108.00 total", "$375 – $475 ($15–$19 ea)"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Use Color-By-Layer Instead of Full-Height AMS Swaps",
+      "text": "Design raised text on top of a flat base so the printer only executes 1 or 2 filament swaps at the exact layer height where letters begin. That cuts AMS purge poop from 40g down to 2g per sign and shaves 35 minutes off every nameplate.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3 Ways to Upsell Office Sign Orders"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pre-applied 3M VHB mounting tape on the back of door signs: Costs $0.35 per sign and lets you charge +$4.00 as a 'Ready-to-Stick' commercial option.",
+        "Textured PEI face-down finish: Printing flush-inlaid logos face-down on a textured PEI plate gives a satin, injection-molded look with zero visible top-layer lines.",
+        "Vector logo conversion fee: Charge a one-time $25–$45 SVG cleanup fee for custom company logos, then waive it on orders of 15+ units."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use PLA or PETG for office signs and desk nameplates?",
+      "a": "Matte PLA is ideal for indoor desks and air-conditioned offices because it has zero stringing and sharp lettering. Switch to PETG or ASA only for sun-facing glass lobby doors or exterior suite signs."
+    },
+    {
+      "q": "How do I automate typing 25 different employee names?",
+      "a": "Use OpenSCAD, Fusion 360 parametric text, or Bambu Studio's built-in SVG/text modifier templates so each new employee name takes under 45 seconds to generate."
+    },
+    {
+      "q": "What is the best infill for heavy-feeling desk nameplates?",
+      "a": "Use 15%–20% Gyroid infill with 4 bottom/top layers, or pause at layer 10 to drop two cheap steel fender washers ($0.15) inside a pocket for a premium weighted feel."
+    }
+  ]
+}

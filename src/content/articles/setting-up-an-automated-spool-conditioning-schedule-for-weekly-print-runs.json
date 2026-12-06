@@ -1,0 +1,97 @@
+{
+  "id": 255,
+  "slug": "setting-up-an-automated-spool-conditioning-schedule-for-weekly-print-runs",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Setting Up an Automated Spool Conditioning Schedule for Weekly Print Runs",
+  "metaTitle": "Weekly Filament Drying Schedule for Small 3D Print Farms",
+  "metaDescription": "Stop delaying paid orders for 6-hour filament drying. Build a repeatable weekly spool conditioning schedule with US electricity math and dryer batching.",
+  "primaryKeyword": "weekly filament drying schedule",
+  "excerpt": "Waiting 6 hours to dry PETG after an order lands kills turnaround time. Here is a simple Sunday-to-Friday spool conditioning workflow that costs pennies.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/setting-up-an-automated-spool-conditioning-schedule-for-weekly-print-runs.webp",
+  "imageAlt": "Four-spool filament dryer running on a metal workbench beside labeled airtight storage bins and a printed weekly schedule clipboard",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "sunlu-filadryer-s4-review-is-it-worth-it-for-commercial-makers",
+  "relatedSlugs": [
+    "sunlu-filadryer-s4-review-is-it-worth-it-for-commercial-makers",
+    "best-4-spool-filament-dryers-for-small-print-farms",
+    "best-reusable-silica-gel-desiccant-beads-for-filament-storage"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Reactive Drying Bottlenecks Paid Orders"
+    },
+    {
+      "type": "p",
+      "text": "If you only turn on your filament dryer when you notice stringing or popping, you have already lost a print and 4 to 8 hours of production time. For Etsy sellers and local B2B print shops, conditioning spools on a fixed weekly cadence keeps your top-selling colors at 12%–15% RH before an order ever arrives—for less than $0.25 per spool in US electricity."
+    },
+    {
+      "type": "table",
+      "caption": "Weekly Conditioning Targets & US Electricity Cost ($0.16/kWh)",
+      "headers": ["Material", "Target Temp", "Cycle Length", "Avg Dryer Draw", "Cost Per 4-Spool Batch"],
+      "rows": [
+        ["PLA / PLA+", "45°C–50°C", "4 hours", "160 W (0.64 kWh)", "$0.10 ($0.025/spool)"],
+        ["PETG / TPU", "60°C–65°C", "6 hours", "210 W (1.26 kWh)", "$0.20 ($0.050/spool)"],
+        ["ABS / ASA", "65°C–70°C", "6 hours", "230 W (1.38 kWh)", "$0.22 ($0.055/spool)"],
+        ["PA6-CF / Nylon", "70°C–80°C", "10 hours", "260 W (2.60 kWh)", "$0.42 ($0.105/spool)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A 3-Tier Weekly Rotation for 1–5 Printer Workshops"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sunday Evening (Prep Batch): Load your 4 highest-volume PETG or matte PLA spools into a 4-spool dryer for a 6-hour timed run so Monday morning prints start bone-dry.",
+        "Wednesday Midday (Top-Up & Desiccant Swap): Bake saturated orange-to-green silica gel canisters for 2 hours and rotate in any specialty TPU or ASA spools queued for late-week jobs.",
+        "Friday Afternoon (Weekend Seal): Any partial spool not running over the weekend goes straight into a gasketed tote or cereal dry box—never left on an open rack over two humid days."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Use a Smart Plug Only as a Safety Cutoff—Not a Temp Controller",
+      "text": "Never use an external smart plug to cycle a dryer's power rapidly, which can confuse internal fan cool-down routines. Instead, use the dryer's built-in timer and set a smart plug purely as an automated overnight power-off safety net.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Tracking Spool Dryness Without Guessing"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Stick a reusable dry-date tape tab on every spool",
+          "text": "Write the date and temperature (e.g., '12/05 - 65C') on painter's tape on the spool hub so you know at a glance if it is print-ready."
+        },
+        {
+          "name": "Group dryers by temperature class",
+          "text": "Never mix PLA (45°C) and PETG (65°C) in the same multi-spool dryer—65°C will soften and fuse PLA windings together."
+        },
+        {
+          "name": "Log drying cost into workshop overhead",
+          "text": "At ~$0.03 to $0.11 per spool per cycle, adding a flat $0.15/spool conditioning overhead covers electricity and silica gel replacement easily."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you over-dry PLA or PETG if you dry it every week?",
+      "a": "At proper temperatures (45°C for PLA, 60°C for PETG), weekly 4-hour cycles will not hurt the polymer, though drying the same PLA spool 10+ times at 55°C+ can eventually make it slightly brittle. Once dry, seal it in a dry box so you only re-dry when needed."
+    },
+    {
+      "q": "Is a 4-spool dryer cheaper to run than four single-spool dryers?",
+      "a": "Yes. A 4-spool unit shares one insulated chamber and heating element, typically drawing 200W–260W total compared to 4 x 100W (400W) for four separate single-spool dryers."
+    },
+    {
+      "q": "How do I know if a sealed spool stayed dry without re-baking it?",
+      "a": "Check the calibrated mini hygrometer in its dry box: if the container stayed at or below 20% RH since its last drying cycle, you can load and print immediately."
+    }
+  ]
+}

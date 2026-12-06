@@ -1,0 +1,109 @@
+{
+  "id": 377,
+  "slug": "how-to-price-3d-printed-aquarium-caves-and-terrarium-decor-safely",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price 3D Printed Aquarium Caves and Terrarium Decor Safely",
+  "metaTitle": "Pricing 3D Printed Aquarium Caves & Terrarium Decor (2026)",
+  "metaDescription": "Learn how to price 3D printed aquarium caves and terrarium hides safely using PETG cost math, ballast weighting, and US Etsy shipping buffers.",
+  "primaryKeyword": "pricing 3d printed aquarium decor",
+  "excerpt": "Aquarium caves look cheap to print until you add 100% infill or gravel ballast, reef-safe PETG, and heavy-box shipping. Here is the exact US pricing math.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-3d-printed-aquarium-caves-and-terrarium-decor-safely.webp",
+  "imageAlt": "3D printed black PETG pleco aquarium cave beside a digital gram scale and a spool of natural PETG filament on a US workshop bench",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-3d-printers-for-starting-a-profitable-etsy-print-shop",
+  "relatedSlugs": [
+    "best-3d-printers-for-starting-a-profitable-etsy-print-shop",
+    "how-to-price-3d-printed-planters-and-geometric-vases-for-etsy",
+    "how-to-price-3d-printed-house-numbers-and-mailbox-plaques-in-petg"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Aquarium & Terrarium Prints Have Hidden Material Costs"
+    },
+    {
+      "type": "p",
+      "text": "A standard 15% infill PLA print floats like a cork the moment you drop it into a freshwater tank. To keep a pleco cave, shrimp hide, or bearded dragon basking ledge anchored, you either need high wall counts with heavy infill (60%–100%) or an integrated cavity filled with aquarium-safe silica sand or stainless steel shot before sealing. Both approaches double or triple your material and handling costs compared to decorative shelf prints."
+    },
+    {
+      "type": "p",
+      "text": "On top of buoyancy, material safety dictates your filament choice. Most US aquarists avoid standard dyed PLA because it slowly hydrolyzes in warm water and can leach unknown colorant additives. Unpigmented natural PETG or food-contact-certified black PETG costs $0.024–$0.032/g, and requires dry storage plus slower print speeds to prevent stringing inside narrow cave entrances."
+    },
+    {
+      "type": "callout",
+      "title": "Liability & Safe-Use Labeling",
+      "text": "Never market home-printed decor as 'FDA-approved' or '100% sterile.' State the exact resin/polymer (e.g., 100% virgin PETG, no glue or paint), advise buyers to rinse in dechlorinated water, and sand all interior edges so fins and tails cannot snag.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost Breakdown by Aquarium Decor Size"
+    },
+    {
+      "type": "p",
+      "text": "The table below models real workshop costs using virgin PETG at $0.026/g (including 8% purge/scrap buffer), $0.16/kWh US electricity, $0.75/hr machine wear, and $30/hr finishing labor for deburring sharp overhangs."
+    },
+    {
+      "type": "table",
+      "caption": "US Aquarium & Terrarium Decor Unit Economics (PETG, 2026)",
+      "headers": ["Product Type", "Weight & Print Time", "Material + Power + Wear", "Deburr & Pack Labor", "Total COGS", "Target Retail (55% Margin)"],
+      "rows": [
+        ["Shrimp Tunnel Set (3-Pack)", "65g / 2.2 hrs", "$1.69 + $0.05 + $1.65 = $3.39", "6 min ($3.00)", "$6.39", "$14.50–$17.95"],
+        ["Weighted Pleco Cave (Medium)", "160g / 4.8 hrs", "$4.16 + $0.12 + $3.60 = $7.88", "10 min ($5.00)", "$12.88", "$28.95–$34.00"],
+        ["Corner Underground Viewing Cave", "240g / 6.5 hrs", "$6.24 + $0.16 + $4.88 = $11.28", "12 min ($6.00)", "$17.28", "$38.95–$45.00"],
+        ["Large Terrarium Slate Hide", "380g / 9.5 hrs", "$9.88 + $0.24 + $7.13 = $17.25", "15 min ($7.50)", "$24.75", "$54.95–$64.00"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Formula for Quoting Custom Tank Sizes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Calculate True Sinker Weight",
+          "text": "Slice with at least 4 perimeters and 50% gyroid infill (or 25% infill with a sealed sand-ballast pocket). Multiply slicer grams by 1.08 to cover purge lines and failed overhangs."
+        },
+        {
+          "name": "Add Fin-Safe Finishing Time",
+          "text": "Aquarium buyers leave 1-star reviews for sharp layer burrs that tear betta fins. Budget 8–15 minutes per piece for rotary deburring, heat-gunning wisps, and rinsing."
+        },
+        {
+          "name": "Factor Dimensional Box Shipping",
+          "text": "Large terrarium hides exceed 1 lb and trigger USPS Ground Advantage cubic or Priority Mail rates ($7.50–$12.50). Roll $1.40 for a double-wall corrugated box and kraft paper into your base price."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Bundling Strategy to Lift Average Order Value"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sell a 3-piece 'Nano Tank Aquascape Kit' (1 corner cave + 2 moss ledges) at $34.95 to ship everything in one 8x6x4 box.",
+        "Offer custom substrate-lip heights (1.5 in vs. 2.5 in) for $4.00 extra—it takes 30 seconds in CAD to extrude the skirt.",
+        "Cross-sell matching PETG suction-cup feeding rings ($0.45 COGS) as a $6.00 checkout add-on."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is PLA or PETG better for 3D printed aquarium caves?",
+      "a": "PETG is strongly preferred for underwater aquarium decor because it is chemically stable, non-toxic in virgin form, and resists softening in heated 78°F–84°F tropical tanks. PLA can become brittle or degrade over 12–24 months submerged."
+    },
+    {
+      "q": "How do I keep 3D printed aquarium caves from floating?",
+      "a": "Either print with 65%–100% infill (which increases filament cost) or design a hollow base chamber that you fill with clean aquarium gravel or silica sand and seal with a 3D printed plug and aquarium-safe silicone."
+    },
+    {
+      "q": "What profit margin should I target on Etsy for aquarium decor?",
+      "a": "Aim for at least a 50%–55% gross margin before Etsy's ~10.5% transaction and payment fees, leaving a healthy 35%–40% net profit per order."
+    }
+  ]
+}

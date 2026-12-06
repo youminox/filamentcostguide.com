@@ -1,0 +1,80 @@
+{
+  "id": 294,
+  "slug": "why-dry-sanding-pla-melts-layer-lines-and-clogs-sandpaper",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Why Dry-Sanding PLA Melts Layer Lines and Clogs Sandpaper",
+  "metaTitle": "Wet Sanding vs Dry Sanding PLA: Why Dry Sanding Melts & Clogs",
+  "metaDescription": "PLA softens at just 60C (140F). Learn why dry sanding smears plastic and clogs sandpaper in 30 seconds—and how wet sanding triples abrasive life.",
+  "primaryKeyword": "wet sanding vs dry sanding pla",
+  "excerpt": "If your sandpaper turns into a gummy plastic brick after 20 strokes, you are hitting PLA's 60C glass transition. Wet sanding fixes both heat and dust.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-dry-sanding-pla-melts-layer-lines-and-clogs-sandpaper.webp",
+  "imageAlt": "Comparison of clogged dry sandpaper next to clean silicon-carbide wet-dry sandpaper in a shallow water tray with a PLA part",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+  "relatedSlugs": [
+    "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+    "step-by-step-guide-to-sanding-priming-and-painting-pla-cosplay-props",
+    "why-rotary-dremels-melt-pla-instantly-above-10000-rpm"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 60C Glass-Transition Problem"
+    },
+    {
+      "type": "p",
+      "text": "Unlike wood or cured fiberglass, standard PLA has a very low glass-transition temperature of roughly 55C–60C (131F–140F). Five seconds of brisk dry sanding generates enough localized friction heat to cross 60C right at the abrasive grains."
+    },
+    {
+      "type": "p",
+      "text": "Instead of shearing crisp plastic dust, the softened PLA smears across the surface and welds onto your sandpaper grit. Within 30 seconds, a fresh $0.80 sheet of 220-grit paper is glazed shut and useless."
+    },
+    {
+      "type": "table",
+      "caption": "Dry Sanding vs Wet Sanding PLA (US Workshop Comparison)",
+      "headers": ["Metric", "Dry Sanding PLA", "Wet Sanding (Silicon Carbide + Water)"],
+      "rows": [
+        ["Surface Temp", "Rapidly exceeds 60C (smears)", "Stays ~22C (cool & crisp)"],
+        ["Sheet Lifespan", "1–2 minutes before clogging", "15–25 minutes (rinse & reuse)"],
+        ["Abrasive Cost Per Prop", "$6.00 – $10.00", "$1.50 – $2.50"],
+        ["Airborne Microplastic Dust", "High (coats shop & lungs)", "Near zero (trapped in slurry)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Wet-Sand PLA Cleanly in Your Shop"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use waterproof Silicon Carbide wet/dry sheets (black/dark gray paper) or waterproof foam sanding sponges—standard tan aluminum-oxide paper disintegrates in water.",
+        "Keep a shallow tub of water with 1 drop of Dawn dish soap beside you; the soap breaks surface tension and flushes plastic slurry out of the grit.",
+        "Don't soak hollow-infill parts for hours if water can leak inside; dip the sandpaper, sand in light circular passes, and wipe dry with a shop towel."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Use a Power Orbital Sander Dry on PLA",
+      "text": "A 10,000 OPM electric orbital sander melts a PLA helmet dome in under 3 seconds. If you must power-sand large flat panels, use slow hand-paced strokes or a variable-speed wet polisher.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I wet-sand filler primer as well as bare PLA?",
+      "a": "Yes—wet sanding automotive filler primer with 320–400 grit is actually easier than sanding bare PLA and leaves a glass-smooth surface without choking your shop in gray dust."
+    },
+    {
+      "q": "What if water gets inside my 15% infill print while wet sanding?",
+      "a": "Dip only the sandpaper rather than submerging the whole print, and wipe the surface dry between grits. Any trace moisture evaporates quickly before priming."
+    },
+    {
+      "q": "Does PETG also melt when dry-sanded?",
+      "a": "PETG has a slightly higher glass-transition temp (~80C), so it resists melting slightly better than PLA, but it is gummy and still clogs dry sandpaper fast. Wet sanding works best for PETG too."
+    }
+  ]
+}

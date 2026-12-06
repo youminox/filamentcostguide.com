@@ -1,0 +1,76 @@
+{
+  "id": 323,
+  "slug": "soldering-iron-temperature-for-installing-brass-inserts-in-pla-vs-petg",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Soldering Iron Temperature for Installing Brass Inserts in PLA vs PETG",
+  "metaTitle": "Soldering Iron Temp for Brass Heat-Set Inserts (PLA vs PETG)",
+  "metaDescription": "Stop melting enclosures or pulling out loose threads. Get exact soldering iron temperatures (200°C–260°C) for M3–M5 brass inserts in PLA, PETG, and ABS.",
+  "primaryKeyword": "soldering iron temp heat set inserts",
+  "excerpt": "Running your soldering iron at 350°C to press inserts into PLA scorches the plastic and ruins thread grip. Here is the exact temperature chart by polymer.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/soldering-iron-temperature-for-installing-brass-inserts-in-pla-vs-petg.webp",
+  "imageAlt": "Digital temperature-controlled soldering iron with a brass heat-set insert tip pressing an M4 insert into a black PETG housing",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-heat-set-threaded-insert-kits-and-soldering-tips",
+  "relatedSlugs": [
+    "best-heat-set-threaded-insert-kits-and-soldering-tips",
+    "hole-sizing-for-m3-m4-and-m5-heat-set-inserts-in-cad",
+    "why-pressing-hot-inserts-too-fast-bulges-outer-walls-on-thin-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Your Soldering Iron Should Never Match Your Nozzle Temp Plus 100°C"
+    },
+    {
+      "type": "p",
+      "text": "Many makers plug in an old 350°C–400°C electronics soldering iron and jam brass inserts straight into PLA. At 350°C, PLA smokes, degrades chemically, and liquefies too far outward—leaving a loose, crooked insert surrounded by a glossy scorched ring. The ideal tip temperature sits roughly 10°C–20°C above the filament's normal printing temperature so the brass sinks smoothly under light gravity pressure without boiling the polymer."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Recommended Heat-Set Insert Tip Temperatures by Filament",
+      "headers": ["Filament", "Ideal Iron Temp (°C)", "Ideal Iron Temp (°F)", "Press Time (M3–M4)", "Common Mistake"],
+      "rows": [
+        ["Standard PLA / PLA+", "200°C – 220°C", "390°F – 430°F", "3 – 5 seconds", "Running >260°C causes smoking & loose fit"],
+        ["PETG", "235°C – 255°C", "455°F – 490°F", "4 – 6 seconds", "Pressing too cold (<215°C) cracks walls"],
+        ["ABS / ASA", "250°C – 270°C", "480°F – 520°F", "4 – 6 seconds", "Needs good fume extraction"],
+        ["PA6-CF / Nylon", "280°C – 300°C", "535°F – 570°F", "5 – 7 seconds", "Damp nylon bubbles around knurls"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Proper Press Technique for Maximum Pull-Out Strength"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Use a dedicated stepped brass heat-set tip (e.g., M3/M4/M5 tip) instead of a sharp conical soldering tip that gets wedged inside the threads.",
+        "Let the weight of the iron do the pushing—if you have to lean hard, your iron is 20°C too cold or your CAD bore is undersized.",
+        "Stop 0.5mm shy of flush, then press the final half-millimeter flat using a cool aluminum block or steel ruler so the top face sits dead-level."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Cool-Down Rule Before Torquing Bolts",
+      "text": "Wait at least 45–60 seconds after pressing an insert before threading a screw in for a fit test. Brass holds heat surprisingly long, and threading a bolt into a warm boss can pull the entire insert right back out.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I install brass inserts with a cheap non-adjustable 30W soldering iron?",
+      "a": "Non-adjustable irons often run around 350°C–400°C, which is far too hot for PLA. A $20–$35 temperature-controlled iron (like a TS101, Pinecil, or basic dial station) prevents ruined parts."
+    },
+    {
+      "q": "Should M5 inserts be set hotter than M3 inserts?",
+      "a": "Usually 10°C–15°C hotter (e.g., 225°C for M5 in PLA vs. 205°C for M3) because the larger brass mass loses heat faster to the surrounding plastic."
+    },
+    {
+      "q": "Why does PETG string onto my heat-set tip when I pull the iron out?",
+      "a": "PETG is naturally sticky when molten. Twist the iron slightly or pull straight out cleanly once the insert sits flush, and wipe the brass tip on a damp sponge between batches."
+    }
+  ]
+}

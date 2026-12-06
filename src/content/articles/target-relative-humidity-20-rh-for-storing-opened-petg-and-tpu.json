@@ -1,0 +1,84 @@
+{
+  "id": 232,
+  "slug": "target-relative-humidity-20-rh-for-storing-opened-petg-and-tpu",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Target Relative Humidity (<20% RH) for Storing Opened PETG and TPU",
+  "metaTitle": "Target Relative Humidity (<20% RH) for PETG & TPU Storage (2026)",
+  "metaDescription": "Learn why <20% RH is the workshop benchmark for storing opened PETG and TPU spools, how temperature shifts RH, and how to monitor dry boxes accurately.",
+  "primaryKeyword": "ideal humidity for storing 3d filament",
+  "excerpt": "Keeping opened PETG and TPU below 20% relative humidity prevents re-absorption between jobs and eliminates repeat drying cycles.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/target-relative-humidity-20-rh-for-storing-opened-petg-and-tpu.webp",
+  "imageAlt": "Clear airtight filament dry box holding PETG and TPU spools with a mini digital hygrometer reading 14 percent relative humidity",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-mini-digital-hygrometers-for-monitoring-filament-dry-boxes",
+  "relatedSlugs": [
+    "best-mini-digital-hygrometers-for-monitoring-filament-dry-boxes",
+    "petg-moisture-absorption-speed-in-humid-us-states-florida-texas-coast",
+    "desiccant-bead-saturation-math-how-many-grams-of-silica-per-spool"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 20% RH Is the Practical Dry-Box Threshold"
+    },
+    {
+      "type": "p",
+      "text": "In a conditioned US home or shop, ambient air usually sits between 35% and 55% RH. While standard PLA tolerates 35%–40% RH for weeks, opened PETG and TPU 95A begin pulling enough water from 40% RH air to cause micro-stringing and surface haze within days. Storing those spools inside a sealed container held at 10% to 20% RH keeps moisture uptake near zero—meaning you can pull a spool off the shelf weeks later and print immediately without burning 6 hours in a heated dryer."
+    },
+    {
+      "type": "table",
+      "caption": "Target Storage RH & Re-Drying Frequency by Filament Type",
+      "headers": ["Material", "Ideal Storage RH", "Max Safe Storage RH", "Re-Dry Needed If Stored at <20% RH?"],
+      "rows": [
+        ["PLA / PLA+", "20%–30% RH", "40% RH", "Rarely (only if brittle or left out)"],
+        ["PETG", "10%–20% RH", "25% RH", "No, print-ready for months"],
+        ["TPU (95A / 85A)", "10%–18% RH", "20% RH", "Optional 2-hr warm-up in humid shops"],
+        ["Nylon (PA6 / PA12) & PVA", "<10%–15% RH", "15% RH", "Always dry 4–8 hrs before printing"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Watch Out for Cheap Hygrometer Floors"
+    },
+    {
+      "type": "p",
+      "text": "Many $2 round mini hygrometers bottom out at 10% RH—meaning a reading of '10%' could actually be 8% or 14%, and cheap sensors often drift by ±5% RH. Always test new sensors side-by-side or run a salt-test check so you know whether '20% RH' on your screen is truly dry."
+    },
+    {
+      "type": "callout",
+      "title": "Desiccant Cannot Dry Wet Filament—It Only Preserves Dryness",
+      "text": "Putting a soaked TPU spool into a 15% RH dry box with silica gel will not pull bound water out of the polymer core. Dry the spool with heat first, then store it below 20% RH.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Cost of Maintaining <20% RH Across 10 Spools"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "10-pack of mini digital hygrometers: ~$14 ($1.40 per bin or 2-3 per large tote).",
+        "500g of rechargeable orange silica gel: ~$12 (lasts years with oven resets).",
+        "Electricity saved by skipping repeat 6-hour drying cycles: ~$0.10 per skipped cycle plus 6 hours of saved wait time."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can filament be stored too dry, like at 5% RH?",
+      "a": "No. Polymers used in 3D printing do not become brittle from low humidity—PLA becomes brittle from moisture hydrolysis, not dryness. Lower RH is always better."
+    },
+    {
+      "q": "Why does my dry box RH jump from 15% to 25% when the room gets colder?",
+      "a": "Cold air holds less total water vapor, so the same absolute moisture inside a sealed box produces a higher relative humidity percentage as temperature drops."
+    },
+    {
+      "q": "How often should I check my dry box hygrometer?",
+      "a": "Check weekly during humid summer months. Once the reading creeps above 22%–25% RH, swap in freshly recharged orange silica gel beads."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": 219,
+  "slug": "how-to-price-electricity-pass-through-on-48-hour-large-format-jobs",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How to Price Electricity Pass-Through on 48-Hour Large Format Jobs",
+  "metaTitle": "Pricing Electricity on 48-Hour Large Format 3D Prints (2026)",
+  "metaDescription": "Calculate exact kWh electricity pass-through and utility surcharge math for 48-hour 400×400mm+ large-format 3D prints in high-rate US states.",
+  "primaryKeyword": "electricity surcharge on 48 hour prints",
+  "excerpt": "A standard 220mm printer costs pennies to run overnight. A 500mm large-format printer holding a 100°C bed for 48 hours can burn $8–$15 in electricity alone.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-electricity-pass-through-on-48-hour-large-format-jobs.webp",
+  "imageAlt": "Large-format 400x400mm 3D printer running a 48-hour cosplay helmet print beside an energy monitor showing 14.2 kWh",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+  "relatedSlugs": [
+    "how-much-does-it-cost-in-electricity-to-run-a-24-hour-print",
+    "us-state-by-state-electricity-rates-kwh-for-3d-print-shops",
+    "best-smart-plugs-with-energy-monitoring-for-3d-printers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Large-Format Beds Break 'Ignore Electricity' Rules of Thumb"
+    },
+    {
+      "type": "p",
+      "text": "On a 220×220mm desktop printer, a 4-hour PLA print uses ~0.45 kWh ($0.08)—barely worth itemizing. Scale up to a 400×400mm or 500×500mm large-format machine printing an architectural model or automotive duct for 48 hours straight, and the surface area of the heated bed quadruples (4× heat loss). Average draw climbs to 320W–550W continuously."
+    },
+    {
+      "type": "table",
+      "caption": "48-Hour Large-Format Print Electricity Cost Across US Utility Tiers",
+      "headers": ["Printer Size & Material", "Avg Continuous Draw", "48-Hr Total kWh", "Cost @ $0.14/kWh (Midwest)", "Cost @ $0.34/kWh (CA/Northeast)"],
+      "rows": [
+        ["256×256mm Enclosed (PLA, 60°C)", "110W", "5.28 kWh", "$0.74", "$1.80"],
+        ["400×400mm Open (PETG, 80°C)", "340W", "16.32 kWh", "$2.28", "$5.55"],
+        ["500×500mm Heated Chamber (ABS, 100°C)", "580W", "27.84 kWh", "$3.90", "$9.47"],
+        ["Industrial 600mm+ + Room AC Penalty (+28%)", "740W equiv.", "35.52 kWh", "$4.97", "$12.08"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Build Electricity Pass-Through Into Client Quotes"
+    },
+    {
+      "type": "p",
+      "text": "Customers rarely want to see a separate '$9.47 electricity surcharge' line item—it feels nickel-and-dimey. Instead, fold measured kWh directly into your hourly machine rate for each printer size class:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure a 12-hour baseline on your large-format printer with a smart plug",
+          "text": "Record average kWh/hour separately for PLA (60°C), PETG (80°C), and ABS/ASA (100°C)."
+        },
+        {
+          "name": "Multiply kWh/hr by your peak local utility rate (plus 25% summer HVAC buffer)",
+          "text": "For a 500mm ABS job at 0.58 kWh/hr in a $0.30/kWh state: 0.58 × $0.30 × 1.25 = $0.22/hr direct energy cost."
+        },
+        {
+          "name": "Roll that $0.15–$0.30/hr into your large-format machine-hour rate",
+          "text": "Combine electricity with higher large-format depreciation and risk buffer so a 48-hour job stays profitable even during peak summer utility tiers."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Don't Forget Bed Insulation on 400mm+ Plates",
+      "text": "Sticking a $15 adhesive silicone-foam insulation pad to the underside of a 400×400mm aluminum bed cuts steady-state heat loss by 18%–25%—saving ~3.5 kWh on every single 48-hour job.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does a 400×400mm 3D printer use in 48 hours?",
+      "a": "Typically 14 to 20 kWh for open-frame PLA/PETG prints, or 22 to 30 kWh for high-temperature ABS/ASA runs—costing $2.40 to $10.00+ depending on your US state's electricity rate."
+    },
+    {
+      "q": "Should I list electricity as a separate line item on customer invoices?",
+      "a": "No. Roll your measured electricity cost per hour into your standard machine-hour rate inside the quote so the invoice stays clean and professional."
+    },
+    {
+      "q": "Can a 48-hour large-format print trigger higher utility tier rates?",
+      "a": "Yes, in states with tiered residential billing or commercial demand charges, adding 25–35 kWh over two days can push you into a higher marginal rate—another reason to quote using your top-tier kWh rate."
+    }
+  ]
+}

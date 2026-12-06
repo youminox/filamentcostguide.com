@@ -1,0 +1,93 @@
+{
+  "id": 307,
+  "slug": "how-to-friction-weld-3d-prints-using-a-rotary-tool-and-scrap-filament",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Friction-Weld 3D Prints Using a Rotary Tool and Scrap Filament",
+  "metaTitle": "Friction-Weld 3D Prints with a Rotary Tool & Scrap Filament",
+  "metaDescription": "Turn leftover 1.75mm filament tails into structural seam welds using a rotary tool. Learn RPM limits, joint prep, and cost savings vs epoxy.",
+  "primaryKeyword": "friction welding 3d prints rotary tool",
+  "excerpt": "Instead of tossing 15g filament tails and buying $12 epoxy syringes, you can friction-weld PLA and PETG seams in seconds with a rotary tool.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-friction-weld-3d-prints-using-a-rotary-tool-and-scrap-filament.webp",
+  "imageAlt": "Rotary tool chucked with a short piece of 1.75mm PLA filament friction-welding a seam between two gray 3D printed armor plates",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-3d-printing-welding-pens-and-friction-welders-for-seams",
+  "relatedSlugs": [
+    "best-3d-printing-welding-pens-and-friction-welders-for-seams",
+    "super-glue-vs-2-part-epoxy-vs-plastic-welding-for-multi-part-props",
+    "why-rotary-dremels-melt-pla-instantly-above-10000-rpm"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Rotary Friction Welding Creates a True Plastic-to-Plastic Bond"
+    },
+    {
+      "type": "p",
+      "text": "Adhesives like cyanoacrylate sit on the surface of PLA and can snap under shear stress or cold weather. Friction welding spins a short 1.75mm rod of matching filament at 15,000–25,000 RPM against the seam—generating localized frictional heat that melts both the filler rod and the parent part walls simultaneously. Once cooled (in about 3 seconds), the joint becomes a solid, homogeneous weld of the exact same polymer."
+    },
+    {
+      "type": "table",
+      "caption": "Seam Joining Economics: Friction Welding vs. 2-Part Epoxy (Per 24-Inch Seam)",
+      "headers": ["Method", "Consumable Cost / Seam", "Fixture / Cure Wait", "Joint Strength", "Color Match (Unpainted)"],
+      "rows": [
+        ["Friction Weld (Scrap Filament)", "$0.04 (2g scrap tail)", "0 min (instant cool)", "High (fused polymer)", "100% exact spool match"],
+        ["3D Printing Welding Pen", "$0.06 (3g filament)", "0 min", "High (surface fuse)", "100% exact spool match"],
+        ["2-Part 5-Min Epoxy", "$1.15 (syringe + nozzle)", "15–30 min clamp", "Very high", "Clear/amber visible line"],
+        ["Thick CA Glue + Activator", "$0.55", "10 sec", "Medium (brittle)", "White fogging risk"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Rotary Friction Welding Technique"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cut a 40mm–50mm straight length of matching 1.75mm filament",
+          "text": "Longer tails whip violently at high RPM and can snap near your knuckles. Straighten a 2-inch piece of leftover filament from the exact spool you printed with."
+        },
+        {
+          "name": "Chuck it into a 1/16-inch (1.6mm) or keyless collet",
+          "text": "Leave only 15mm–20mm sticking out of the collet so it stays rigid under sideways pressure."
+        },
+        {
+          "name": "Tack-glue the parts aligned first",
+          "text": "Use two tiny dabs of super glue on the inside corners so the halves don't shift when you press the spinning filament into the seam."
+        },
+        {
+          "name": "Weld in short 1-inch stitch passes at 18,000–22,000 RPM",
+          "text": "Touch the spinning tip lightly into the V-groove seam, move steadily at ~10mm/sec, and lift off as soon as a clean molten bead fills the channel."
+        },
+        {
+          "name": "Trim the proud weld bead with a flush cutter or chisel",
+          "text": "Let the bead cool for 5 seconds, slice off the raised ridge with sharp flush cutters, and sand flush at 220 grit."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Eye Protection Is Mandatory",
+      "text": "A 1.75mm filament stub spinning at 20,000 RPM can fling hot molten plastic droplets or snap if it catches on a deep gap. Always wear ANSI Z87.1 safety glasses and keep fingers clear of the spinning collet.",
+      "tone": "warning"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I friction-weld PETG and ABS with the same method?",
+      "a": "Yes—just make sure the filler rod matches the parent print (PLA-to-PLA, PETG-to-PETG, ABS-to-ABS). Mixing polymers creates a weak cold joint that peels out during sanding."
+    },
+    {
+      "q": "Why does my filament stub bend instead of melting into the seam?",
+      "a": "Either more than 25mm of filament is protruding from the collet, or your rotary tool RPM is below 12,000 RPM. Shorten the exposed stick-out to 15mm and run higher speed."
+    },
+    {
+      "q": "Is a dedicated 3D welding pen better than a Dremel for seams?",
+      "a": "A hot-tip welding pen is quieter and throws zero sparks or chips, making it safer for thin 1mm walls, while a rotary friction weld penetrates deeper into thick 3mm+ armor seams."
+    }
+  ]
+}

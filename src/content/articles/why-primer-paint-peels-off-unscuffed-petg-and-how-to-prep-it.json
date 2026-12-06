@@ -1,0 +1,89 @@
+{
+  "id": 324,
+  "slug": "why-primer-paint-peels-off-unscuffed-petg-and-how-to-prep-it",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Why Primer Paint Peels Off Unscuffed PETG (And How to Prep It)",
+  "metaTitle": "Why Primer Peels Off Unscuffed PETG & How to Prep It (2026)",
+  "metaDescription": "Stop paint from flaking off 3D printed PETG parts in sheets. Learn the surface-energy science, 240-grit scuffing, IPA wipe, and adhesion promoter steps.",
+  "primaryKeyword": "priming and painting petg adhesion",
+  "excerpt": "Unscuffed PETG has a slick, low-energy surface that sheds standard spray primer like Teflon. Here is the 4-step prep protocol that locks paint down.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-primer-paint-peels-off-unscuffed-petg-and-how-to-prep-it.webp",
+  "imageAlt": "PETG 3D print showing peeling primer on an unscuffed section next to a properly scuffed 240-grit surface with a maroon Scotch-Brite pad",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-filler-primers-and-high-build-sprays-for-painted-3d-props",
+  "relatedSlugs": [
+    "best-filler-primers-and-high-build-sprays-for-painted-3d-props",
+    "sanding-petg-vs-sanding-pla-why-petg-needs-higher-grit-patience",
+    "clear-coat-matte-vs-satin-vs-gloss-protecting-custom-painted-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Surface-Energy Science Behind PETG Paint Failure"
+    },
+    {
+      "type": "p",
+      "text": "PETG (polyethylene terephthalate glycol) is chemically related to soda bottles—a material engineered to resist chemicals and moisture. Its glossy, non-porous surface has low surface energy and zero solvent bite with most acrylic or lacquer primers. When you spray primer straight onto raw PETG, it dries into a plastic skin sitting loosely on top; one fingernail scratch or piece of masking tape peels the entire paint job off in sheets."
+    },
+    {
+      "type": "table",
+      "caption": "PETG Prep Methods Ranked by Tape-Pull Adhesion Test",
+      "headers": ["Prep Protocol", "Prep Time (Medium Part)", "Extra Material Cost", "Masking-Tape Pull Result"],
+      "rows": [
+        ["Spray Direct on Raw PETG", "0 min", "$0.00", "Fails (peels in sheets)"],
+        ["IPA Wipe Only (No Scuff)", "1 min", "$0.05", "Fails (chips on edges)"],
+        ["240-Grit Wet Scuff + IPA Wipe", "6–8 min", "$0.40", "Passes (strong mechanical key)"],
+        ["320-Grit Scuff + Adhesion Promoter", "8–10 min", "$0.95", "Passes (automotive-grade bond)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Protocol for Bulletproof Paint Adhesion on PETG"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Scuff every glossy millimeter with 240–320 grit or a maroon Scotch-Brite pad",
+          "text": "You don't need to sand layer lines flat yet—just kill 100% of the shine so the primer has microscopic scratches to mechanically grip."
+        },
+        {
+          "name": "Degrease with 91% isopropyl alcohol (IPA) or Dawn dish soap",
+          "text": "Skin oils from handling the print during support removal will cause fish-eyes and peeling even on scuffed PETG. Let dry completely."
+        },
+        {
+          "name": "Apply a thin mist of Plastic Adhesion Promoter (optional for high-wear parts)",
+          "text": "For car interior mounts, cosplay armor, or outdoor signage, one light coat of Bulldog or Rust-Oleum Adhesion Promoter (~$12/can) bridges the polymer gap."
+        },
+        {
+          "name": "Shoot two light tack coats of filler primer before wet coats",
+          "text": "Keep the first two primer passes light and dusty, waiting 10 minutes between them, so solvents flash off cleanly without pooling."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Wait 24 Hours Before Masking Tape",
+      "text": "Even well-prepped primer on PETG needs 12–24 hours to cross-link fully before you press painter's tape over it for multi-color stripes.",
+      "tone": "warning"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does self-etching automotive primer stick to PETG better than filler primer?",
+      "a": "Self-etching primer is formulated to bite into bare aluminum and steel, not thermoplastics. Standard automotive high-build filler primer over a 240-grit scuff (or plastic adhesion promoter) works much better on PETG."
+    },
+    {
+      "q": "Can I use acetone to scuff or prep PETG before painting?",
+      "a": "No—acetone crazes and weakens PETG unpredictably without smoothing it cleanly. Stick to 91% isopropyl alcohol and abrasive scuffing."
+    },
+    {
+      "q": "Is Matte PETG easier to paint than glossy standard PETG?",
+      "a": "Slightly, because the matte additive creates micro-roughness, but you should still give it a quick 320-grit Scotch-Brite scuff and IPA wipe before priming."
+    }
+  ]
+}

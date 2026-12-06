@@ -1,0 +1,85 @@
+{
+  "id": 321,
+  "slug": "how-ironing-top-surfaces-adds-print-time-vs-saving-sanding-minutes",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How Ironing Top Surfaces Adds Print Time vs Saving Sanding Minutes",
+  "metaTitle": "3D Print Ironing: Extra Print Time vs Sanding Labor Saved",
+  "metaDescription": "Compare slicer ironing time, flow settings (10%–15%), and electricity cost against manual top-surface sanding for US print-on-demand shops.",
+  "primaryKeyword": "slicer ironing time vs sanding time",
+  "excerpt": "Ironing adds 15–45 minutes to a flat print—but if it eliminates 12 minutes of wet sanding on every coaster or sign, the shop math is overwhelmingly positive.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-ironing-top-surfaces-adds-print-time-vs-saving-sanding-minutes.webp",
+  "imageAlt": "Two flat dark gray PLA nameplate prints side by side showing standard top infill lines vs a smooth glass-like ironed top surface",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+  "relatedSlugs": [
+    "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+    "how-fuzzy-skin-slicer-settings-hide-layer-lines-with-zero-sanding-labor",
+    "how-to-batch-clean-50-keychains-in-one-assembly-line-session"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Cost of Slicer Ironing vs. Manual Top-Surface Sanding"
+    },
+    {
+      "type": "p",
+      "text": "Slicer ironing runs the hot nozzle a second time across flat top layers at low speed (30–50mm/s) and minimal flow (10%–15%), flattening extruded ridges into a smooth, matte-satin plane. On large flat signs, keychains, or badge plates, ironing can add 20%–35% to total print duration. However, unattended machine minutes cost pennies, whereas manual sanding minutes cost real US wages."
+    },
+    {
+      "type": "table",
+      "caption": "20-Unit Coaster / Sign Batch: Ironing vs. Hand Sanding Economics",
+      "headers": ["Metric", "Standard Top Surface (No Ironing)", "Ironed Top Surface (12% Flow, 40mm/s)", "Net Difference"],
+      "rows": [
+        ["Printer Run Time", "3 hrs 20 min", "4 hrs 15 min (+55 min)", "+$0.05 electricity"],
+        ["Manual Sanding Time", "45 min (220/400 grit)", "0 min", "-45 min bench labor"],
+        ["Sandpaper Consumed", "$1.80", "$0.00", "-$1.80"],
+        ["Labor Cost (@ $32/hr)", "$24.00", "$0.00", "-$24.00 saved"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Dialing In Ironing So It Doesn't Scar or Clog"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Set Ironing Type to 'Topmost surface only'",
+          "text": "Ironing 'All solid layers' wastes hours inside the part where nobody will ever see it. Only iron the final topmost surfaces."
+        },
+        {
+          "name": "Start at 10%–15% Ironing Flow and 0.15mm Line Spacing",
+          "text": "Default 10% flow works well on calibrated PLA; bump to 12%–15% if you see micro-gaps, or drop to 8% if ridges form."
+        },
+        {
+          "name": "Run Ironing Speed at 35–50mm/s",
+          "text": "Too slow (<20mm/s) risks heat-creeping PLA inside the nozzle on huge flat plates; too fast (>80mm/s) skips ridges without melting them flat."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Skip Ironing on PETG & Silk PLA",
+      "text": "Sticky PETG tends to ball up on the nozzle during ironing and drag dark boogers across the part, while silk PLA loses its metallic sheen where ironed. Save ironing for standard PLA, Matte PLA, and ASA.",
+      "tone": "warning"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can ironing cause a nozzle clog on long flat prints?",
+      "a": "Yes—if ironing lasts more than 45 minutes continuously at 10% flow on a hot enclosure, heat can creep up the heatbreak. Keep enclosure doors cracked for PLA and run at least 40mm/s ironing speed."
+    },
+    {
+      "q": "Is ironing better than printing face-down on a smooth PEI plate?",
+      "a": "Printing face-down on smooth PEI gives an even flatter finish in zero extra time, so reserve ironing for parts with raised top logos, multi-level steps, or overhangs on the bottom."
+    },
+    {
+      "q": "Does ironing improve paint adhesion?",
+      "a": "Slightly the opposite—a glossy ironed surface is smoother than raw infill, so give it a quick 10-second scuff with a red Scotch-Brite pad before priming."
+    }
+  ]
+}

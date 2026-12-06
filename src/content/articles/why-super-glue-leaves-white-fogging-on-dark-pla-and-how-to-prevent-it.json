@@ -1,0 +1,80 @@
+{
+  "id": 300,
+  "slug": "why-super-glue-leaves-white-fogging-on-dark-pla-and-how-to-prevent-it",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Why Super Glue Leaves White Fogging on Dark PLA (And How to Prevent It)",
+  "metaTitle": "Prevent Super Glue White Fogging on Dark PLA 3D Prints",
+  "metaDescription": "Stop ruining black and dark PLA prints with frosty CA glue blooming. Learn why cyanoacrylate vapors fog parts and 4 ways to prevent or remove it.",
+  "primaryKeyword": "prevent super glue white fogging pla",
+  "excerpt": "That chalky white halo around a super-glued joint is cyanoacrylate blooming. Here is why it happens on dark PLA—and how to keep seams invisible.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-super-glue-leaves-white-fogging-on-dark-pla-and-how-to-prevent-it.webp",
+  "imageAlt": "Side-by-side comparison of frosted CA glue blooming on a black PLA print versus a clean fog-free seam",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-glues-and-epoxies-for-bonding-multi-part-pla-and-petg-prints",
+  "relatedSlugs": [
+    "best-glues-and-epoxies-for-bonding-multi-part-pla-and-petg-prints",
+    "super-glue-vs-2-part-epoxy-vs-plastic-welding-for-multi-part-props",
+    "fixing-white-stress-marks-on-dark-pla-after-support-removal-with-a-heat-gun"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Chemistry Behind CA Glue 'Blooming'"
+    },
+    {
+      "type": "p",
+      "text": "When standard ethyl cyanoacrylate (super glue) cures, it reacts with trace moisture in the air and releases volatile monomers. In still shop air—especially if you use a heavy puddle or spray an aerosol accelerator—those vapors settle onto the surrounding plastic and crystallize into a chalky white frost."
+    },
+    {
+      "type": "p",
+      "text": "On unpainted black, charcoal, or dark matte PLA parts that you plan to ship raw to a customer, blooming makes a clean print look defective."
+    },
+    {
+      "type": "table",
+      "caption": "4 Proven Ways to Prevent White Fogging on Unpainted Dark Prints",
+      "headers": ["Prevention Method", "How It Works", "Extra Cost", "Best For"],
+      "rows": [
+        ["Use Odorless / Foam-Safe CA Glue", "Alkoxy-ethyl formula has near-zero vapor", "+$3–$5 per bottle", "Unpainted black PLA, clear canopies"],
+        ["Place a Small Desk Fan Across the Joint", "Blows heavy CA vapors away before settling", "$0.00", "Quick assembly-line magnet gluing"],
+        ["Switch to 5-Min Clear 2-Part Epoxy", "Zero volatile monomer fumes", "+$0.15/joint", "Structural joints, PETG, visible seams"],
+        ["Apply Vaseline / Masking Tape Border", "Blocks vapor from touching bare PLA", "<$0.02/part", "Tiny delicate trim pieces"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Remove Existing Super Glue Fogging (Without Ruining the Print)"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Light blooming on glossy PLA: Rub a tiny drop of mineral oil or silicone-free plastic trim restorer on a cotton swab over the frost, then buff dry.",
+        "Stubborn crust on textured parts: Use a commercial CA debonder on a Q-tip carefully—test on a scrap piece first so it doesn't dull the filament finish.",
+        "Never use acetone on PLA or PETG to wipe glue haze—acetone softens and smears both plastics."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Skip the Accelerator Spray on Visible Faces",
+      "text": "CA accelerator forces an instant exothermic cure that boils off extra vapor and almost always leaves white rings on black PLA. Use gel CA with a small desk fan instead.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does gel super glue fog less than thin liquid super glue?",
+      "a": "Slightly, because less glue squeezes out onto the surface, but regular gel CA still emits ethyl cyanoacrylate vapor and will bloom in stagnant air."
+    },
+    {
+      "q": "Is odorless (foam-safe) CA glue weaker than regular super glue?",
+      "a": "It cures 10–15 seconds slower and has slightly lower shear strength than standard CA, but it is still plenty strong for magnets, medallions, and light trim."
+    },
+    {
+      "q": "Will a heat gun remove super glue white fogging?",
+      "a": "No. Unlike PLA stress-whitening, CA blooming is cured acrylic polymer dust sitting on top of the print—heating it can actually bake it in harder."
+    }
+  ]
+}

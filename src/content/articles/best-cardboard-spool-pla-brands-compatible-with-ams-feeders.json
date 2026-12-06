@@ -1,0 +1,154 @@
+{
+  "id": 26,
+  "slug": "best-cardboard-spool-pla-brands-compatible-with-ams-feeders",
+  "cluster": "pla-and-petg-filaments",
+  "type": "transactional",
+  "title": "Best Cardboard-Spool PLA Brands Compatible with AMS Feeders",
+  "metaTitle": "Best Cardboard-Spool PLA Brands for AMS Feeders (2026)",
+  "metaDescription": "Avoid AMS roller slip, paper dust jams, and retraction errors with cardboard spools. Compare Polymaker, OVERTURE, ELEGOO, and dry storage setups.",
+  "primaryKeyword": "best cardboard spool pla for ams",
+  "excerpt": "Most value PLA now ships on eco-friendly cardboard spools—knowing which coated rims run cleanly in AMS feeders saves hours of jammed-roller downtime.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/best-cardboard-spool-pla-brands-compatible-with-ams-feeders.webp",
+  "imageAlt": "Cardboard PLA filament spool resting inside a multi-material AMS dry feeder",
+  "amazonFocus": "OVERTURE and Polymaker cardboard spools",
+  "targetTransactionalSlug": "best-cardboard-spool-pla-brands-compatible-with-ams-feeders",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "best-matte-pla-filaments-that-reduce-sanding-labor",
+    "esun-pla-vs-overture-pla-cost-per-gram-reliability-review"
+  ],
+  "transactionalPicks": [
+    {
+      "name": "Polymaker PolyTerra Matte PLA (1kg Spool)",
+      "badge": "Best AMS-Ready Cardboard Rim",
+      "bestFor": "Multi-color AMS prints needing zero paper dust and smooth matte finishes",
+      "priceTier": "$$ (~$20–$24/kg)",
+      "specs": "1.75mm ±0.03mm · Resin-coated cardboard rim · Matte PLA",
+      "pros": [
+        "Polymaker's coated cardboard edges resist fraying and shedding dust on AMS rubber rollers",
+        "Consistent 200mm outer diameter fits Bambu AMS and AMS Lite cleanly",
+        "Matte finish hides layer lines on multi-color Etsy signage and planters"
+      ],
+      "cons": [
+        "Dented edges from rough UPS shipping should still get a rim ring",
+        "Slightly more abrasive—use hardened steel nozzles"
+      ],
+      "costImpactNote": "Runs cleanly in multi-color AMS jobs without triggering costly mid-night retraction faults.",
+      "amazonKey": "POLYMAKER_POLYTERRA_PLA"
+    },
+    {
+      "name": "OVERTURE PLA 1.75mm (Cardboard Spool)",
+      "badge": "Best Value Cardboard Spool",
+      "bestFor": "High-volume multi-color coasters, signs, and organizers with simple rim rings",
+      "priceTier": "$ (~$16–$20/kg)",
+      "specs": "1.75mm ±0.03mm · Recyclable cardboard · 200mm diameter",
+      "pros": [
+        "Drops material cost to ~$0.017/g for multi-color AMS batches",
+        "Fits standard AMS bays cleanly (200mm OD × ~67mm width)",
+        "Predictable color matching across reorders"
+      ],
+      "cons": [
+        "Uncoated cardboard edges shed light paper dust unless taped or ringed",
+        "Lightweight nearly-empty spools can hop during fast AMS retractions without a center weight"
+      ],
+      "costImpactNote": "A 5-cent strip of electrical tape or 4g printed ring unlocks $17/kg OVERTURE in any AMS.",
+      "amazonKey": "OVERTURE_PLA"
+    },
+    {
+      "name": "ELEGOO Rapid PLA+ (4-Pack / Bulk Bundles)",
+      "badge": "Best Bulk Farm Cardboard Spool",
+      "bestFor": "High-speed AMS auto-backup (rollover) runs under $16/kg",
+      "priceTier": "$ (~$14–$18/kg)",
+      "specs": "1.75mm ±0.02mm · High-flow PLA+ · Sealed cardboard edges",
+      "pros": [
+        "Bulk 4-packs drop AMS auto-rollover cost to ~$0.015/g",
+        "Edge-sealed cardboard spools run cleaner than raw uncoated cardboard",
+        "Handles high-speed CoreXY extrusion effortlessly"
+      ],
+      "cons": [
+        "Check rim roundness if a 4-pack box arrives crushed in transit",
+        "Still benefits from printable rim adapters on heavy multi-swap jobs"
+      ],
+      "costImpactNote": "Auto-rollover across 4 spools in an AMS lets you run 4kg continuously at bulk 1kg prices.",
+      "amazonKey": "ELEGOO_RAPID_PLA_PLUS"
+    },
+    {
+      "name": "3D Filament Vacuum Storage Bags + Electric Pump & Hygrometers",
+      "badge": "Best Cardboard-Spool Moisture Shield",
+      "bestFor": "Keeping cardboard spools dry so rims don't warp or swell in humid shops",
+      "priceTier": "$ (~$20–$30)",
+      "specs": "Heavy-duty vacuum bags · Electric pump · Hygrometers",
+      "pros": [
+        "Cardboard absorbs ambient humidity faster than plastic—vacuum bags stop rim softening",
+        "Keeps partial multi-color AMS spools dry between client orders",
+        "Zero electricity draw while stored"
+      ],
+      "cons": [
+        "Don't crush cardboard spool flanges under extreme vacuum if flanges are thin",
+        "Takes 20 seconds to reseal after a job"
+      ],
+      "costImpactNote": "Prevents swollen, warped cardboard rims that jam inside tight AMS lids.",
+      "amazonKey": "VACUUM_STORAGE_KIT"
+    }
+  ],
+  "buyersGuidePoints": [
+    "Avoid raw, uncoated cardboard spools inside roller-driven AMS units unless you wrap the rim with electrical tape or snap on a 4g printable plastic rim ring—paper dust coats rubber drive rollers and causes 'Failed to pull back filament' errors.",
+    "Add a 150g–200g printable center spool weight (or desiccant pod) inside nearly-empty cardboard spools (<250g left) so fast AMS retractions don't bounce the light spool off the rollers.",
+    "Check spool outer diameter (target 195–202mm) and width (<68mm) before loading into enclosed AMS bays—oversized cardboard reels rub against the lid."
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Cardboard Spools Jam AMS Rollers (and the 30-Second Fix)"
+    },
+    {
+      "type": "p",
+      "text": "Nearly every major filament brand—Polymaker, OVERTURE, and ELEGOO—has shifted to recyclable cardboard spools to cut plastic waste and shipping weight. While great for single-spool hangers, roller-driven multi-material feeders (like Bambu Lab's AMS) spin the spool directly on its outer cardboard rim. Uncoated cardboard sheds fine paper fibers onto the rubber rollers, causing traction loss and mid-print retraction faults."
+    },
+    {
+      "type": "table",
+      "caption": "Cardboard Spool AMS Readiness by Brand & Fix",
+      "headers": ["Brand", "Rim Treatment", "Fits Standard AMS?", "Recommended Prep", "Failure Risk After Prep"],
+      "rows": [
+        ["Polymaker PolyTerra", "Resin-coated edge", "Yes (200mm OD)", "Inspect for shipping dents", "Very Low"],
+        ["OVERTURE PLA", "Uncoated cardboard", "Yes (200mm OD)", "Electrical tape or printed rim ring", "Low"],
+        ["ELEGOO Rapid PLA+", "Lightly sealed edge", "Yes (~200mm OD)", "Tape or printed ring + center weight", "Low"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "The Electrical Tape Trick vs. Printed Rim Rings",
+      "text": "Printable plastic rim rings work great, but some thick rings slightly increase spool diameter enough to rub the closed AMS lid. Wrapping a single neat layer of 3/4-inch vinyl electrical tape around both cardboard edges adds zero bulk, costs $0.05, and gives rubber rollers rock-solid grip.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3 Habits for Zero-Jam Multi-Color Print Farms"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Wipe AMS rubber drive rollers with a damp isopropyl alcohol cloth once a month to clear any accumulated cardboard dust.",
+        "Drop a weighted silica-gel desiccant pod into the center hub of cardboard spools—it keeps the bay dry AND stops light spools from bouncing during retractions.",
+        "Never force a shipping-crushed cardboard spool into an AMS; re-spool it onto an empty plastic master spool in 3 minutes or run it on the external side holder."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use cardboard spools in a Bambu AMS Lite without rings?",
+      "a": "Yes! The AMS Lite holds spools by their center hub rather than rolling on the outer edges, so cardboard spools work out of the box without tape or rim rings."
+    },
+    {
+      "q": "Is it safe to dry cardboard spools in a filament dryer at 65°C?",
+      "a": "Yes—cardboard easily tolerates 50°C–70°C drying temperatures, and drying actually removes moisture absorbed by the cardboard core itself."
+    },
+    {
+      "q": "Why does my AMS fail to retract only when a cardboard spool is nearly empty?",
+      "a": "A nearly empty cardboard spool weighs under 200g, so the AMS drive motor lifts the light spool off the rollers instead of spinning it. Adding a 150g center hub weight fixes this immediately."
+    }
+  ]
+}

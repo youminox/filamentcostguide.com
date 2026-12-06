@@ -1,0 +1,89 @@
+{
+  "id": 125,
+  "slug": "how-to-price-3d-printed-keychains-and-small-event-swag-profitably",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Price 3D Printed Keychains and Small Event Swag Profitably",
+  "metaTitle": "How to Price 3D Printed Keychains & Event Swag Profitably",
+  "metaDescription": "Price 50 to 500-piece custom 3D printed keychains, NFC tags, and event swag with real US build-plate batching, hardware ring costs, and tiered margins.",
+  "primaryKeyword": "how to price 3d printed keychains bulk",
+  "excerpt": "Selling one $4 keychain loses money, but printing 36 keychains per build plate for a local business or conference can earn $25+/hr. Here is the math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-3d-printed-keychains-and-small-event-swag-profitably.webp",
+  "imageAlt": "Batch of 40 multi-color 3D printed logo keychains with metal split rings sorted in organizer bins",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-heavy-duty-parts-organizer-bins-for-batch-3d-print-orders",
+  "relatedSlugs": [
+    "best-heavy-duty-parts-organizer-bins-for-batch-3d-print-orders",
+    "bulk-discount-tiers-how-to-price-10-50-and-100-unit-print-batches",
+    "how-to-quote-multi-color-ams-prints-including-purge-poop-waste"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Event Swag Only Works With Full-Plate Batching"
+    },
+    {
+      "type": "p",
+      "text": "Individual $4–$6 keychains are a money loser if you sell them one at a time. Flip that into a 50-piece or 200-piece event swag order for a local realtor, brewery, robotics club, or trade show booth, and the economics transform: you fit 30–40 keychains on a single 256×256mm build plate, amortizing multi-color AMS purge waste and bed-prep time across the whole plate."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Bulk Keychain Pricing Example (12g 3-Color Logo Keychain + Metal Split Ring)",
+      "headers": ["Order Quantity", "Filament + Purge/Unit", "Split Ring + Bag", "Machine + Assembly Labor/Unit", "Recommended Unit Price", "Total Order / Gross Profit"],
+      "rows": [
+        ["25 Units (Min Bulk)", "$0.36", "$0.18", "$1.10", "$3.95", "$98.75 ($57.75 profit)"],
+        ["50 Units", "$0.32", "$0.16", "$0.85", "$3.15", "$157.50 ($91.00 profit)"],
+        ["100 Units", "$0.29", "$0.14", "$0.72", "$2.45", "$245.00 ($130.00 profit)"],
+        ["250 Units", "$0.26", "$0.12", "$0.62", "$1.95", "$487.50 ($237.50 profit)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Don't Forget Split-Ring Assembly Labor"
+    },
+    {
+      "type": "p",
+      "text": "Attaching metal jump rings and split keyrings to 200 keychains with pliers takes 35–50 minutes—that is real shop labor! Either include $0.25–$0.35 per keychain for ring installation or offer a lower 'Unassembled (Rings Included in Bag)' tier for budget-conscious clubs."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enforce a 25-unit minimum on custom logo swag",
+          "text": "Converting a client's PNG/SVG logo into a clean 3-color 3MF takes 15–20 minutes; a 25-unit minimum + $20 logo setup fee ensures you are paid for prep."
+        },
+        {
+          "name": "Keep color changes to 2–3 layers max",
+          "text": "Design logo keychains as flat color-by-height layers (e.g., black base, white text on top 3 layers) instead of full-depth multi-color—this cuts AMS swaps from 40 down to just 2!"
+        },
+        {
+          "name": "Pack in counted 25-count zip bags inside organizer bins",
+          "text": "Pre-counting into 25-unit bundles prevents shipping shortages and makes handoff at local events effortless."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Upsell NFC Tags Inside Keychains",
+      "text": "Pausing the print at layer 8 to drop in a $0.22 NTAG215 NFC sticker turns a $2.50 plastic keychain into a $5.50–$7.50 interactive business card for local realtors and bands.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should I charge for 100 custom 3D printed keychains?",
+      "a": "For standard 10g–15g custom logo keychains with split rings, US print shops typically charge $2.00 to $3.00 per unit at 100 pieces (plus a $15–$25 logo setup fee if you convert their artwork)."
+    },
+    {
+      "q": "How can I make multi-color keychains faster to print in bulk?",
+      "a": "Use layered height-based color swaps (filament change by layer) rather than side-by-side multi-color on every layer, and fill the entire build plate with 30–40 keychains per run."
+    },
+    {
+      "q": "Are 3D printed keychains durable enough for everyday keys?",
+      "a": "Yes, if printed in PETG or Tough PLA+ with 3–4 perimeters and at least 3.5mm–4.0mm thickness around the keyring hole."
+    }
+  ]
+}

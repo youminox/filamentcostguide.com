@@ -1,0 +1,85 @@
+{
+  "id": 248,
+  "slug": "winter-basement-storage-avoiding-condensation-on-cold-filament-spools",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Winter Basement Storage: Avoiding Condensation on Cold Filament Spools",
+  "metaTitle": "Winter Basement Filament Storage: Avoiding Condensation (2026)",
+  "metaDescription": "Moving cold 52°F filament spools from a winter US basement into a warm 72°F print room causes instant dew condensation. Learn the dew-point math and safe acclimation.",
+  "primaryKeyword": "basement filament storage condensation",
+  "excerpt": "Carrying a 50°F spool from a winter basement straight into a warm 72°F print room can trigger instant surface condensation. Here is how to prevent it.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/winter-basement-storage-avoiding-condensation-on-cold-filament-spools.webp",
+  "imageAlt": "Gasket-sealed plastic filament storage tote on a basement wire shelf beside a digital thermometer and hygrometer",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-large-plastic-tote-bins-with-gasket-seals-for-bulk-spool-storage",
+  "relatedSlugs": [
+    "best-large-plastic-tote-bins-with-gasket-seals-for-bulk-spool-storage",
+    "target-relative-humidity-20-rh-for-storing-opened-petg-and-tpu",
+    "how-to-organize-40-spools-by-material-and-color-for-fast-order-picking"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Dew-Point Trap in Cold US Basements & Garages"
+    },
+    {
+      "type": "p",
+      "text": "Many makers in the Midwest and Northeast store bulk filament totes in an unheated basement or garage at 45°F–55°F (7°C–13°C), while keeping their printers in a heated 72°F (22°C) upstairs office. If you open a cold gasket tote upstairs—or carry an unbagged cold spool straight into a warm room—warm indoor air hits the cold plastic surface and drops below its dew point, forming microscopic water droplets directly on the filament."
+    },
+    {
+      "type": "table",
+      "caption": "Winter Dew-Point Risk: Cold Spool Brought Into a 72°F (22°C) Print Room",
+      "headers": ["Cold Spool Temp", "Warm Room RH", "Room Dew Point", "Condensation Risk on Unsealed Spool?"],
+      "rows": [
+        ["45°F (7.2°C)", "45% RH", "49.5°F (9.7°C)", "YES — Immediate surface dew forms"],
+        ["50°F (10.0°C)", "50% RH", "52.4°F (11.3°C)", "YES — Moisture condenses on outer wraps"],
+        ["55°F (12.8°C)", "35% RH", "43.1°F (6.2°C)", "No — Safe (spool is above dew point)"],
+        ["50°F (10.0°C) Inside Sealed Bag/Tote", "50% RH", "52.4°F (11.3°C)", "Safe ONLY if kept sealed until warmed to 70°F"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Concrete Floors Make Basement Storage Worse"
+    },
+    {
+      "type": "p",
+      "text": "Setting plastic totes directly on a cold concrete slab creates a thermal bridge that chills the bottom spools 5°F–8°F colder than the rest of the room. Worse, if a non-gasketed bin experiences a 15°F daily temperature swing, the trapped air contracts and pulls damp basement air in through the lid."
+    },
+    {
+      "type": "callout",
+      "title": "Keep the Tote Sealed Until It Reaches Room Temp",
+      "text": "If you bring a cold spool or tote upstairs from a 50°F basement or off a freezing UPS delivery porch, leave the vacuum bag or gasket lid sealed for 2–3 hours until the plastic warms to room temperature—just like camera lenses.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "4 Rules for Safe Winter Basement Spool Storage"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Raise totes at least 6 inches off concrete floors using wire shelving or wooden pallets.",
+        "Use true rubber-gasketed totes with 350g–500g of silica gel so cold air contraction doesn't pull damp basement air inside.",
+        "Acclimate cold deliveries and basement spools in their sealed bags for 2–3 hours before opening in a warm room.",
+        "Keep a $10 min/max digital hygrometer on the basement rack—if winter RH stays above 60%, run a small desiccant or compressor dehumidifier."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does freezing temperatures damage PLA or PETG filament?",
+      "a": "Cold temperatures alone (down to 32°F/0°C) do not damage dry PLA or PETG, though cold filament is temporarily stiffer and should warm to room temperature before bending through a Bowden tube."
+    },
+    {
+      "q": "Why did my gasket tote have water droplets inside the lid in winter?",
+      "a": "If you sealed a warm, slightly damp tote upstairs and moved it to a 50°F basement without enough silica gel, the trapped warm air cooled below its dew point and condensed on the cold lid."
+    },
+    {
+      "q": "Is it safe to put a cold 45°F spool straight into a 65°C filament dryer?",
+      "a": "Yes—heating the spool immediately drives off any surface moisture. Just avoid bending cold, stiff filament sharply while loading it."
+    }
+  ]
+}

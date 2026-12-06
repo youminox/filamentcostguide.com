@@ -1,0 +1,93 @@
+{
+  "id": 378,
+  "slug": "cost-breakdown-3d-printing-custom-wedding-cake-toppers-and-table-numbers",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "Cost Breakdown: 3D Printing Custom Wedding Cake Toppers and Table Numbers",
+  "metaTitle": "Cost to 3D Print Wedding Table Numbers & Cake Toppers (2026)",
+  "metaDescription": "Full US cost breakdown for 3D printing custom wedding table numbers and cake toppers, including bulk batching math, gold silk PLA costs, and rush fees.",
+  "primaryKeyword": "cost to 3d print wedding table numbers",
+  "excerpt": "Wedding clients pay for reliability, exact color matching, and zero last-minute defects. Here is how to cost a 20-table set and custom cake topper.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/cost-breakdown-3d-printing-custom-wedding-cake-toppers-and-table-numbers.webp",
+  "imageAlt": "3D printed gold silk PLA wedding table numbers and custom script cake topper arranged on a US workshop packing table",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-laser-engravers-to-pair-with-3d-printing-for-custom-signs",
+  "relatedSlugs": [
+    "best-laser-engravers-to-pair-with-3d-printing-for-custom-signs",
+    "how-to-price-custom-3d-printed-desk-nameplates-and-office-signs",
+    "pricing-custom-cookie-cutters-and-cake-toppers-food-safe-coating-costs"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Wedding Orders Are High-Margin—and High-Stakes"
+    },
+    {
+      "type": "p",
+      "text": "A single 3D printed table number uses only 28g–45g of filament, yet brides and event planners happily pay $12–$18 per table when the typography is crisp and matches their palette. The catch is zero tolerance for defects: a single stringy 'Table 7' or a snapped cake topper spike shipped 4 days before a Saturday reception creates an immediate refund emergency."
+    },
+    {
+      "type": "p",
+      "text": "Silk Gold, Champagne, and Matte Ivory PLAs run $0.025–$0.032/g in the US, and require slower outer-wall speeds (45–60 mm/s) to keep their metallic sheen uniform. That means machine time—not plastic weight—drives your real cost."
+    },
+    {
+      "type": "h2",
+      "text": "Unit & Batch Cost Breakdown for a 15-Table Wedding Order"
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Wedding Print Cost Breakdown (Silk PLA @ $0.028/g)",
+      "headers": ["Order Item", "Filament & Time", "Material + Power + Wear", "CAD & QC Labor ($35/hr)", "Total COGS", "Suggested Price"],
+      "rows": [
+        ["Single Custom Script Cake Topper", "22g / 1.1 hrs", "$0.62 + $0.03 + $0.83 = $1.48", "18 min ($10.50)", "$11.98", "$29.00–$36.00"],
+        ["1x Arched Table Number + Base", "42g / 1.6 hrs", "$1.18 + $0.04 + $1.20 = $2.42", "4 min ($2.33)", "$4.75", "$12.50–$16.00"],
+        ["15-Table Set (Batched 5/Plate)", "630g / 22 hrs", "$17.64 + $0.55 + $16.50 = $34.69", "45 min ($26.25)", "$60.94", "$175.00–$220.00"],
+        ["Place Card Holders (50-Pack)", "350g / 11 hrs", "$9.80 + $0.28 + $8.25 = $18.33", "25 min ($14.58)", "$32.91", "$89.00–$115.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Always Print Two Cake Toppers",
+      "text": "Thin cursive cake toppers break easily during shipping or cake insertion. Print a spare unbranded or identical backup for $1.48 in COGS and include it in the box—or charge $8 for a 'Reception Backup Topper' upsell.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Price Customization, Proofs, and Rush Deadlines"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Set a flat $12–$15 typography setup fee for custom last names or monograms, which covers 15 minutes of SVG-to-STL extrusion and sending one digital proof.",
+        "Cap free font revisions at two rounds; bill $10 per additional proof change so indecisive clients do not erase your profit.",
+        "Add a mandatory 25%–35% rush fee for orders needed within 10 business days to cover overnight plate dedication and Priority Mail shipping.",
+        "Include food-safe HDPE/PETG sleeve tubes or clear acrylic dowels ($0.25 each) for cake topper stakes so raw PLA never touches buttercream."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Pairing 3D Prints with Laser-Cut Acrylic"
+    },
+    {
+      "type": "p",
+      "text": "Many top US Etsy wedding shops 3D print weighted fluted bases ($1.10 COGS) and slot in laser-cut mirrored acrylic numbers. This cuts printer bed time by 60% per order and justifies a $18–$24 per-table retail price."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost in filament to 3D print 20 wedding table numbers?",
+      "a": "At 40g–45g per arched number and base using $28/kg silk PLA, 20 table numbers use about 850g of filament—roughly $23.80 in plastic, plus ~$20 in machine wear and electricity."
+    },
+    {
+      "q": "Can you put a 3D printed PLA cake topper directly into a wedding cake?",
+      "a": "Raw FDM prints have microscopic layer lines that trap bacteria and may use non-food-safe pigments. Best practice is wrapping the stake in food-safe barrier film or gluing a food-grade acrylic dowel onto the back."
+    },
+    {
+      "q": "What is a fair rush fee for custom wedding 3D prints?",
+      "a": "Charge a 25%–35% rush surcharge (minimum $15) for orders requiring delivery in under 10 business days, plus actual USPS Priority Mail Express or UPS 2nd Day Air postage."
+    }
+  ]
+}

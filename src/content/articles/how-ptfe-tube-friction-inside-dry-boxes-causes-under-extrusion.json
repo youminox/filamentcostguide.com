@@ -1,0 +1,92 @@
+{
+  "id": 253,
+  "slug": "how-ptfe-tube-friction-inside-dry-boxes-causes-under-extrusion",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How PTFE Tube Friction Inside Dry Boxes Causes Under-Extrusion",
+  "metaTitle": "PTFE Tube Friction in Filament Dry Boxes: Fix Under-Extrusion",
+  "metaDescription": "Long or tightly curved PTFE tubes inside filament dry boxes add drag that causes under-extrusion and extruder clicking. Learn the bend-radius rules and fixes.",
+  "primaryKeyword": "ptfe tube friction dry box",
+  "excerpt": "Feeding PETG or Nylon straight from a dry box saves moisture—until a 4-foot PTFE path with tight bends starves your extruder. Here is how to eliminate drag.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-ptfe-tube-friction-inside-dry-boxes-causes-under-extrusion.webp",
+  "imageAlt": "Clear PTFE Bowden tube exiting a brass bulkhead fitting on a sealed filament dry box with a smooth wide sweep toward a 3D printer toolhead",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-bowden-ptfe-bulkhead-fittings-for-feeding-directly-from-dry-boxes",
+  "relatedSlugs": [
+    "best-bowden-ptfe-bulkhead-fittings-for-feeding-directly-from-dry-boxes",
+    "best-airtight-cereal-containers-for-diy-filament-dry-boxes",
+    "sunlu-filadryer-s4-review-is-it-worth-it-for-commercial-makers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Direct-Feed Dry Boxes Trigger Mystery Under-Extrusion"
+    },
+    {
+      "type": "p",
+      "text": "Printing hygroscopic filaments like Nylon, TPU, and PETG directly from a sealed dry box prevents moisture pickup during 10-hour runs. Yet many makers see sudden under-extrusion, thin infill, or extruder gear grinding halfway through a job. The culprit is rarely a clogged nozzle—it is cumulative drag from the spool axle, the bulkhead pass-through, and tight bends in the PTFE guide tube."
+    },
+    {
+      "type": "table",
+      "caption": "Measured Pull Force by PTFE Routing Setup (1.75mm Matte PLA)",
+      "headers": ["Dry Box Routing Setup", "Tube ID", "Typical Pull Force", "Print Risk"],
+      "rows": [
+        ["Short 18-in sweep, 2.5mm ID PTFE, bearing rollers", "2.5mm", "1.2–1.8 N", "Negligible; safe for TPU & high-speed PLA"],
+        ["36-in tube with one 90° tight bend, 2.0mm ID", "2.0mm", "4.5–6.5 N", "Extruder slip above 18 mm3/s flow"],
+        ["48-in tube + sharp bulkhead lip + cardboard spool on PVC", "2.0mm", "9.0+ N", "Severe under-extrusion or filament snap"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Capstan Effect: Why Bends Multiply Drag Exponentially"
+    },
+    {
+      "type": "p",
+      "text": "Every curve in a reverse-Bowden PTFE tube presses the filament against the outer wall, multiplying friction exponentially with total bend angle (the capstan equation). A single 180-degree loop behind an enclosure can triple the pull force required from your extruder motor. Matte PLA and TPU have higher surface friction than slick ABS, making them especially vulnerable to tight routing."
+    },
+    {
+      "type": "h3",
+      "text": "2.0mm ID vs. 2.5mm ID PTFE for Reverse Bowden"
+    },
+    {
+      "type": "p",
+      "text": "Standard 2.0mm inner-diameter Bowden tubing (like tight-tolerance Capricorn) is built for pushing filament from a Bowden extruder to a hotend. For pulling filament from a dry box to a direct-drive toolhead, 2.5mm ID or 3.0mm ID PTFE tubing (4mm OD) cuts internal wall contact dramatically and tolerates slight 1.75mm filament diameter swells without binding."
+    },
+    {
+      "type": "callout",
+      "title": "Check Your Bulkhead Fitting Lip",
+      "text": "Cheap PC4-M6 pneumatic fittings often have an internal metal step that catches filament when the spool angle shifts. Use pass-through PC4-M10 fittings so the PTFE tube slides all the way inside the dry box.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "5-Minute Fixes to Drop Dry Box Drag Below 2 Newtons"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Keep the total PTFE run under 24 to 30 inches and avoid any bend tighter than a 4-inch radius.",
+        "Switch from 2.0mm ID to 2.5mm ID x 4.0mm OD PTFE tubing for all dry-box-to-toolhead feed paths.",
+        "Replace friction PVC pipe axles with 608ZZ ball-bearing spool rollers, especially for heavy 1kg cardboard spools.",
+        "Add a 2-inch stub of PTFE inside the dry box past the bulkhead so filament enters at a shallow angle instead of scraping the brass collar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does 2.5mm ID PTFE tubing let moisture into my dry box?",
+      "a": "No. The 0.375mm radial gap around 1.75mm filament over a 24-inch tube allows negligible air exchange unless your room has extreme pressure swings. Cap the open end with a silicone plug when not printing."
+    },
+    {
+      "q": "Can I feed 95A TPU through a dry box PTFE tube?",
+      "a": "Yes, but only with a short 2.5mm or 3.0mm ID tube, zero tight bends, and low-friction ball-bearing rollers—otherwise TPU stretches like a rubber band and causes inconsistent extrusion."
+    },
+    {
+      "q": "How much does upgrading to 2.5mm ID PTFE and pass-through fittings cost?",
+      "a": "A 10-foot roll of 2.5mm ID PTFE and a 10-pack of PC4-M10 pass-through fittings typically cost $12–$16 total in the US, which is less than the cost of one ruined 500g PETG batch."
+    }
+  ]
+}

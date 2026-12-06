@@ -1,0 +1,84 @@
+{
+  "id": 312,
+  "slug": "how-to-use-plapetg-dual-material-support-interface-for-zero-scar-bottoms",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Use PLA/PETG Dual-Material Support Interface for Zero-Scar Bottoms",
+  "metaTitle": "PLA/PETG Support Interface for Zero-Scar Overhangs (2026)",
+  "metaDescription": "Use PETG as a zero-gap support interface for PLA (and vice versa) on AMS/MMU printers. Includes purge math, Z-distance = 0, and labor savings.",
+  "primaryKeyword": "pla petg support interface trick",
+  "excerpt": "PLA and PETG refuse to weld together. By printing just the 2-layer support roof in the opposite plastic at 0.00mm Z-distance, overhangs look like top surfaces.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-use-plapetg-dual-material-support-interface-for-zero-scar-bottoms.webp",
+  "imageAlt": "Close-up of a smooth black PLA overhang after peeling away a contrasting white PETG support interface layer cleanly with flush cutters",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-flush-cutters-for-clean-3d-print-support-removal",
+  "relatedSlugs": [
+    "best-flush-cutters-for-clean-3d-print-support-removal",
+    "using-support-interface-z-distance-tuning-to-slash-post-processing-time",
+    "how-to-remove-tree-supports-cleanly-without-gouging-outer-walls"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why PLA and PETG Make Ideal Dissimilar Support Interfaces"
+    },
+    {
+      "type": "p",
+      "text": "Water-soluble PVA costs $55–$85/kg and absorbs humidity fast enough to jam Bowden tubes overnight. Standard PETG costs $16–$22/kg, stays shelf-stable, and—most importantly—chemically refuses to fuse to PLA at normal printing temperatures. If you own an AMS, MMU, or dual-extruder printer, printing the main support towers in cheap PLA and swapping only the 2–3 interface roof layers to PETG lets you set Top Z Distance to 0.00mm for glass-flat overhangs."
+    },
+    {
+      "type": "table",
+      "caption": "Dual-Material Support Interface Economics (200g Part, 4 Interface Swaps)",
+      "headers": ["Interface Material", "Spool Cost / kg", "Interface Purge + Used", "Cost / Part", "Underside Quality"],
+      "rows": [
+        ["Same-Material PLA (0.22mm Z-gap)", "$18.00", "0g swap waste", "$0.00 extra", "Slightly stringy bridges, 10 min sanding"],
+        ["PETG Interface on PLA (0mm Z-gap)", "$19.00", "~8g (incl. high flush)", "$0.15", "Flat, crisp bottom, 30 sec peel"],
+        ["PVA Soluble Support", "$68.00", "~12g + soak time", "$0.82 + 4h soak", "Smooth, zero tool marks"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Exact Slicer Settings (And the One Purge Mistake That Ruin Prints)"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Assign PETG ONLY to 'Support/raft interface'",
+          "text": "Leave 'Support/raft base' set to your main PLA filament so the printer only swaps materials at the top 2–3 contact layers, not on every single layer."
+        },
+        {
+          "name": "Set Top Z Distance to 0.00mm and Top Interface Spacing to 0.00mm",
+          "text": "Because PETG won't bond to PLA, you want a 100% solid, zero-gap roof supporting the overhang directly."
+        },
+        {
+          "name": "Increase Flushing Volumes between PLA and PETG to 600–800 mm³",
+          "text": "This is critical: even 2% leftover PETG contamination inside your nozzle will weaken the next PLA layer line and cause the part to snap right above the support height."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Works in Reverse Too: PLA Interface Under PETG",
+      "text": "If your functional part is PETG, set the support interface to cheap PLA. Just remember to set the nozzle flush volume high (700+ mm³) and slow down the first model layer over the interface to 40mm/s.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did my PLA part split horizontally right at the layer where PETG support ended?",
+      "a": "Insufficient nozzle flushing left trace PETG mixed into the PLA perimeter. Increase your slicer's flushing volume multiplier to 1.5x or set PETG-to-PLA flush to at least 650 mm³."
+    },
+    {
+      "q": "Can I use PLA/PETG support interfaces on a single-nozzle printer without an AMS?",
+      "a": "Only manually via a pause-at-layer filament swap for flat single-height overhangs; for complex organic overhangs with multiple Z-heights, an automated changer or dual extruder is required."
+    },
+    {
+      "q": "Do I still need flush cutters to remove a PETG interface from PLA?",
+      "a": "Often it peels off with fingernails or a plastic scraper, though micro flush cutters help lift the starting corner cleanly on recessed pockets."
+    }
+  ]
+}

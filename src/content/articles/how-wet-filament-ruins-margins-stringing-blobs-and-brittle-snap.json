@@ -1,0 +1,83 @@
+{
+  "id": 221,
+  "slug": "how-wet-filament-ruins-margins-stringing-blobs-and-brittle-snap",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How Wet Filament Ruins Margins: Stringing, Blobs, and Brittle Snap",
+  "metaTitle": "How Wet Filament Ruins 3D Print Margins (Failure Math 2026)",
+  "metaDescription": "See how moisture-absorbed PLA, PETG, and TPU cause stringing, steam blobs, weak layer adhesion, and brittle filament snaps—and calculate the true cost to US shops.",
+  "primaryKeyword": "how wet filament increases print failures",
+  "excerpt": "Wet filament doesn't just make ugly wisps. It causes brittle snaps mid-print, weak layer bonds, and 20 minutes of extra cleanup labor per order.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-wet-filament-ruins-margins-stringing-blobs-and-brittle-snap.webp",
+  "imageAlt": "Close-up of a stringy, blob-covered wet PETG print beside a clean dried PETG part and a 4-spool filament dryer",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-4-spool-filament-dryers-for-small-print-farms",
+  "relatedSlugs": [
+    "how-much-electricity-does-a-filament-dryer-use-per-drying-cycle",
+    "how-to-tell-if-pla-has-absorbed-too-much-moisture-before-printing",
+    "best-4-spool-filament-dryers-for-small-print-farms"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Physics of Steam Bubbles Inside a 215°C Nozzle"
+    },
+    {
+      "type": "p",
+      "text": "Most 3D printing polymers—especially PETG, TPU, Nylon, and even standard PLA—are hygroscopic, meaning they pull water molecules from humid workshop air. When wet filament enters a 215°C–260°C hotend, trapped water flashes instantly into expanding steam. You hear faint popping or crackling, and that steam forces molten plastic to ooze uncontrollably during travel moves."
+    },
+    {
+      "type": "table",
+      "caption": "How Moisture Defects Destroy Commercial Print Margins (12-Part PETG Batch)",
+      "headers": ["Failure Mode", "What Happens", "Added Shop Cost / Batch", "Margin Impact"],
+      "rows": [
+        ["Heavy Stringing & Zits", "Operator spends 18 min heat-gunning & trimming wisps", "+$9.00 labor (@ $30/hr)", "Cuts net profit by 25%–40%"],
+        ["Brittle PLA Spool Snap", "Filament snaps in Bowden tube at hour 6 overnight", "$4.20 scrap + 6 lost hrs", "Wipes out entire job profit"],
+        ["Steam-Weakened Layers", "Functional bracket delaminates under client torque test", "$32.00 full reprint + reship", "Risks losing repeat B2B buyer"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why 'Living in a Dry State' Isn't Enough for PETG and TPU"
+    },
+    {
+      "type": "p",
+      "text": "In coastal US states like Florida, Louisiana, or Texas (60%–85% RH), an open PETG or TPU spool can absorb enough moisture to string noticeably within 24–48 hours. Even in dry Arizona or Colorado workshops, spools frequently arrive already damp from humid overseas factory cooling baths or pinholed vacuum bags."
+    },
+    {
+      "type": "callout",
+      "title": "Drying Costs $0.05; Reprinting Costs $15.00+",
+      "text": "A 6-hour cycle in a filament dryer uses roughly $0.04–$0.08 of US electricity. Skipping that cycle to save 6 cents risks a $15+ failed print and 20 minutes of post-processing labor.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3 Workshop Habits That Eliminate Moisture Scrap"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Pre-dry every newly opened PETG, TPU, and Nylon spool for 4–8 hours before its first commercial job.",
+        "Feed hygroscopic filaments directly from an active dryer or sealed cereal-box dry box via PTFE tubing during multi-day prints.",
+        "Store resting spools in gasket-sealed totes with indicating orange silica gel beads keeping internal humidity below 20% RH."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can wet PLA really snap inside the printer?",
+      "a": "Yes. Moisture causes hydrolytic degradation in PLA polymer chains, making the filament brittle so it snaps cleanly inside the reverse-Bowden tube or extruder when bent."
+    },
+    {
+      "q": "Does drying wet filament restore its original strength?",
+      "a": "For PETG, TPU, and Nylon, yes—removing water stops steam voids and restores full layer adhesion. Severely degraded, brittle PLA may remain slightly fragile even after drying, though drying prevents steam stringing."
+    },
+    {
+      "q": "How many failed prints does a 4-spool filament dryer need to prevent to pay for itself?",
+      "a": "At ~$130–$160 for a 4-spool dryer, preventing just 4 to 6 medium failed batches (or saving 5 hours of stringing cleanup labor) pays back the entire unit."
+    }
+  ]
+}

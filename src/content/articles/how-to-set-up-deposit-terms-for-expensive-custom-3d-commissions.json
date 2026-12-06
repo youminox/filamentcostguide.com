@@ -1,0 +1,101 @@
+{
+  "id": 126,
+  "slug": "how-to-set-up-deposit-terms-for-expensive-custom-3d-commissions",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Set Up Deposit Terms for Expensive Custom 3D Commissions",
+  "metaTitle": "How to Set Up Deposit Terms for Custom 3D Commissions (2026)",
+  "metaDescription": "Protect your US 3D print shop from ghosted custom orders with 50% upfront deposit math, milestone billing tiers, and clear cancellation clauses.",
+  "primaryKeyword": "deposit terms for custom 3d prints",
+  "excerpt": "Custom multi-plate 3D commissions tie up printers and specialty spools for days. Here is the exact deposit structure that protects your cash flow.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-set-up-deposit-terms-for-expensive-custom-3d-commissions.webp",
+  "imageAlt": "US maker reviewing a printed invoice and 50% deposit receipt beside a large multi-part custom 3D printed cosplay helmet on a workbench",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "how-to-price-large-multi-plate-3d-prints-that-take-3-days",
+    "how-to-charge-for-cad-design-and-stl-modification-time"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Zero-Deposit Custom 3D Orders Destroy Print Farm Cash Flow"
+    },
+    {
+      "type": "p",
+      "text": "When a local client or online buyer commissions a $350 architectural model or a $480 full-size prop helmet, you immediately commit two non-refundable resources: specialty filament you may not stock in bulk, and 40 to 80 hours of machine capacity. If that buyer disappears halfway through plate four, you are stuck with a half-finished custom part that nobody else will ever buy."
+    },
+    {
+      "type": "p",
+      "text": "Requiring a structured deposit before hitting 'Print' filters out tire-kickers and covers your hard material, electricity, and setup labor from day one."
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Deposit Tiers for US Custom 3D Print Commissions",
+      "headers": ["Order Value", "Upfront Deposit", "Milestone / Progress Check", "Final Balance Due"],
+      "rows": [
+        ["Under $75", "100% upfront", "None (ship on completion)", "$0 at pickup/ship"],
+        ["$75 – $249", "50% non-refundable", "Photo of raw off-plate parts", "50% prior to shipping"],
+        ["$250 – $799", "50% non-refundable", "CAD approval + mid-print photo", "50% prior to shipping"],
+        ["$800+ (B2B / Props)", "40% / 30% / 30% split", "30% after first-article test", "30% on final QC sign-off"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Calculate Your Non-Refundable Deposit Floor"
+    },
+    {
+      "type": "p",
+      "text": "Your deposit should never be an arbitrary guess—it must at minimum exceed your sunk out-of-pocket costs plus 100% of any custom CAD or slicing prep. For example, on a $320 commission requiring 3.5 kg of specialty PETG ($84), 2 hours of CAD cleanup ($110), and 45 hours of machine time, your sunk cost before finishing is $194. A 50% deposit ($160) plus a $35 CAD setup fee ensures you never lose money if the client cancels mid-print."
+    },
+    {
+      "type": "callout",
+      "title": "Never Ship Without Cleared Final Payment",
+      "text": "Always collect the remaining 50% balance after sending final QC photos and before handing the box to USPS, UPS, or a local courier. Once a custom part leaves your shop, leverage drops to zero.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Deposit Workflow for Small US Print Shops"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Separate CAD design fees from print production",
+          "text": "Bill 100% of custom modeling or STL repair upfront as a non-refundable engineering fee so you are paid even if the client changes direction."
+        },
+        {
+          "name": "Send a written quote with a 7-day expiration",
+          "text": "Include filament color, layer height, estimated lead time, and your cancellation policy in plain English inside your quoting software or PDF invoice."
+        },
+        {
+          "name": "Lock the print queue only after payment clears",
+          "text": "Do not order specialty spools or reserve build plates on verbal promises; start the clock only when the deposit hits Stripe, Square, or QuickBooks."
+        },
+        {
+          "name": "Send a mid-production photo before final assembly",
+          "text": "Sharing a quick workbench photo builds client excitement and makes collecting the remaining 50% balance effortless."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a custom 3D print deposit be non-refundable?",
+      "a": "Yes. State clearly on the invoice that the 50% deposit covers custom material procurement and dedicated printer scheduling, making it non-refundable once slicing or printing begins."
+    },
+    {
+      "q": "What if a customer refuses to pay a 50% deposit on a $400 order?",
+      "a": "Politely explain that custom parts cannot be resold to other buyers. If they still refuse, offer to print a smaller paid test section first or walk away—unfunded custom orders are the #1 source of shop write-offs."
+    },
+    {
+      "q": "Which payment tools work best for split deposits in the US?",
+      "a": "Square Invoices, Stripe Payment Links, and Wave or QuickBooks Online let you send a 50% deposit link and automatically generate the remaining 50% balance invoice upon completion."
+    }
+  ]
+}

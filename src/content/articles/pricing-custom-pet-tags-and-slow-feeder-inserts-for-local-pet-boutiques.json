@@ -1,0 +1,84 @@
+{
+  "id": 380,
+  "slug": "pricing-custom-pet-tags-and-slow-feeder-inserts-for-local-pet-boutiques",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "Pricing Custom Pet Tags and Slow-Feeder Inserts for Local Pet Boutiques",
+  "metaTitle": "Pricing 3D Printed Pet Tags & Slow-Feeder Inserts (2026)",
+  "metaDescription": "Learn wholesale and retail pricing math for 3D printed pet ID tags and slow-feeder bowl inserts sold through US local pet boutiques.",
+  "primaryKeyword": "pricing 3d printed pet accessories",
+  "excerpt": "Local pet boutiques want 45%–50% wholesale margins. Here is how to build multi-color tags and TPU slow-feeder inserts that still leave you $8–$14 net per unit.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/pricing-custom-pet-tags-and-slow-feeder-inserts-for-local-pet-boutiques.webp",
+  "imageAlt": "Colorful 3D printed pet ID tags with stainless split rings and a flexible TPU slow-feeder bowl insert on a US workshop counter",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-3d-printers-for-starting-a-profitable-etsy-print-shop",
+  "relatedSlugs": [
+    "best-3d-printers-for-starting-a-profitable-etsy-print-shop",
+    "best-multi-color-ams-3d-printers-for-high-margin-custom-orders",
+    "how-to-price-multi-color-3d-printed-fridge-magnets-and-coasters-in-bulk"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Boutique Wholesale Math: Keystone Pricing (50% Off Retail)"
+    },
+    {
+      "type": "p",
+      "text": "Independent US pet boutiques typically expect 'keystone' wholesale pricing—paying you 50% of the suggested retail price (MSRP) so they can double their money. If a slow-feeder insert retails for $24.00, the boutique expects to pay $12.00. To survive wholesale at 50% off, your landed COGS (filament, hardware, machine wear, and packaging) must stay under $4.50–$5.50 per unit."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Breakdown: Pet Tags vs. Slow-Feeder Inserts"
+    },
+    {
+      "type": "p",
+      "text": "Pet ID tags are ultra-lightweight (6g–10g) and batch 24+ per build plate, making them ideal for multi-color AMS filament swaps where purge waste is spread across 24 units. Slow-feeder inserts and lick-mat frames use 110g–180g of 95A TPU ($0.032/g) or virgin PETG ($0.026/g) and require heavier wall counts so aggressive chewers do not snap thin fins."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Pet Boutique Product Unit Economics",
+      "headers": ["Product", "Material & Hardware", "Print Time (Per Unit)", "Total COGS", "Wholesale Price (MOQ 10)", "Retail MSRP"],
+      "rows": [
+        ["Two-Tone PETG Pet ID Tag (Batched 24)", "8g PETG + SS Split Ring ($0.38)", "12 min", "$1.15", "$6.00", "$12.00–$14.00"],
+        ["TPU Quiet Collar Slide-On Tag", "12g 95A TPU ($0.42)", "18 min", "$1.45", "$7.00", "$14.00–$16.00"],
+        ["Small Slow-Feeder Bowl Insert (PETG)", "120g Virgin PETG ($3.12)", "3.5 hrs", "$5.95", "$12.50", "$24.95"],
+        ["Large Suction-Base Lick Mat Frame", "175g TPU + 4 Suction Cups ($1.20)", "5.2 hrs", "$9.40", "$18.50", "$36.95"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Keep AMS Purge Waste Under Control",
+      "text": "Printing a single 2-color pet tag wastes ~18g of purge poop for an 8g tag. Always batch 20–30 tags on one plate or use a manual filament-swap pause at layer height so material waste stays under $0.05 per tag.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Safety, Hardware, and Display Packaging Tips"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use 304 stainless steel split rings ($0.14 each in 100-packs) instead of cheap zinc-plated rings that rust after one rainy walk.",
+        "For slow-feeder inserts, print with 100% infill or 5+ perimeters and 0.6mm nozzles so there are no hollow gaps where kibble moisture can harbor mold.",
+        "Package tags on 3x4 kraft pegboard cards ($0.12 each) so boutiques can hang them immediately near the register."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What filament is safest for 3D printed dog slow-feeder inserts?",
+      "a": "Unpigmented or food-contact-certified virgin PETG and 95A TPU are the most common choices. Always instruct pet owners to hand-wash in warm soapy water (not high-temp dishwasher sanitize cycles) and discard if chewed."
+    },
+    {
+      "q": "How do I pitch custom pet tags to local pet boutiques?",
+      "a": "Offer a low-risk starter pack: 15 pre-printed city/neighborhood-themed tags ('Austin Pup', 'Denver Trail Dog') on a free 3D printed countertop display stand for $90 wholesale ($180–$210 retail value)."
+    },
+    {
+      "q": "Can I print TPU slow feeders on a standard bed-slinger printer?",
+      "a": "Yes, a direct-drive extruder handles 95A TPU reliably at 35–45 mm/s. Avoid Bowden-tube printers for flexible TPU unless you upgrade to a direct-drive hotend."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": 283,
+  "slug": "why-copper-nozzles-excel-for-high-speed-petg-without-heat-loss",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "Why Copper Nozzles Excel for High-Speed PETG Without Heat Loss",
+  "metaTitle": "Why Plated Copper Nozzles Excel for High-Speed PETG Printing",
+  "metaDescription": "Copper conducts heat 3x faster than brass and 15x faster than hardened steel. See how plated copper prevents matte, weak PETG layers at high speeds.",
+  "primaryKeyword": "plated copper nozzle thermal conductivity",
+  "excerpt": "PETG loses layer strength fast when nozzle temperature sags during infill. Here is the thermal conductivity math behind plated copper nozzles.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-copper-nozzles-excel-for-high-speed-petg-without-heat-loss.webp",
+  "imageAlt": "Plated copper 3D printer nozzle installed in a high-speed hotend printing translucent blue PETG parts",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-plated-copper-nozzles-for-high-temp-petg-and-asa-printing",
+  "relatedSlugs": [
+    "best-plated-copper-nozzles-for-high-temp-petg-and-asa-printing",
+    "why-hardened-steel-nozzles-need-5c-to-10c-higher-temperature",
+    "why-printing-too-fast-creates-weak-matte-layer-bonds-on-functional-parts"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Thermal Bottleneck in High-Speed PETG"
+    },
+    {
+      "type": "p",
+      "text": "PETG is unforgiving when it cools prematurely. Unlike PLA, which still bonds reasonably well across a 10C temperature dip, PETG printed below its optimal melt window turns cloudy, brittle, and prone to snapping along layer lines. On high-speed printers running 150–250 mm/s infill, cold filament rushing into the hotend absorbs heat faster than slow-conducting nozzle metals can replace it."
+    },
+    {
+      "type": "table",
+      "caption": "Nozzle Metal Thermal Conductivity & High-Speed PETG Performance",
+      "headers": ["Nozzle Material", "Thermal Conductivity (W/m·K)", "Safe PETG Flow (0.4mm)", "Non-Stick Surface", "Typical US Price"],
+      "rows": [
+        ["Plated Copper (CuCrZr)", "~330 W/m·K", "18–22 mm3/s", "Excellent (nickel-plated)", "$10–$18"],
+        ["Standard Brass (C360)", "~115 W/m·K", "13–16 mm3/s", "Moderate (PETG sticks)", "$2–$5"],
+        ["Hardened Steel", "~20–25 W/m·K", "10–13 mm3/s", "Moderate (needs +8C)", "$8–$15"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Two Advantages Beyond Raw Heat Transfer"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Non-stick nickel plating: Raw brass grabs molten PETG wisps and drags them into charred blobs on top surfaces. Nickel-plated copper sheds stray PETG cleanly, cutting failed-print scrap on long unattended overnight runs.",
+        "Higher temperature ceiling (up to 500C): Brass softens above 300C, whereas CuCrZr copper alloys keep full hardness for PETG, ASA, polycarbonate, and PEEK."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Copper Is NOT for Carbon-Fiber PETG",
+      "text": "Nickel plating resists mild wear, but glass-fiber or carbon-fiber PETG will still bore out a copper orifice within 1–2kg. Save plated copper for unfilled PETG, PLA, and ASA, and use hardened steel or tungsten carbide for CF blends.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Workshop ROI on a $14 Plated Copper Nozzle"
+    },
+    {
+      "type": "p",
+      "text": "If a $14 plated copper nozzle prevents just one 180g PETG enclosure failure ($4.50 filament + 5 hours of lost machine time worth $12.50), it pays for itself on the very first saved print. For shops selling functional PETG brackets, it is one of the highest-ROI $15 upgrades available."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to lower my PETG temperature when switching from brass to plated copper?",
+      "a": "Often by 3C–5C, yes. Because copper transfers heat more efficiently into the filament core, 240C on copper can flow like 245C on brass."
+    },
+    {
+      "q": "Can I clean a plated copper nozzle with a brass wire brush?",
+      "a": "Use a soft brass brush gently while warm, or better yet, wipe with a folded cotton shop rag. Aggressive steel wire brushes can scratch off the thin nickel plating."
+    },
+    {
+      "q": "Is plated copper worth it for standard PLA too?",
+      "a": "Yes—if you print PLA above 180 mm/s. At slower 60 mm/s speeds on older printers, standard brass performs almost identically."
+    }
+  ]
+}

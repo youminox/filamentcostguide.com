@@ -1,0 +1,106 @@
+{
+  "id": 128,
+  "slug": "how-to-price-wholesale-3d-prints-for-local-retail-boutiques",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Price Wholesale 3D Prints for Local Retail Boutiques",
+  "metaTitle": "How to Price Wholesale 3D Prints for Retail Boutiques (2026)",
+  "metaDescription": "Learn keystone 50% wholesale pricing math for 3D printed products, minimum order quantities, and how to keep 45%+ gross margin selling to US shops.",
+  "primaryKeyword": "wholesale pricing for 3d printed products",
+  "excerpt": "Local boutiques expect 50% off MSRP. If your retail price doesn't leave room for wholesale discounts, you will lose money on every shelf restock.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-wholesale-3d-prints-for-local-retail-boutiques.webp",
+  "imageAlt": "Rows of neatly boxed and barcoded 3D printed planters and desk organizers ready for wholesale delivery to a local US boutique",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-barcode-and-qr-inventory-scanners-for-print-farm-orders",
+  "relatedSlugs": [
+    "best-barcode-and-qr-inventory-scanners-for-print-farm-orders",
+    "bulk-discount-tiers-how-to-price-10-50-and-100-unit-print-batches",
+    "how-to-price-craft-fair-booth-inventory-for-weekend-maker-markets"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Keystone Rule: Why Boutiques Demand 50% Off MSRP"
+    },
+    {
+      "type": "p",
+      "text": "US brick-and-mortar gift shops, plant boutiques, and hobby stores almost universally operate on 'keystone' pricing: they buy inventory from makers at 50% of the suggested retail price (MSRP) so they can cover store rent, staff, and card processing fees. If you sell a 3D printed geometric planter on Etsy for $24.00, a boutique buyer will expect to pay $12.00 per unit."
+    },
+    {
+      "type": "p",
+      "text": "If your true landed cost to print, clean, and package that planter is $9.50, selling wholesale at $12.00 leaves you just $2.50 per unit—barely enough to cover a single failed print. To wholesale profitably, you must design your MSRP backward from your batch production cost."
+    },
+    {
+      "type": "table",
+      "caption": "Profitable Wholesale vs. Retail Pricing Math (85g Matte PLA Planter)",
+      "headers": ["Pricing Metric", "Single-Unit Cost", "Batch of 24 (Nested)", "Wholesale Price (50% MSRP)", "Direct Retail MSRP"],
+      "rows": [
+        ["Filament (85g + waste)", "$2.15", "$1.75 (bulk spool)", "$1.75", "$1.75"],
+        ["Machine + Power (2.2 hrs)", "$2.20", "$1.35 (full plate)", "$1.35", "$1.35"],
+        ["Labor + Hangtag / Box", "$3.00", "$1.40 (batch pack)", "$1.40", "$1.40"],
+        ["Total Landed Cost", "$7.35", "$4.50", "$4.50", "$4.50"],
+        ["Selling Price & Margin", "N/A", "N/A", "$12.00 (62.5% gross)", "$24.00 (81.2% gross)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Setting Minimum Order Quantities (MOQs) That Protect Your Time"
+    },
+    {
+      "type": "p",
+      "text": "Wholesale only works when build plate nesting and batch packing lower your per-unit cost by 30%–45%. Never give wholesale pricing on 2 or 3 pieces. Set clear guardrails:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Opening Order Minimum: $200 to $300 total (or at least 12 units per SKU/color) so you can fill entire build plates.",
+        "Reorder Minimum: $150 total, using existing sliced G-code profiles with zero custom color swaps.",
+        "Payment Terms: Net-0 (paid on delivery or prior to shipment) for new boutiques; Net-15 only after 3 successful reorders."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Avoid Consignment When Possible",
+      "text": "In consignment, you only get paid after an item sells—meaning your filament and printer hours sit on someone else's shelf for months. Offer a firm 50% wholesale price with a $200 MOQ instead.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Wholesale Line Sheet Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pick 5 to 8 fast-printing, low-support SKUs",
+          "text": "Choose items that nest tightly on your build plate and require less than 60 seconds of post-processing per piece."
+        },
+        {
+          "name": "Verify a 50%+ gross margin at the wholesale price",
+          "text": "Aim for your wholesale price to be at least 2.2x to 2.5x your batch production cost (for example, $4.80 cost -> $12.00 wholesale -> $24.00 MSRP)."
+        },
+        {
+          "name": "Add retail-ready barcodes and care cards",
+          "text": "Boutiques love products they can scan and shelve immediately; include a SKU sticker and a simple care note ('Keep out of hot cars / direct sun' for PLA)."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What if my 3D print can't be sold at 50% off MSRP?",
+      "a": "Either raise your retail MSRP so it supports a 2x–2.5x wholesale markup, or keep that item as a direct-to-consumer (Etsy/website) exclusive. Not every 3D print is suited for retail wholesale."
+    },
+    {
+      "q": "Should I charge wholesale buyers for shipping?",
+      "a": "Yes. Standard US wholesale terms are FOB Origin, meaning the boutique pays actual UPS Ground or USPS Priority shipping costs on top of the wholesale invoice."
+    },
+    {
+      "q": "Do I charge sales tax on wholesale 3D print orders?",
+      "a": "Usually no, provided the retail store gives you a valid state Resale Certificate on file before you invoice them."
+    }
+  ]
+}

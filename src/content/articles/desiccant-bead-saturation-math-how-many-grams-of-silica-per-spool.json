@@ -1,0 +1,84 @@
+{
+  "id": 243,
+  "slug": "desiccant-bead-saturation-math-how-many-grams-of-silica-per-spool",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Desiccant Bead Saturation Math: How Many Grams of Silica Per Spool?",
+  "metaTitle": "How Many Grams of Silica Gel Per Filament Spool? (2026 Math)",
+  "metaDescription": "Use exact adsorption math to size silica gel desiccant for 4L cereal boxes, 60qt gasket totes, and AMS units—stop under-sizing tiny 10g packets.",
+  "primaryKeyword": "how much silica gel per filament spool",
+  "excerpt": "A single 10g factory silica packet saturates in days inside a 4L dry box. Here is the exact gram-per-spool math for 3 to 6 months of protection.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/desiccant-bead-saturation-math-how-many-grams-of-silica-per-spool.webp",
+  "imageAlt": "Digital gram scale measuring 50 grams of orange indicating silica gel beads next to a 4L filament cereal box and a 60qt gasket tote",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-reusable-silica-gel-desiccant-beads-for-filament-storage",
+  "relatedSlugs": [
+    "best-reusable-silica-gel-desiccant-beads-for-filament-storage",
+    "how-to-recharge-indicating-silica-gel-beads-without-melting-plastic-pods",
+    "target-relative-humidity-20-rh-for-storing-opened-petg-and-tpu"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Those Free 10g Factory Packets Are Not Enough"
+    },
+    {
+      "type": "p",
+      "text": "Every new 1kg filament spool ships with a tiny 5g to 10g silica gel packet. While that packet is sized for a tightly evacuated factory Mylar bag, it is completely overwhelmed the moment you put the spool into a 4-liter cereal box or a 60-quart storage tote. Indicating silica gel adsorbs roughly 20%–25% of its dry weight in water before turning green—meaning a 10g packet holds only ~2.2g of water total."
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Silica Gel Grams by Container Size (For 3–6 Months at <20% RH)",
+      "headers": ["Storage Container", "Spool Capacity", "Recommended Silica Gel", "Water Capacity (~22%)", "Cost ($0.013/g Bulk)"],
+      "rows": [
+        ["Resealable Vacuum Bag", "1 spool", "25g–35g", "5.5g–7.7g", "$0.33–$0.46"],
+        ["4L Airtight Cereal Box", "1 spool", "40g–60g", "8.8g–13.2g", "$0.52–$0.78"],
+        ["Bambu AMS / 4-Spool Dry Box", "4 spools", "200g–250g", "44g–55g", "$2.60–$3.25"],
+        ["60qt Gasket Storage Tote", "10–12 spools", "350g–500g", "77g–110g", "$4.55–$6.50"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 50g-Per-Spool Rule of Thumb"
+    },
+    {
+      "type": "p",
+      "text": "For active workshop containers that you open weekly, budget 40g to 50g of orange indicating silica gel per 1kg spool. That gives you enough adsorption buffer to handle repeated lid openings in a 55% RH room without constantly baking beads every two weeks."
+    },
+    {
+      "type": "callout",
+      "title": "Surface Area Matters as Much as Weight",
+      "text": "50g of silica gel packed into a thick, solid-walled plastic cylinder takes 3x longer to drop box humidity than 50g spread across a wide, vented mesh tray or breathable organza bag.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "How Opening a Dry Box Affects Saturation"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Each time you open a 60qt tote in a 65% RH room, ~0.8g–1.2g of water vapor rushes in.",
+        "Cardboard spools inside the tote can release another 5g–15g of moisture if they weren't pre-dried.",
+        "Using 400g of beads in a 10-spool tote absorbs dozens of lid openings before needing a 90-minute oven recharge."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put too much silica gel in a filament dry box?",
+      "a": "No. Extra silica gel simply extends the time between oven recharges and pulls the container back down to <15% RH faster after you open the lid."
+    },
+    {
+      "q": "Should I buy 1–2mm or 3–5mm silica gel beads?",
+      "a": "3–5mm beads are much easier to handle in 3D-printed pods because they don't fall through 1.5mm–2mm ventilation slots and create less dust."
+    },
+    {
+      "q": "Is activated alumina or molecular sieve better than silica gel?",
+      "a": "Molecular sieves reach even lower humidity (<5% RH) for Nylon, but they require 250°C–300°C to recharge—too hot for standard home ovens or plastic pods. Orange silica gel is far more practical for 95% of workshops."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": 212,
+  "slug": "comparing-single-phase-workshop-wiring-costs-for-scaling-past-10-printers",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "Comparing Single-Phase Workshop Wiring Costs for Scaling Past 10 Printers",
+  "metaTitle": "Wiring a US Workshop for 10+ 3D Printers: 120V vs 240V Costs",
+  "metaDescription": "Compare US electrician costs for dedicated 20A 120V circuits, 240V subpanels, and metered PDUs when scaling a 3D print farm past 10 machines.",
+  "primaryKeyword": "wiring workshop for 10 3d printers",
+  "excerpt": "A single 15A household breaker maxes out fast once you pass 6–8 printers, especially during simultaneous warm-up. Here is what upgrading your shop power costs.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/comparing-single-phase-workshop-wiring-costs-for-scaling-past-10-printers.webp",
+  "imageAlt": "Licensed US garage workshop wall with labeled 20A dedicated duplex outlets and heavy-duty rack-mount surge PDUs for 12 3D printers",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-surge-protectors-for-multi-printer-print-farm-racks",
+  "relatedSlugs": [
+    "how-many-3d-printers-can-safely-run-on-one-15a-us-household-circuit",
+    "peak-warm-up-amps-vs-steady-print-amps-for-multi-printer-startup",
+    "best-surge-protectors-for-multi-printer-print-farm-racks"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 10 Printers Break Standard 120V/15A Room Circuits"
+    },
+    {
+      "type": "p",
+      "text": "In most US homes and small commercial bays, an entire spare bedroom or garage wall shares one 15A/120V breaker (1,800W peak, 1,440W continuous under the NEC 80% rule). While 10 printers at steady state might only pull 1,150W, hitting 'Print' on four AC-heated-bed CoreXY machines at the same time spikes past 3,400W and trips the breaker—ruining every active job in the room."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Electrician Cost Comparison for Scaling to 12–24 Printers",
+      "headers": ["Wiring Option", "Safe Continuous Capacity", "Printers Supported (Staggered Start)", "Typical US Installed Cost", "Amortized Cost / Printer / Mo (36 mos)"],
+      "rows": [
+        ["2× Dedicated 120V / 20A Circuits (12 AWG)", "3,840W total (1,920W each)", "10–14 Printers", "$450–$850", "$1.04–$1.97"],
+        ["60A 240V Garage Subpanel + 4× 20A Circuits", "7,680W+ usable", "18–26 Printers", "$1,400–$2,400", "$1.94–$3.33"],
+        ["240V / 30A L6-30R + Rack Metered PDU", "5,760W (24A @ 240V)", "16–22 Printers (auto-switching PSUs)", "$550–$950 + $180 PDU", "$1.26–$1.96"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "120V Dedicated 20A Circuits vs. a 240V Rack PDU"
+    },
+    {
+      "type": "p",
+      "text": "If your main breaker panel is in the garage, pulling two new 12 AWG 20A/120V circuits with commercial-grade duplex outlets is the fastest, lowest-cost upgrade. If your panel is far from the print room, running one 240V feeder to a subpanel (or a 30A L6-30R receptacle feeding a 240V metered PDU) cuts copper wire cost and voltage drop in half—provided your printers' power supplies support 100–240V auto-switching."
+    },
+    {
+      "type": "callout",
+      "title": "Verify AC Heated Bed Voltage Before Using 240V",
+      "text": "DC 24V printers (Mean Well PSUs) usually accept 110–240V automatically or via a side red switch. However, printers with 120V-only AC silicone bed heaters (common on US-spec Voron or Bambu Lab X1/P1 North American models) MUST stay on 120V circuits—never plug a 120V-only AC bed into 240V.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Checklist Before Calling a Licensed US Electrician"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Label every printer's steady-state watts and peak warm-up watts using a Kill-A-Watt or smart plug.",
+        "Ask for dedicated 20A circuits with 12 AWG Romex/MC cable and commercial-grade 20A receptacles—one circuit per steel rack.",
+        "Keep a 20%–30% capacity buffer for summer mini-split AC, filament dryers (300W–500W each), and HEPA air purifiers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to add a dedicated 20A outlet for 3D printers?",
+      "a": "In most US metro areas, a licensed electrician charges $250–$450 for one new 20A/120V circuit if the breaker panel is in the same room, or $500–$900 if conduit must be fished across a finished basement or attic."
+    },
+    {
+      "q": "Can I run 10 printers on two 20A circuits safely?",
+      "a": "Yes—if you split 5 printers per 20A circuit (1,920W continuous limit each) and stagger print starts by 2–3 minutes so all 5 heated beds don't hit peak warm-up simultaneously."
+    },
+    {
+      "q": "Do I need GFCI or AFCI breakers for a 3D print room?",
+      "a": "NEC code requires GFCI in garages and unfinished basements and AFCI in most living spaces. Note that some high-frequency switching PSUs can nuisance-trip older AFCI breakers; ask your electrician for modern dual-function breakers."
+    }
+  ]
+}

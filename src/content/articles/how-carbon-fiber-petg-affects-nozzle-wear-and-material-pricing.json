@@ -1,0 +1,96 @@
+{
+  "id": 156,
+  "slug": "how-carbon-fiber-petg-affects-nozzle-wear-and-material-pricing",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Carbon Fiber PETG Affects Nozzle Wear and Material Pricing",
+  "metaTitle": "How Carbon Fiber PETG Affects Nozzle Wear and Material Pricing",
+  "metaDescription": "Calculate true per-gram cost of carbon fiber PETG including hardened steel nozzle wear, slower speeds, and B2B pricing tiers in 2026.",
+  "primaryKeyword": "carbon fiber petg cost and nozzle wear",
+  "excerpt": "Carbon fiber PETG looks like injection-molded aerospace gear, but chopped fibers chew through brass nozzles in 250g. Here is how to price the wear and tear.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-carbon-fiber-petg-affects-nozzle-wear-and-material-pricing.webp",
+  "imageAlt": "Matte black carbon-fiber PETG drone bracket beside a worn brass nozzle and a hardened steel 0.6mm nozzle on a digital caliper",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-carbon-fiber-petg-filaments-for-rigid-b2b-prototypes",
+  "relatedSlugs": [
+    "best-carbon-fiber-petg-filaments-for-rigid-b2b-prototypes",
+    "glow-in-the-dark-pla-why-you-must-add-nozzle-replacement-cost-to-quotes",
+    "wood-fill-and-marble-pla-nozzle-size-rules-to-prevent-mid-print-jams"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Brass Nozzles Fail Within One Spool of PETG-CF"
+    },
+    {
+      "type": "p",
+      "text": "PETG-CF contains 10% to 20% chopped carbon fibers suspended in glycol-modified PET. Those microscopic fibers act like sandpaper inside a soft brass nozzle. Within 200g to 350g of printing, a 0.4mm brass orifice erodes to 0.55mm–0.65mm, causing sloppy line widths, poor dimensional accuracy, and failed B2B tolerances."
+    },
+    {
+      "type": "p",
+      "text": "Even worse, nozzle swaps take 15 to 25 minutes of technician time (heating, unscrewing, recalibrating Z-offset). If you quote PETG-CF using standard brass nozzle assumptions, you lose money on hardware wear and print re-runs."
+    },
+    {
+      "type": "table",
+      "caption": "Nozzle Amortization Math for PETG-CF (US 2026 Prices)",
+      "headers": ["Nozzle Type", "Unit Cost", "Expected PETG-CF Life", "Wear Cost / kg", "Swap Labor (@ $25/hr)"],
+      "rows": [
+        ["Standard Brass (0.4mm)", "$1.50", "0.3 kg (300g)", "$5.00/kg + high scrap", "$27.75/kg (3+ swaps)"],
+        ["Hardened Steel (0.6mm)", "$12.00", "8.0 kg", "$1.50/kg", "$1.04/kg"],
+        ["Tungsten / Ruby / SiC", "$45.00", "30.0+ kg", "$1.50/kg", "$0.28/kg"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "True Cost Per Gram of PETG-CF vs. Standard PETG"
+    },
+    {
+      "type": "p",
+      "text": "A quality 1kg spool of PETG-CF runs $32.00 to $42.00 ($0.032–$0.042/g), roughly double standard PETG. Once you add hardened nozzle amortization ($0.0025/g), extruder gear wear, and mandatory 65°C drying, your real consumable baseline is about $0.040–$0.048 per gram before machine time."
+    },
+    {
+      "type": "callout",
+      "title": "Use a 0.6mm Hardened Steel Nozzle by Default",
+      "text": "Chopped carbon fibers bridge and clog 0.4mm nozzles during retractions. Switching to a 0.6mm hardened steel nozzle cuts clog risk dramatically and boosts flow rate by 30%–40%—often saving enough machine time to offset the higher filament price.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Price B2B Carbon-Fiber PETG Orders"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Raise your material multiplier to 2.5x–3.0x",
+          "text": "Higher spool cost and scrap sensitivity mean a $4.20 material burn should be billed at $10.50–$12.60 before machine hours."
+        },
+        {
+          "name": "Add a $3.00–$5.00 abrasive-wear fee per order",
+          "text": "Cover hardened nozzle wear, extruder gear cleaning, and dedicated filament drying without itemizing confusing pennies."
+        },
+        {
+          "name": "Market the hidden benefit: zero layer-line glare",
+          "text": "B2B clients gladly pay 35%–50% more for PETG-CF because its matte carbon texture hides layer lines and looks like a finished industrial product."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is PETG-CF actually stronger than standard PETG?",
+      "a": "PETG-CF is much stiffer (higher flexural modulus) and resists warping, making it ideal for rigid brackets and enclosures. However, it is slightly less impact-ductile than pure PETG."
+    },
+    {
+      "q": "Do I need to raise nozzle temperature for a hardened steel nozzle?",
+      "a": "Yes. Hardened steel conducts heat less efficiently than brass, so increase your nozzle temperature by 5°C–10°C (typically 245°C–255°C for PETG-CF) to maintain proper layer bonding."
+    },
+    {
+      "q": "Can I run PETG-CF through a Bambu AMS or similar multi-material unit?",
+      "a": "Most manufacturers advise against running abrasive carbon-fiber filaments through plastic AMS feeder funnels and PTFE paths because the fibers slowly saw grooves into the plastic guides. Feed from an external spool holder instead."
+    }
+  ]
+}

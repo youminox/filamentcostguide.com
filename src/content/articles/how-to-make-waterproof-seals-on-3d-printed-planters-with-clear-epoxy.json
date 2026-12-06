@@ -1,0 +1,89 @@
+{
+  "id": 319,
+  "slug": "how-to-make-waterproof-seals-on-3d-printed-planters-with-clear-epoxy",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Make Waterproof Seals on 3D Printed Planters with Clear Epoxy",
+  "metaTitle": "Waterproof 3D Printed Planters with Clear Epoxy (Cost & Steps)",
+  "metaDescription": "Stop 3D printed PLA and PETG planters from weeping water onto customer furniture. Learn the clear epoxy slush-coat method, material cost, and cure times.",
+  "primaryKeyword": "waterproofing 3d printed planters epoxy",
+  "excerpt": "Even 4-wall PETG planters often weep water through microscopic layer-line pinholes. A 20-gram clear epoxy slush coat seals the inside permanently.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-make-waterproof-seals-on-3d-printed-planters-with-clear-epoxy.webp",
+  "imageAlt": "3D printed geometric PLA planter being coated on the interior with clear 2-part epoxy resin using a silicone brush",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-glues-and-epoxies-for-bonding-multi-part-pla-and-petg-prints",
+  "relatedSlugs": [
+    "best-glues-and-epoxies-for-bonding-multi-part-pla-and-petg-prints",
+    "super-glue-vs-2-part-epoxy-vs-plastic-welding-for-multi-part-props",
+    "clear-coat-matte-vs-satin-vs-gloss-protecting-custom-painted-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Raw FDM Prints Leak Even at 100% Infill"
+    },
+    {
+      "type": "p",
+      "text": "FDM printers stack round beads of molten plastic, leaving tiny triangular micro-channels between perimeters and at Z-seam start/stop points. While a fresh PLA vase might hold water for 24 hours, capillary action eventually wicks moisture through the walls—leaving white mineral rings or water damage on a customer's hardwood shelf. Sealing the interior with a thin, 100%-solids 2-part clear epoxy bridges every micro-gap."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Waterproofing Cost Per Medium 6-Inch Planter (Interior ~450 cm²)",
+      "headers": ["Sealing Method", "Material Cost / Planter", "Active Labor", "Cure Time", "Reliability"],
+      "rows": [
+        ["2-Part Clear Casting/Tabletop Epoxy", "$0.95 – $1.40 (20g mixed)", "4 min", "24 hours", "Permanent (100% solids, zero shrink)"],
+        ["Brush-On Polyurethane (3 Coats)", "$0.65", "9 min (3 passes)", "12–18 hours", "Good (requires multiple coats)"],
+        ["Rust-Oleum Clear Enamel Spray", "$0.80", "3 min", "24 hours", "Fair (misses deep interior corners)"],
+        ["Slicer Over-Extrusion (105% Flow) Only", "$0.10", "0 min", "0 hours", "Inconsistent on sharp corners"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 5-Minute Interior Slush-Coat Workflow"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mix 15g–25g of low-viscosity 1:1 clear epoxy by weight or volume",
+          "text": "Stir slowly for 3 full minutes, scraping the cup sides so no unmixed resin remains tacky later."
+        },
+        {
+          "name": "Pour half into the dry planter and rotate slowly",
+          "text": "Tilt and roll the planter until the epoxy coats the bottom and lower 2 inches, then use a cheap silicone basting brush to pull a thin, even film up to the rim."
+        },
+        {
+          "name": "Invert briefly over a silicone mat to drain excess",
+          "text": "Letting excess drip out for 30 seconds prevents a thick 5mm puddle at the bottom that can exotherm (overheat) and warp thin PLA bases."
+        },
+        {
+          "name": "Cure 24 hours before water-testing",
+          "text": "Fill the planter with water on a paper towel for 2 hours as a quick QC check before shipping."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Keep Epoxy Out of Drainage Holes",
+      "text": "If your planter has a bottom drainage hole, plug it temporarily with a rolled strip of painter's tape or a silicone stopper before pouring epoxy, and pull the plug 2 hours later while the resin is still leather-hard.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will 2-part epoxy melt or warp a PLA planter while curing?",
+      "a": "Deep-pour puddles thicker than 6mm can heat past 60°C and warp PLA, which is why you should pour a thin 1mm–2mm slush coat and drain the excess."
+    },
+    {
+      "q": "Is epoxy-sealed PLA safe for edible herbs or succulents?",
+      "a": "Use an FDA 21 CFR 175.300 compliant food-safe clear epoxy once fully cured (typically 7 days full cure) if the customer plans to grow culinary herbs."
+    },
+    {
+      "q": "Can I waterproof planters with UV resin instead of 2-part epoxy?",
+      "a": "Only on wide, shallow bowls—UV light cannot penetrate deep narrow vases or dark corners evenly, leaving uncured sticky resin at the bottom."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": 134,
+  "slug": "how-to-calculate-roi-on-adding-a-second-3d-printer-to-your-shop",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Calculate ROI on Adding a Second 3D Printer to Your Shop",
+  "metaTitle": "ROI of Adding a Second 3D Printer to Your Shop (2026 Math)",
+  "metaDescription": "Know the exact utilization threshold, payback period in weeks, and monthly net profit math before buying a second 3D printer for your print farm.",
+  "primaryKeyword": "roi of adding second 3d printer",
+  "excerpt": "Buying a second printer when your first machine sits idle 40% of the week won't double your income. Here is the exact utilization and payback math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-roi-on-adding-a-second-3d-printer-to-your-shop.webp",
+  "imageAlt": "Two matching enclosed CoreXY 3D printers side by side on a sturdy US workshop bench running paid batch orders",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-octoprint-and-klipper-raspberry-pi-kits-for-remote-farm-control",
+  "relatedSlugs": [
+    "best-octoprint-and-klipper-raspberry-pi-kits-for-remote-farm-control",
+    "how-to-calculate-break-even-volume-for-a-500-vs-1200-3d-printer",
+    "why-overnight-unattended-printing-lowers-your-effective-labor-cost"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 75% Utilization Rule Before Buying Printer #2"
+    },
+    {
+      "type": "p",
+      "text": "Adding a second 3D printer only generates a fast return on investment if your first printer is turning away paid orders or forcing you to miss shipping windows. As a rule of thumb for small US print shops, wait until Printer #1 runs at 75%+ utilization (at least 110–125 billable print hours per week) for four consecutive weeks before buying Printer #2."
+    },
+    {
+      "type": "p",
+      "text": "Why? Because a second machine does not create new customers—it unlocks capacity for backlogged demand and cuts lead times in half."
+    },
+    {
+      "type": "table",
+      "caption": "Payback Period Math for a $650 Second Printer (Including PEI Plate, Spares & Setup)",
+      "headers": ["Weekly Backlog Unlocked", "Avg Net Contribution / Print Hour", "Weekly Extra Net Profit", "Payback Period ($650 CapEx)", "Year-1 Net Gain"],
+      "rows": [
+        ["25 extra hrs/week", "$2.20/hr", "$55.00/wk", "11.8 weeks (~3 mos)", "$2,210"],
+        ["45 extra hrs/week", "$2.20/hr", "$99.00/wk", "6.6 weeks", "$4,498"],
+        ["70 extra hrs/week", "$2.50/hr", "$175.00/wk", "3.7 weeks", "$8,450"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Simple Payback Formula"
+    },
+    {
+      "type": "p",
+      "text": "Calculate your payback in weeks using: `Payback Weeks = Total Hardware Setup Cost / (Extra Billable Hours Per Week x Net Profit Per Machine Hour)`. Be honest about `Net Profit Per Machine Hour`—subtract filament, electricity, marketplace fees, and your active prep labor so you don't overestimate payback."
+    },
+    {
+      "type": "callout",
+      "title": "Buy the Exact Same Model for Printer #2",
+      "text": "Standardizing on identical printers lets you share one slicer profile, one spare-nozzle drawer, and one build-plate stock. Mixing brands doubles maintenance friction and slicing errors.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3 Hidden Costs When Scaling From 1 to 2 Printers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Circuit Load: Two heated-bed printers pulling 350W–500W during heat-up are fine on a 15A US circuit, but adding a filament dryer or space heater on the same breaker can trip it.",
+        "Filament Buffer: You will need 2x the working spool inventory so both machines can print your top-selling colors simultaneously.",
+        "Queue Management: Managing two SD cards manually wastes time; budget $60–$90 for Klipper/OctoPrint or LAN queue control."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many hours a week should my first printer run before I buy a second?",
+      "a": "Aim for 100 to 125+ hours per week consistently for a month, or whenever your order queue forces lead times past 4–5 business days."
+    },
+    {
+      "q": "Should Printer #2 be a faster CoreXY machine or a cheaper bedslinger?",
+      "a": "If you already have a reliable CoreXY printer, buy an identical second unit. If your first machine is a slow older bedslinger, upgrading Printer #2 to a modern high-speed CoreXY often gives 2x–2.5x the output of a second slow machine."
+    },
+    {
+      "q": "Does a second printer double my electricity bill?",
+      "a": "Only for the hours it runs—typically adding just $8 to $18 per month on average US residential rates ($0.16/kWh) for a 100W average-draw printer."
+    }
+  ]
+}

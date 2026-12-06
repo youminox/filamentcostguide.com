@@ -1,0 +1,88 @@
+{
+  "id": 337,
+  "slug": "how-to-splice-short-leftover-filament-ends-together-for-test-prints",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Splice Short Leftover Filament Ends Together for Test Prints",
+  "metaTitle": "How to Splice Leftover 3D Filament Ends for Test Prints (2026)",
+  "metaDescription": "Stop throwing away 35g spool tails. Learn how to splice leftover 1.75mm PLA and PETG ends cleanly without PTFE jams, plus US scrap-recovery math.",
+  "primaryKeyword": "splicing leftover 3d filament ends",
+  "excerpt": "Ten leftover 40g spool tails equal $8–$10 of usable plastic sitting idle. Splicing them into a clean test-print spool turns dead inventory into free prototyping stock.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-splice-short-leftover-filament-ends-together-for-test-prints.webp",
+  "imageAlt": "US maker using a compact filament splicer clamp with a PTFE tube to join two leftover PLA filament ends on a workbench",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-filament-runout-sensors-and-smart-splicers-for-saving-scraps",
+  "relatedSlugs": [
+    "best-filament-runout-sensors-and-smart-splicers-for-saving-scraps",
+    "how-to-test-spliced-filament-strength-before-loading-into-an-ams",
+    "setting-up-a-filament-runout-sensor-to-rescue-long-overnight-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Math Behind Recovering 30g–60g Spool Tails"
+    },
+    {
+      "type": "p",
+      "text": "If your workshop goes through 50 spools a year and retires each spool with an average 45g tail, you are shelving 2.25 kg of paid filament—roughly $45–$55 of material. While you shouldn't feed multi-color splices into client cosmetic parts, spliced tails are gold for internal shop jigs, fitment prototypes, Gridfinity bins, and support-test prints."
+    },
+    {
+      "type": "table",
+      "caption": "Comparing Filament Tail Recovery Methods in a US Shop",
+      "headers": ["Method", "Setup Cost", "Time Per Splice", "Jam Risk (Bowden / AMS)", "Best Use Case"],
+      "rows": [
+        ["Dedicated Electric Filament Splicer", "$35–$55", "45 sec", "Very Low (if trimmed)", "Batching 5–15 tails onto one spool"],
+        ["PTFE Sleeve + Lighter / Soldering Iron", "$2 (spare tubing)", "90 sec", "Medium (bulge risk)", "Occasional manual direct-drive join"],
+        ["Runout Sensor Auto-Pause Swap", "$10–$20 sensor", "20 sec", "Zero (no joint)", "Long single-color functional prints"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Make a Jam-Free 1.75mm Filament Splice"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match the exact polymer type",
+          "text": "Only splice PLA to PLA, or PETG to PETG. Never weld PLA to PETG—they melt at different temperatures and delaminate inside the extruder."
+        },
+        {
+          "name": "Cut both ends at a crisp 45-degree bevel or square flush",
+          "text": "Use sharp flush cutters so the faces mate cleanly inside the 1.8mm–2.0mm PTFE guide sleeve or splicer block."
+        },
+        {
+          "name": "Heat just until glossy and press gently (1mm compression)",
+          "text": "Over-pushing creates a 2.2mm fat bead that jams inside 2.0mm ID PTFE Bowden tubes or Bambu AMS funnels."
+        },
+        {
+          "name": "Cool completely, then trim and caliper-check the joint",
+          "text": "Shave any flash ring with a hobby knife or 400-grit paper until calipers read ≤1.80mm, then bend-test the joint at a 90-degree arc."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Splice Brittle, Moisture-Soaked Tails",
+      "text": "If a leftover PLA tail snaps when you bend it 90 degrees, dry it at 45C for 4 hours first—or toss it. Splicing brittle filament guarantees a snap inside your Bowden tube mid-print.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a spliced filament joint pass through a Bambu AMS or Prusa MMU?",
+      "a": "Only if the joint is straight, trimmed to ≤1.80mm diameter, and passes a firm 90-degree bend test without snapping. Weak or lumpy splices jam in AMS feeder gears."
+    },
+    {
+      "q": "Can I splice different brands of PLA together?",
+      "a": "Usually yes, provided both are standard PLA (not Silk + Carbon Fiber) and print comfortably at the same 210C–215C nozzle temperature."
+    },
+    {
+      "q": "Is it faster to splice tails or use a filament runout sensor?",
+      "a": "For 100g+ tails, a runout sensor is faster and zero-risk. Splicing shines when you have a dozen short 15g–40g scraps you want to consolidate onto a single prototype spool."
+    }
+  ]
+}

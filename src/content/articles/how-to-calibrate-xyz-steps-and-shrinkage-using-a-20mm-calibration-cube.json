@@ -1,0 +1,93 @@
+{
+  "id": 335,
+  "slug": "how-to-calibrate-xyz-steps-and-shrinkage-using-a-20mm-calibration-cube",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Calibrate X/Y/Z Steps and Shrinkage Using a 20mm Calibration Cube",
+  "metaTitle": "Calibrate 3D Print Shrinkage & Accuracy With a 20mm Cube",
+  "metaDescription": "Don't blindly change motor steps/mm on a 20mm cube. Learn why slicer shrinkage compensation beats firmware step-tweaking for accurate US client parts.",
+  "primaryKeyword": "calibrate 3d print shrinkage calipers",
+  "excerpt": "Changing printer X/Y steps/mm based on a single 20mm cube often breaks large 200mm parts. Here is how to separate mechanical belt error from material shrinkage.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calibrate-xyz-steps-and-shrinkage-using-a-20mm-calibration-cube.webp",
+  "imageAlt": "Blue PLA 20mm XYZ calibration cube clamped in digital calipers reading 20.02mm on a grid cutting mat",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+  "relatedSlugs": [
+    "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+    "how-to-check-dimensional-tolerance-with-digital-calipers-before-shipping",
+    "how-to-measure-bearing-press-fit-clearances-015mm-vs-025mm-in-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Tweaking Firmware Steps/mm on a 20mm Cube Backfires"
+    },
+    {
+      "type": "p",
+      "text": "Every 3D printing beginner prints a 20mm XYZ cube, measures 19.90mm, and rushes to change Klipper/Marlin `rotation_distance` or `steps/mm`. That is usually a mistake. Stepper motors and GT2 belts have fixed mathematical pitch (2mm tooth spacing, 20-tooth pulley = 40mm per rev). If your 20mm cube is off by 0.10mm, the culprit is almost always filament flow rate, elephant's foot, or thermal plastic shrinkage—not motor math."
+    },
+    {
+      "type": "callout",
+      "title": "The 100mm vs. 20mm Scale Test",
+      "text": "A fixed 0.10mm over-extrusion error looks like 0.5% on a 20mm cube (20.10mm) and still only 0.10mm on a 200mm part (200.10mm). If you altered steps/mm by 0.5%, that 200mm part would shrink by a full 1.00mm and fail assembly.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure & Set Material Shrinkage Properly"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Print the 20mm cube (or a 100mm calibration cross) at normal production speed",
+          "text": "Wait 15 minutes after the bed cools to room temperature (22C) so thermal contraction finishes before measuring."
+        },
+        {
+          "name": "Measure mid-height X, Y, and Z with digital calipers",
+          "text": "Avoid measuring across embossed X/Y letters or the bottom-layer brim flare—rest the caliper jaws cleanly on smooth corner walls."
+        },
+        {
+          "name": "Separate constant edge error from percentage shrinkage",
+          "text": "If X and Y are both consistently 0.08mm oversize regardless of part size, adjust 'XY Contour Compensation' (-0.04mm). If a 100mm span measures 99.40mm in ABS, set Slicer Shrinkage to 99.4% (or scale 100.6%)."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Typical Thermal Shrinkage Rates by Filament Family (At 22C Room Temp)",
+      "headers": ["Filament", "Typical Linear Shrinkage", "Recommended Slicer Scale", "Impact on a 150mm Bracket"],
+      "rows": [
+        ["PLA / PLA+", "0.2%–0.3%", "100.2% (usually negligible)", "-0.30mm to -0.45mm"],
+        ["PETG", "0.3%–0.5%", "100.3%–100.4%", "-0.45mm to -0.75mm"],
+        ["ABS / ASA", "0.6%–0.9%", "100.6%–100.8%", "-0.90mm to -1.35mm"],
+        ["PA6-CF (Nylon Carbon)", "0.2%–0.4%", "100.3% (pre-annealing)", "-0.30mm to -0.60mm"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Workshop Payoff: Zero Reprint Waste on Large B2B Fixtures"
+    },
+    {
+      "type": "p",
+      "text": "Dialing in a per-filament shrinkage profile takes one 25-minute test print ($0.30 of plastic) and saves hours of trial-and-error reprints when a client sends a 180mm ASA mounting plate that must align with CNC-drilled steel holes."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I calibrate flow rate before measuring a 20mm calibration cube?",
+      "a": "Yes. Always tune extrusion multiplier (flow) first so walls aren't bulging outward, then measure dimensional accuracy and shrinkage."
+    },
+    {
+      "q": "Why is my Z-height 19.85mm on a 20mm cube while X and Y are 20.00mm?",
+      "a": "A 0.15mm short Z-height is almost always an overly tight first-layer Z-offset squishing the first few layers, not Z-axis step error."
+    },
+    {
+      "q": "Does Bambu Studio or OrcaSlicer have a built-in shrinkage setting?",
+      "a": "Yes—both include a 'Shrinkage' percentage field directly inside each Filament Profile under the Basic Information tab, so you only set it once per material."
+    }
+  ]
+}

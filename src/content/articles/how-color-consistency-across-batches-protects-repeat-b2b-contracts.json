@@ -1,0 +1,92 @@
+{
+  "id": 175,
+  "slug": "how-color-consistency-across-batches-protects-repeat-b2b-contracts",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Color Consistency Across Batches Protects Repeat B2B Contracts",
+  "metaTitle": "How Color Consistency Across Batches Protects B2B Contracts",
+  "metaDescription": "Avoid rejected B2B reorders caused by off-shade filament dye lots. Learn lot-tracking habits, Pantone-matched brands, and buffer-stock math.",
+  "primaryKeyword": "filament color consistency across batches",
+  "excerpt": "Saving $3 on a budget spool isn't worth losing a $1,200 repeat B2B client because February's 'Navy Blue' looks purple next to January's batch.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-color-consistency-across-batches-protects-repeat-b2b-contracts.webp",
+  "imageAlt": "Two blue 3D printed B2B enclosures from different filament dye lots showing a noticeable shade mismatch beside a lot-numbered spool box",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison",
+  "relatedSlugs": [
+    "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison",
+    "how-to-build-a-paid-client-filament-swatch-library-under-40",
+    "esun-pla-vs-overture-pla-cost-per-gram-reliability-review"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Dye-Lot Trap in Commercial 3D Printing"
+    },
+    {
+      "type": "p",
+      "text": "A consumer Etsy buyer rarely notices if two keychains printed two months apart are slightly different shades of olive green. A B2B client ordering 50 modular retail display trays—and reordering 50 more next quarter to snap right next to the originals—will reject the entire shipment if the new batch looks noticeably warmer or lighter."
+    },
+    {
+      "type": "p",
+      "text": "Ultra-budget filament resellers often source from multiple contract extruders, meaning the same SKU can shift pigment formulas between shipments without warning."
+    },
+    {
+      "type": "table",
+      "caption": "Cost of a Rejected 40-Piece B2B Reorder vs. Buying Lot-Consistent Spools",
+      "headers": ["Sourcing Strategy", "Spool Cost (4kg Batch)", "Shade Drift Risk", "Cost of 1 Rejected Reorder"],
+      "rows": [
+        ["Rotating $13/kg Mystery Deal", "$52.00", "High (Multi-factory)", "$320+ (Remake + 2-way freight + lost trust)"],
+        ["Single-Brand Mid-Tier ($20/kg) w/ Lot Check", "$80.00", "Low (Tighter QC)", "$0.00 (Consistent repeat fit)"],
+        ["Dedicated B2B Buffer Stock (Buy 10kg Same Lot)", "$185.00 ($18.50/kg)", "Zero (Same dye lot)", "$0.00 + instant turnaround"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Lot-Control SOP for Repeat Client Orders"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Standardize B2B SKUs on consistent brands",
+          "text": "Use manufacturers that print batch/lot codes on every box (such as Polymaker, Overture, eSUN, or Prusament) and avoid random no-name flash deals for contract work."
+        },
+        {
+          "name": "Record the Lot ID on the client's job sheet",
+          "text": "Log the exact brand, color name, and spool lot number next to your slicer profile so reorders match."
+        },
+        {
+          "name": "Buy 1–2 extra spools from the same lot on multi-month jobs",
+          "text": "If a client commits to 200 units over 6 months, buy the full 8kg–10kg up front and store unopened vacuum bags in a cool dark tote."
+        },
+        {
+          "name": "Keep a 20g physical 'Golden Sample' tile",
+          "text": "Before running a full 4kg reorder on a new lot, print one test tile and compare it under 5000K daylight LEDs against the client's original approved sample."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Nozzle Temp Also Shifts Color Sheen",
+      "text": "Even within the exact same spool lot, printing at 225°C makes PLA glossier and slightly darker than printing at 200°C. Lock your nozzle temperature and print speed in a client-specific slicer preset.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which colors drift the most between filament batches?",
+      "a": "Grays, tans, pastels, and purples drift the most because small variations in white TiO₂ or red/blue toner shift the undertone. Pure black and natural white are the easiest to match across lots."
+    },
+    {
+      "q": "Should I charge a client for holding dedicated filament stock?",
+      "a": "If a client requires a custom or uncommon color exclusively for their account, build a 20%–30% deposit or minimum order quantity (MOQ) into the quote so you aren't stuck with 3 unused spools."
+    },
+    {
+      "q": "Can I switch brands mid-project if I match the hex code?",
+      "a": "No—brands rarely publish true Pantone/RAL tolerances, and surface gloss differs even when pigments look close on screen."
+    }
+  ]
+}

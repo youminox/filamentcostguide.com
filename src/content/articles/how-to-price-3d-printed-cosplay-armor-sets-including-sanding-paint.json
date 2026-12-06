@@ -1,0 +1,83 @@
+{
+  "id": 362,
+  "slug": "how-to-price-3d-printed-cosplay-armor-sets-including-sanding-paint",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price 3D Printed Cosplay Armor Sets Including Sanding & Paint",
+  "metaTitle": "How to Price 3D Printed Cosplay Armor Sets (Sanding & Paint Math)",
+  "metaDescription": "Stop undercharging for 40-hour bodywork! Use our tiered US cosplay armor pricing formula covering filament, filler primer, wet sanding labor, and clear coat.",
+  "primaryKeyword": "how to price 3d printed cosplay armor",
+  "excerpt": "Printing a chestplate, pauldrons, and gauntlets takes $90 in filament—but sanding, spot-puttying, and painting takes 25+ hours of skilled labor. Price the two separately.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-3d-printed-cosplay-armor-sets-including-sanding-paint.webp",
+  "imageAlt": "3D printed cosplay chestplate and shoulder pauldrons in gray filler primer beside sanding sponges and an airbrush on a US prop shop bench",
+  "amazonProductFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-large-format-3d-printers-for-paid-cosplay-helmets-and-props",
+  "relatedSlugs": [
+    "best-large-format-3d-printers-for-paid-cosplay-helmets-and-props",
+    "cost-breakdown-how-much-does-it-cost-to-3d-print-a-full-cosplay-helmet",
+    "how-to-price-3d-printed-planters-and-geometric-vases-for-etsy"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Most Makers Lose Money on Finished Cosplay Commissions"
+    },
+    {
+      "type": "p",
+      "text": "New prop makers often quote a full 6-piece armor set (chest, back, two pauldrons, two gauntlets) by multiplying filament cost by 3x. If the armor uses 4.5kg of PLA+ ($90), they quote $270—then spend 28 hours gluing seams, applying Bondo glazing putty, wet-sanding 120 to 600 grit, and spraying 2K clear coat, earning under $4/hour after supplies."
+    },
+    {
+      "type": "p",
+      "text": "The fix is splitting every cosplay quote into three distinct tiers: Raw Print Kit, Primed & Seam-Filled, and Con-Ready Painted."
+    },
+    {
+      "type": "h2",
+      "text": "3-Tier US Pricing Matrix for a 4.5kg Upper-Body Armor Set"
+    },
+    {
+      "type": "table",
+      "caption": "Real US Workshop Cost vs. Suggested Retail Price (4.5kg PLA+, ~160 Print Hours)",
+      "headers": ["Commission Tier", "Filament + Supplies", "Shop Labor (Hours @ $35/hr)", "Total Shop Cost", "Suggested Quote Range"],
+      "rows": [
+        ["Tier 1: Raw Kit (Supports Removed)", "$90 PLA+ + $72 machine wear", "2.5 hrs ($87.50)", "$249.50", "$375 – $450"],
+        ["Tier 2: Assembled, Sanded & Primed", "$90 PLA+ + $45 primer/putty/paper + $72 wear", "14 hrs ($490.00)", "$697.00", "$950 – $1,200"],
+        ["Tier 3: Con-Ready Painted & Strapped", "$90 PLA+ + $95 paint/2K clear/straps + $72 wear", "26 hrs ($910.00)", "$1,167.00", "$1,550 – $2,100"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Always Require a 50% Non-Refundable Deposit",
+      "text": "Custom-scaled cosplay armor is tailored to one buyer's chest and forearm measurements. Collect 50% upfront before slicing a single plate, and bill the remaining 50% + insured UPS Ground shipping upon photo approval before boxing.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Consumables Checklist to Include in Every Painted Quote"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Filler primer & spot putty: 2–3 cans of Rust-Oleum 2-in-1 Filler Sandable Primer ($18) + 1 tube of Bondo Glazing & Spot Putty ($10).",
+        "Abrasives: Wet/dry sandpaper sheets (120, 220, 400, 600 grit) plus foam sanding blocks ($15 per armor set).",
+        "Topcoat & rigging: Automotive basecoat/metallic spray or airbrush acrylics ($30), 2K clear coat ($25), and nylon webbing + Chicago screws ($15)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I charge extra to scale armor STL files to a client's measurements?",
+      "a": "Yes. Include basic uniform scaling in Tier 1, or charge a $35–$60 sizing-and-test-ring fee if you print 2D chest/bicep sizing rings to verify fit before committing 160 hours of print time."
+    },
+    {
+      "q": "How do I price metallic automotive or chrome finishes?",
+      "a": "Mirror chrome and Alclad/automotive 2K gloss black basecoats require sanding to 1,500–2,000 grit; add at least 30%–40% more labor hours over weathered matte finishes."
+    },
+    {
+      "q": "Does commercial STL licensing affect my cosplay pricing?",
+      "a": "Always verify you hold an active merchant tier (Patreon/Tribe/commercial license) from the 3D sculptor and build $10–$25 per set into your overhead to cover monthly licensing fees."
+    }
+  ]
+}

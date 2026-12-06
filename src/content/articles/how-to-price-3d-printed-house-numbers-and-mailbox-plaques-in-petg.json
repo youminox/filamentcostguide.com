@@ -1,0 +1,80 @@
+{
+  "id": 397,
+  "slug": "how-to-price-3d-printed-house-numbers-and-mailbox-plaques-in-petg",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price 3D Printed House Numbers and Mailbox Plaques in PETG",
+  "metaTitle": "Pricing 3D Printed House Numbers & Mailbox Plaques (2026)",
+  "metaDescription": "US cost math for weatherproof PETG and ASA 3D printed house numbers, floating address plaques, and stainless standoff mounting kits.",
+  "primaryKeyword": "pricing 3d printed house numbers petg",
+  "excerpt": "Modern floating house numbers sell for $12–$18 per digit or $55+ per plaque, provided you use UV-stable PETG/ASA and rust-proof stainless standoffs.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-3d-printed-house-numbers-and-mailbox-plaques-in-petg.webp",
+  "imageAlt": "3D printed matte black PETG modern floating house numbers and an address plaque with stainless steel standoff spacers on a US workbench",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-laser-engravers-to-pair-with-3d-printing-for-custom-signs",
+  "relatedSlugs": [
+    "best-laser-engravers-to-pair-with-3d-printing-for-custom-signs",
+    "pricing-custom-3d-printed-qr-code-wi-fi-and-payment-signs-for-cafes",
+    "how-to-price-custom-3d-printed-desk-nameplates-and-office-signs"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Outdoor Address Signs Must Never Be Printed in PLA"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners and property managers compare 3D printed address numbers against $15–$25 cast-aluminum digits from hardware stores. If you print house numbers in standard PLA, a single 95°F July afternoon on a dark brick wall will warp them into sad pretzels. You must print outdoor signage in UV-resistant PETG ($0.026/g) or ASA ($0.035/g) with 4+ perimeters so screw bosses never crack in winter freezes."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost Breakdown: Floating Digits vs. Full Plaques"
+    },
+    {
+      "type": "table",
+      "caption": "Outdoor House Number & Plaque Unit Economics (PETG / ASA)",
+      "headers": ["Address Product", "Weight & Print Time", "Filament + Power + Wear", "Hardware, Template & Labor", "Total COGS", "Target Retail Price"],
+      "rows": [
+        ["Single 5-Inch Floating House Digit", "42g PETG / 1.3 hrs", "$1.09 + $1.01 = $2.10", "SS Screws + Spacers + 4 min = $2.85", "$4.95", "$14.00–$17.50 / digit"],
+        ["4-Digit Modern Floating Set", "168g PETG / 4.8 hrs", "$4.37 + $3.72 = $8.09", "Hardware + Drill Guide + 10 min = $7.80", "$15.89", "$48.00–$59.00 / set"],
+        ["Custom Mailbox Address Plaque (10x4 in)", "195g ASA / 5.5 hrs", "$6.83 + $4.40 = $11.23", "3M VHB / SS Bolts + 12 min = $8.20", "$19.43", "$54.00–$65.00"],
+        ["4-Digit Illuminated LED Address Sign", "290g ASA / 8.2 hrs", "$10.15 + $6.56 = $16.71", "12V Waterproof LED + 20 min = $16.50", "$33.21", "$89.00–$115.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include a Paper Drilling Template",
+      "text": "Installing 4 floating numbers crookedly ruins a homeowner's siding. Printing or plotting a 1:1 paper drilling template ($0.10) with marked hole centers eliminates buyer anxiety and justifies a $50+ set price.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Hardware & Weatherproofing Rules"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use 304/316 stainless steel screws and nylon/aluminum standoff spacers ($0.75 per digit in bulk) so rust streaks never drip down white stucco or siding.",
+        "For mailbox plaques mounted without drilling, use genuine 3M VHB 5952 exterior-grade foam tape ($1.10/plaque) rather than generic indoor double-sided tape.",
+        "Print dark-colored numbers exposed to direct western sun in ASA instead of PETG for superior UV colorfastness and 205°F+ heat deflection."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will PETG house numbers melt or warp in direct summer sun?",
+      "a": "PETG handles up to ~165°F–175°F, which works well on shaded porches and mailboxes. In hot southern/western US states with direct afternoon sun on dark walls, ASA (205°F+ heat deflection) is the safest choice."
+    },
+    {
+      "q": "How much should I charge per 3D printed house number?",
+      "a": "Most US Etsy sellers charge $12–$18 per 5-inch to 6-inch floating digit (including stainless mounting hardware), or $48–$60 for a 4-digit set with a drilling template."
+    },
+    {
+      "q": "How do I give 3D printed house numbers a matte architectural finish?",
+      "a": "Print face-down on a textured PEI bed using matte PETG or ASA, or apply two light coats of UV-blocking matte clear coat spray ($0.40/set) for extra weather protection."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": 170,
+  "slug": "how-to-estimate-filament-needed-when-only-stl-volume-cm3-is-known",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How to Estimate Filament Needed When Only STL Volume (cm3) Is Known",
+  "metaTitle": "Estimate Filament Grams From STL Volume (cm³) Only",
+  "metaDescription": "Convert raw STL cubic centimeters (cm³) into realistic PLA and PETG gram weights for instant quoting—accounting for infill, walls, and support waste.",
+  "primaryKeyword": "convert stl cm3 volume to filament grams",
+  "excerpt": "When a client sends a CAD quote showing 120 cm³ volume before you slice it, multiplying by 1.24 g/cm³ gives the 100%-solid weight—not real print weight. Here is the exact shortcut.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-estimate-filament-needed-when-only-stl-volume-cm3-is-known.webp",
+  "imageAlt": "CAD mesh model showing cm3 volume readout on a laptop screen next to a digital scale and a 3D printed PLA prototype",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "how-much-does-1-gram-of-pla-filament-cost-in-2026",
+    "how-to-calculate-filament-density-difference-between-pla-and-petg"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Core Formula: STL Volume × Density × Shell/Infill Factor"
+    },
+    {
+      "type": "p",
+      "text": "CAD programs (Fusion 360, SolidWorks, Onshape) and instant-quote web portals report raw model volume in cubic centimeters (cm³). Because standard PLA has a density of 1.24 g/cm³ and PETG is 1.27 g/cm³, multiplying STL cm³ by 1.24 tells you what the part would weigh at 100% solid infill."
+    },
+    {
+      "type": "p",
+      "text": "In real 3D printing, however, most parts are printed with 2–4 outer walls and 15%–25% infill—meaning they actually weigh 32% to 55% of their solid-volume weight, depending on how thick or thin-walled the geometry is."
+    },
+    {
+      "type": "table",
+      "caption": "Quick STL Volume (cm³) to Real Print Grams Multiplier (PLA @ 1.24 g/cm³)",
+      "headers": ["Geometry & Print Profile", "Effective Fill Factor", "Formula (PLA)", "100 cm³ Example", "Est. Material Cost ($20/kg)"],
+      "rows": [
+        ["Bulky block / trophy (2 walls, 15% infill)", "0.35 (35%)", "cm³ × 1.24 × 0.35", "43.4g", "$0.87"],
+        ["Standard functional part (3 walls, 20% infill)", "0.45 (45%)", "cm³ × 1.24 × 0.45", "55.8g", "$1.12"],
+        ["Heavy-duty bracket (5 walls, 40% infill)", "0.65 (65%)", "cm³ × 1.24 × 0.65", "80.6g", "$1.61"],
+        ["Thin-walled enclosure (all walls, 2mm thick)", "0.90 (90%)", "cm³ × 1.24 × 0.90", "111.6g", "$2.23"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Thin-Walled Parts Break the 35% Shortcut"
+    },
+    {
+      "type": "p",
+      "text": "Watch out for electronics enclosures, trays, and brackets with 2mm–3mm walls. Even if your slicer is set to 15% infill, a 2.4mm-thick wall printed with 3 perimeters (0.4mm × 3 × 2 sides = 2.4mm) becomes 100% solid plastic! Using a 0.35 multiplier on a thin-walled housing will undercount filament by more than 50%."
+    },
+    {
+      "type": "callout",
+      "title": "Add 10% for Supports & Purge Before Finalizing Quotes",
+      "text": "Volume-based math only measures the STL mesh itself. If the part has overhangs, add +10% to +20% to your gram estimate for tree supports, brims, and purge lines—or slice the actual file for final binding B2B quotes.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Instant Estimate Workflow"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Convert solid cm³ to solid grams",
+          "text": "Multiply STL volume (cm³) by 1.24 for PLA or 1.27 for PETG."
+        },
+        {
+          "name": "Apply the geometry fill factor (0.35 to 0.90)",
+          "text": "Use 0.45 for typical solid blocks at 20% infill, or 0.85–0.90 for thin-walled shells and clips."
+        },
+        {
+          "name": "Add support/waste buffer and plug into the calculator",
+          "text": "Multiply by 1.10 for clean parts (1.20 for heavy-support parts), then enter total grams into our homepage 3D Print Cost Calculator."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What if the client sends dimensions in cubic inches (in³) instead of cm³?",
+      "a": "Multiply cubic inches by 16.387 to get cubic centimeters (cm³), then apply the exact same PLA (1.24) or PETG (1.27) density math."
+    },
+    {
+      "q": "Does matte PLA or silk PLA have a different density?",
+      "a": "Slightly—mineral-filled matte PLA can run 1.26–1.30 g/cm³, while foaming lightweight PLA (LW-PLA) drops to ~0.60–0.80 g/cm³. Standard PLA and PLA+ stay right around 1.24 g/cm³."
+    },
+    {
+      "q": "Can I estimate print time from cm³ volume too?",
+      "a": "Roughly. Divide your estimated real print grams by ~18g–25g per hour for a modern CoreXY printer (or 8g–12g/hr for an older bedslinger) for ballpark quotes, then confirm in your slicer."
+    }
+  ]
+}

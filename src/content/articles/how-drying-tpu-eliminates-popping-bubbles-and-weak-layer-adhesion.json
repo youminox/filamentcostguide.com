@@ -1,0 +1,92 @@
+{
+  "id": 247,
+  "slug": "how-drying-tpu-eliminates-popping-bubbles-and-weak-layer-adhesion",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How Drying TPU Eliminates Popping Bubbles and Weak Layer Adhesion",
+  "metaTitle": "How Drying TPU Fixes Popping Bubbles & Weak Layers (2026)",
+  "metaDescription": "Stop wet TPU 95A from foaming, popping, and tearing along layer lines. Learn exact 55°C–65°C drying times and low-drag direct-dryer feeding.",
+  "primaryKeyword": "drying tpu filament bubbling fix",
+  "excerpt": "Damp TPU turns into spongy foam at 225°C and tears along layer lines. A 6-hour 60°C dry cycle plus direct feeding fixes 95% of TPU print defects.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-drying-tpu-eliminates-popping-bubbles-and-weak-layer-adhesion.webp",
+  "imageAlt": "Close-up of two flexible black TPU 95A 3D-printed gaskets—one smooth and glossy from dried filament, the other rough and bubbly from wet TPU",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-dual-spool-filament-dryers-for-printing-petg-and-tpu",
+  "relatedSlugs": [
+    "best-dual-spool-filament-dryers-for-printing-petg-and-tpu",
+    "printing-directly-from-a-dryer-box-ptfe-routing-tips-to-avoid-drag",
+    "why-drying-filament-cuts-post-processing-sanding-and-zit-removal-time"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Wet TPU Foams and Tears Like Damp Sponge"
+    },
+    {
+      "type": "p",
+      "text": "Thermoplastic polyurethane (TPU 95A and softer 85A) is dramatically more hygroscopic than PLA or PETG. Because TPU prints at 220°C–235°C, absorbed water flashes into superheated steam inside the nozzle, creating audible snapping pops, frothy micro-bubbles on outer walls, and microscopic steam voids between layers. A wet TPU drone bumper or industrial gasket can tear apart with light finger pressure."
+    },
+    {
+      "type": "table",
+      "caption": "TPU Drying Schedule & Print Quality Impact (1kg Spool, $28–$36/kg)",
+      "headers": ["TPU Condition", "Drying Temp & Time", "Nozzle Sound", "Layer Tear Strength", "Stringing Level"],
+      "rows": [
+        ["Unconditioned / Damp", "None", "Loud snapping/popping", "Poor (tears along Z-layers)", "Heavy hairy whiskers"],
+        ["Partially Dried", "55°C for 3 hours", "Occasional faint crackle", "Moderate", "Light wisps"],
+        ["Fully Dried + Direct Feed", "60°C–65°C for 6–8 hours", "Silent smooth extrusion", "Full elastic strength", "Near zero"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Always Print TPU Directly From the Dryer"
+    },
+    {
+      "type": "p",
+      "text": "In a 50%+ RH US workshop, freshly dried TPU starts absorbing surface moisture again within 2 to 4 hours. For any TPU print lasting more than 90 minutes, keep the spool inside a 50°C–55°C active dryer and feed through a short, low-friction 2.5mm or 3.0mm ID PTFE guide tube—or overhead directly into a direct-drive extruder with minimal tension."
+    },
+    {
+      "type": "callout",
+      "title": "Watch Spool Tension on Soft TPU",
+      "text": "Never feed TPU through a long, tight 1.9mm ID PTFE tube. Stretching soft TPU between a sticky dryer roller and the extruder gears causes severe under-extrusion even when the filament is bone-dry.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "3-Step TPU Pre-Print Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pre-dry at 60°C–65°C for 6 hours",
+          "text": "Vent the dryer lid slightly for the first 3 hours so TPU moisture escapes rapidly."
+        },
+        {
+          "name": "Lower dryer to 50°C holding mode while printing",
+          "text": "Keeps the outer filament wraps below 18% RH without softening the filament before it enters the extruder."
+        },
+        {
+          "name": "Listen to the first layer purge line",
+          "text": "If you hear even one faint 'pop' during the prime line, pause and give the spool another 2–3 hours in the dryer."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I dry TPU 95A at 70°C to speed up drying?",
+      "a": "60°C–65°C is safer. While TPU melts above 180°C, softer grades (85A/90A) can become tacky or stretch under spool tension at 70°C+."
+    },
+    {
+      "q": "Why did my brand-new vacuum-sealed TPU spool pop right out of the bag?",
+      "a": "TPU is frequently water-cooled in a bath during factory extrusion and can absorb moisture before bagging, or through micro-leaks during ocean shipping. Always dry new TPU before printing."
+    },
+    {
+      "q": "Does drying TPU fix stringing completely?",
+      "a": "Drying eliminates steam-driven oozing (the #1 cause of TPU stringing), though you should still keep travel speeds high and retraction modest (0.4mm–0.8mm on direct drive) to avoid jamming."
+    }
+  ]
+}

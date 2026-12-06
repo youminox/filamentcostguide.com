@@ -1,0 +1,88 @@
+{
+  "id": 289,
+  "slug": "how-z-hop-settings-prevent-knocked-over-tall-prints-without-stringing",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How Z-Hop Settings Prevent Knocked-Over Tall Prints Without Stringing",
+  "metaTitle": "Z-Hop Settings: Stop Knocked-Over Tall Prints Without Stringing",
+  "metaDescription": "Tall prints getting knocked off the bed at hour 5? Learn how Spiral Z-Hop (0.3mm–0.4mm) prevents nozzle collisions without creating cobweb stringing.",
+  "primaryKeyword": "z hop settings prevent knocked prints",
+  "excerpt": "One nozzle collision at 80% completion wipes out hours of profit. Here is how Spiral Z-Hop protects tall prints while keeping strings away.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-z-hop-settings-prevent-knocked-over-tall-prints-without-stringing.webp",
+  "imageAlt": "Tall narrow 3D printed cylindrical parts standing on a textured PEI bed with clean string-free walls",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-bed-adhesives-and-glue-sticks-for-petg-and-nylon-release",
+  "relatedSlugs": [
+    "best-bed-adhesives-and-glue-sticks-for-petg-and-nylon-release",
+    "how-minimum-layer-time-settings-slow-down-small-tall-prints",
+    "how-textured-pei-plates-eliminate-first-layer-failures-on-batch-runs"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Nozzles Knock Over Tall Prints in the First Place"
+    },
+    {
+      "type": "p",
+      "text": "Tall, narrow prints (vases, lithophanes, cosplay staffs, vertical brackets) act like levers on the build plate. Even a tiny 0.2mm upward curl on an overhang or a crossing Grid infill ridge can catch the traveling nozzle at 300 mm/s and snap the entire part off the bed."
+    },
+    {
+      "type": "p",
+      "text": "Enabling Z-Hop lifts the nozzle slightly before every travel move—but classic vertical \"Normal\" Z-Hop pauses over the print for a split second while lifting, leaving little blobs and cobweb strings."
+    },
+    {
+      "type": "table",
+      "caption": "Z-Hop Modes Compared for Tall Production Parts",
+      "headers": ["Z-Hop Mode", "Stringing Risk", "Collision Protection", "Print Time Penalty", "Best Use Case"],
+      "rows": [
+        ["Off (0 mm)", "Lowest", "None (hits infill/curls)", "0%", "Low, wide parts with Gyroid infill"],
+        ["Normal Vertical (0.4 mm)", "Medium-High", "High", "+4% to +8%", "Legacy slicers without Spiral mode"],
+        ["Spiral / Slope Z-Hop (0.3–0.4 mm)", "Very Low", "High", "+2% to +5%", "Tall narrow parts, PETG, multi-part plates"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Anti-Stringing Z-Hop Recipe in OrcaSlicer"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch Z-Hop Type from Normal to Spiral (or Slope)",
+          "text": "Spiral Z-Hop shears the molten filament strand cleanly in a tight circle as it lifts, virtually eliminating stringing."
+        },
+        {
+          "name": "Keep Z-Hop Height to 0.3mm–0.4mm (1.5x to 2x layer height)",
+          "text": "Lifting 1.0mm wastes time and stretches oozing filament; 0.35mm clears curled edges cleanly."
+        },
+        {
+          "name": "Switch infill from Grid to Gyroid or Cross Hatch",
+          "text": "Grid infill crosses itself on the same layer, creating raised bumps at every intersection that clip the nozzle."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Pair Z-Hop with a 5mm Outer Brim on Tall Parts",
+      "text": "Z-Hop stops the nozzle from hitting the part, while a 5mm outer brim (costing <$0.03 in PLA) doubles bed-contact area so tall prints don't wobble under fast bed-slinger Y-axis moves.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Z-Hop hurt Z-axis leadscrews or print quality?",
+      "a": "On modern printers with anti-backlash nuts or triple Z-motors, 0.3mm–0.4mm Z-Hop causes zero visible Z-banding. Only very loose single-Z leadscrews show slight layer variance."
+    },
+    {
+      "q": "Should I use Z-Hop for PETG?",
+      "a": "PETG oozes more than PLA, so use Spiral Z-Hop at 0.3mm with 'Avoid crossing curled overhangs' enabled rather than tall vertical hops."
+    },
+    {
+      "q": "Can I enable Z-Hop only above a certain height?",
+      "a": "Yes, in OrcaSlicer you can use a Height Range Modifier to keep Z-Hop off for the wide base and turn Spiral Z-Hop on above 40mm where leverage increases."
+    }
+  ]
+}

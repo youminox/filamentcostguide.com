@@ -1,0 +1,84 @@
+{
+  "id": 162,
+  "slug": "wood-fill-and-marble-pla-nozzle-size-rules-to-prevent-mid-print-jams",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "Wood-Fill and Marble PLA: Nozzle Size Rules to Prevent Mid-Print Jams",
+  "metaTitle": "Wood-Fill & Marble PLA: Nozzle Size Rules to Prevent Jams",
+  "metaDescription": "Stop mid-print clogs on 0.4mm nozzles. See nozzle diameter rules, abrasion math, and cycle-time savings for wood-fill and marble PLA decor orders.",
+  "primaryKeyword": "wood marble pla nozzle size guide",
+  "excerpt": "Wood fibers and marble flecks jam 0.4mm nozzles right when a 9-hour planter is 80% done. Switching to a 0.6mm nozzle cuts jam risk and slashes print time.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/wood-fill-and-marble-pla-nozzle-size-rules-to-prevent-mid-print-jams.webp",
+  "imageAlt": "3D printed wood-fill PLA planter and white marble PLA bust next to 0.4mm and 0.6mm nozzles on a workshop mat",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-wood-fill-pla-filaments-for-custom-home-decor-orders",
+  "relatedSlugs": [
+    "best-wood-fill-pla-filaments-for-custom-home-decor-orders",
+    "best-marble-and-stone-fill-pla-filaments-for-architectural-models",
+    "how-pigment-load-in-white-and-matte-pla-affects-clogging-rates"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Wood-Fill and Marble PLA Jam 0.4mm Nozzles"
+    },
+    {
+      "type": "p",
+      "text": "Wood-fill PLA blends 15% to 30% ground pine, bamboo, or cork flour into PLA resin, while marble PLA mixes dark speckled polymer chips or crushed stone dust into a matte white base. When those solid particles tumble through a narrow 0.4mm orifice during retractions, two or three fibers bridge across the throat—causing an instant mid-print jam."
+    },
+    {
+      "type": "table",
+      "caption": "Nozzle Size Rules for Wood-Fill & Marble PLA (250g Planter Example)",
+      "headers": ["Nozzle Diameter", "Minimum Particle Clearance", "Jam Risk (Wood 20%)", "Print Time (250g Planter)", "Recommended Material"],
+      "rows": [
+        ["0.4mm Brass", "Marginal (0.40mm)", "High (15%–25% fail rate)", "7h 40m", "Marble PLA only (low-fill)"],
+        ["0.5mm Hardened / Brass", "Good (0.50mm)", "Low–Moderate (<5%)", "5h 50m", "Fine wood-fill & marble"],
+        ["0.6mm Hardened Steel", "Safe (0.60mm)", "Very Low (<1%)", "4h 35m", "All wood-fill, stone, & marble"],
+        ["0.8mm Hardened Steel", "Wide open (0.80mm)", "Near Zero", "3h 15m", "Large architectural planters"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Double Win: Zero Jams Plus 40% Faster Print Times"
+    },
+    {
+      "type": "p",
+      "text": "Moving from a 0.4mm to a 0.6mm nozzle does more than prevent a $6.50 failed wood-PLA planter. Because a 0.6mm line width lets you print 0.28mm–0.32mm layers with fewer perimeter passes, that same 250g planter drops from 7.7 hours to 4.6 hours—freeing up 3 hours of printer capacity per unit while giving wood-fill a rustic, grain-like texture that buyers love."
+    },
+    {
+      "type": "callout",
+      "title": "Watch Out for Scorched Wood Flour",
+      "text": "Wood fibers char and carbonize if left sitting above 215°C during slow travel or pause routines. Print wood-fill PLA at 195°C–205°C, never leave the hotend idling at temp, and dry the spool at 50°C for 4 hours—wet wood swells inside the nozzle.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Workshop Setup Checklist for Composite Decor Orders"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Install a 0.6mm hardened steel or coated brass nozzle—stone-fill and dense wood-fill erode soft brass over 2–3kg.",
+        "Limit retraction to 0.5mm–0.8mm on direct drive (or 3.5mm on Bowden) and avoid excessive 'Z-hop' that stalls filament in the melt zone.",
+        "Add a 0.35mm–0.45mm minimum wall thickness margin in quotes, and price wood/marble spools at their true $26–$34/kg retail rate ($0.026–$0.034/g)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I stain and sand wood-fill PLA like real wood?",
+      "a": "Yes! Lightly sanding with 180–220 grit sandpaper exposes the wood fibers so gel stain or oil-based wood stain grips much better than on pure plastic."
+    },
+    {
+      "q": "Does marble PLA require a hardened nozzle?",
+      "a": "Most speckled marble PLAs use dark polymer flakes rather than real rock, so brass survives fine—though a 0.6mm nozzle still prevents random flake jams. True stone-fill or granite-fill PLA does require hardened steel."
+    },
+    {
+      "q": "Why does wood-fill PLA smell like toasted sawdust?",
+      "a": "Because it contains real wood flour heating to ~200°C. A mild campfire scent is normal; a sharp burnt-toast smell means your nozzle is too hot or partially clogged."
+    }
+  ]
+}

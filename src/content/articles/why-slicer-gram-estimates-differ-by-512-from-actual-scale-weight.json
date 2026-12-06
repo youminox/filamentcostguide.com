@@ -1,0 +1,90 @@
+{
+  "id": 332,
+  "slug": "why-slicer-gram-estimates-differ-by-512-from-actual-scale-weight",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Why Slicer Gram Estimates Differ by 5%–12% from Actual Scale Weight",
+  "metaTitle": "Why Slicer Gram Estimates Differ by 5%–12% From Actual Weight",
+  "metaDescription": "Your slicer says 120g, but your digital scale reads 133g. Learn the 5 reasons slicer weight estimates miss by 5%–12% and how to fix your quote math.",
+  "primaryKeyword": "slicer gram estimate vs actual weight",
+  "excerpt": "Slicers calculate weight from nominal 1.75mm math and default density—not your real spool's 1.78mm diameter, purge towers, or 103% flow multiplier.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-slicer-gram-estimates-differ-by-512-from-actual-scale-weight.webp",
+  "imageAlt": "3D printed orange PETG bracket on a digital gram scale reading 134.2g beside a laptop displaying a 121g slicer estimate",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+  "relatedSlugs": [
+    "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+    "how-to-weigh-remaining-filament-on-a-partial-spool-accurately",
+    "how-to-track-purge-poop-and-skirt-waste-weight-per-1kg-spool"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 5 Hidden Variables Behind Slicer Weight Drift"
+    },
+    {
+      "type": "p",
+      "text": "Bambu Studio, PrusaSlicer, and Cura estimate filament grams by multiplying extruded volume (mm³) by a hardcoded filament density (usually 1.24 g/cm³ for PLA). On a 100-part commercial run, that theoretical number routinely under-reports actual spool consumption by 5% to 12%. Here is why:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Wrong filament density profile: Matte PLA with mineral fillers can hit 1.32–1.38 g/cm³, while foaming LW-PLA drops below 0.80 g/cm³. A generic 1.24 g/cm³ profile is off by 8%–11% before you even hit print.",
+        "Extrusion multiplier / flow rate: Running 1.03 flow for watertight PETG or carbon-fiber blends pushes 3% more plastic than nominal CAD volume.",
+        "Filament diameter variance: A spool averaging 1.78mm instead of 1.75mm packs 3.4% more cross-sectional area per millimeter of feed.",
+        "Unaccounted purge, prime blobs, and color-change poop: Single-nozzle purge lines and AMS flush volumes add 4g–18g per job that some summary screens exclude from 'model weight.'",
+        "Moisture uptake: Unsealed nylon or PETG absorbs 0.5%–1.5% water weight by mass."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Slicer Estimate vs. Real Scale Weight Across 4 Common US Print Jobs",
+      "headers": ["Part & Material", "Slicer 'Model' Est.", "Actual Scale Weight (With Waste)", "Variance (%)", "Cost Error on 100-Unit Run ($22/kg)"],
+      "rows": [
+        ["Matte Black PLA Enclosure", "95.0g", "105.4g", "+10.9%", "+$22.88 unbilled"],
+        ["Clear PETG Bracket (1.03 Flow)", "62.0g", "67.8g", "+9.4%", "+$12.76 unbilled"],
+        ["2-Color PLA Logo Sign (AMS)", "48.0g", "63.5g (w/ poop)", "+32.3%", "+$34.10 unbilled"],
+        ["Standard Gray PLA+ Jig", "150.0g", "158.0g", "+5.3%", "+$17.60 unbilled"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Calibrate Your Slicer Density in 2 Minutes"
+    },
+    {
+      "type": "p",
+      "text": "You don't need to guess density. Print a test batch, weigh the finished part plus all removed supports and purge lines on a 0.1g digital scale, and adjust the filament's Density (g/cm³) field in your slicer profile using this ratio:"
+    },
+    {
+      "type": "callout",
+      "title": "Corrected Slicer Density Formula",
+      "text": "New Density = Current Slicer Density × (Actual Scale Grams / Slicer Estimated Grams). Example: 1.24 × (105.4 / 95.0) = 1.38 g/cm³ for your Matte PLA profile.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "When to Use Scale Weight Instead of Slicer Weight for Quoting"
+    },
+    {
+      "type": "p",
+      "text": "For one-off prototypes, applying a flat 1.10x waste multiplier to the slicer's total filament estimate is fast and safe. For repeat B2B orders of 25+ units, always run one sample part, weigh the part plus every gram of purge/support scrap on a bench scale, and lock that exact gross gram figure into your quoting spreadsheet."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does my finished print weigh LESS than the slicer estimate?",
+      "a": "If your print weighs 5%–10% less than the slicer predicted, check for under-extrusion, a partially clogged nozzle, or a filament spool running undersized at 1.69mm–1.71mm."
+    },
+    {
+      "q": "Does infill pattern change slicer vs. actual weight accuracy?",
+      "a": "Usually no, because infill volume is calculated mathematically, though high-speed printers running aggressive pressure advance can slightly under-extrude fast sparse infill."
+    },
+    {
+      "q": "Should I bill clients for purge lines and support waste?",
+      "a": "Yes. Your client is buying the finished part, and the support/purge plastic consumed to manufacture it is a direct COGS expense just like kerf waste in CNC or woodworking."
+    }
+  ]
+}

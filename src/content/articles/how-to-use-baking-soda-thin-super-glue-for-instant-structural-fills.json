@@ -1,0 +1,88 @@
+{
+  "id": 325,
+  "slug": "how-to-use-baking-soda-thin-super-glue-for-instant-structural-fills",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Use Baking Soda + Thin Super Glue for Instant Structural Fills",
+  "metaTitle": "Baking Soda + Super Glue for Instant 3D Print Gap Fills",
+  "metaDescription": "Fill broken tabs, 2mm helmet gaps, and stripped screw holes in 10 seconds using baking soda and thin cyanoacrylate super glue. Includes cost & sanding tips.",
+  "primaryKeyword": "baking soda super glue 3d print repair",
+  "excerpt": "Need to rebuild a snapped mounting tab or fill a 2mm helmet gap in 10 seconds? Baking soda and thin CA glue cure into a sandable acrylic-like rock.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-use-baking-soda-thin-super-glue-for-instant-structural-fills.webp",
+  "imageAlt": "Bottle of thin cyanoacrylate super glue and a small dish of baking soda repairing a cracked PLA mounting bracket on a workbench",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-glues-and-epoxies-for-bonding-multi-part-pla-and-petg-prints",
+  "relatedSlugs": [
+    "best-glues-and-epoxies-for-bonding-multi-part-pla-and-petg-prints",
+    "why-super-glue-leaves-white-fogging-on-dark-pla-and-how-to-prevent-it",
+    "super-glue-vs-2-part-epoxy-vs-plastic-welding-for-multi-part-props"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Chemistry: Why Baking Soda Turns Thin CA Glue into Solid Filler"
+    },
+    {
+      "type": "p",
+      "text": "Cyanoacrylate (super glue) polymerizes when it contacts trace moisture and alkaline ions. Sodium bicarbonate (ordinary $1.50 household baking soda) acts as both an instant alkaline catalyst and a fine mineral aggregate. When thin water-like CA glue wicks into packed baking soda, it cures in 2–5 seconds into a hard, white, zero-shrink composite you can immediately file, drill, or sand."
+    },
+    {
+      "type": "table",
+      "caption": "Quick Gap-Fill Comparison for US 3D Printing Workshops",
+      "headers": ["Filler Type", "Cure Time", "Cost per Repair", "Sandability", "Best Use Case"],
+      "rows": [
+        ["Baking Soda + Thin CA Glue", "3 – 5 seconds", "$0.08 – $0.15", "Hard (needs 150–220 grit)", "Rebuilding snapped tabs, 1–3mm structural gaps"],
+        ["1K Glazing Spot Putty", "30 – 45 min", "$0.25", "Very easy (soft)", "Shallow <0.5mm cosmetic seams only"],
+        ["2-Part 5-Min Epoxy", "15 – 30 min", "$0.90", "Gummy until full 24h cure", "High-stress load-bearing joints"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Apply It Without Creating an Unsandable Lump"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Back deep gaps with painter's tape from behind",
+          "text": "If you're filling an open crack, stick a strip of blue tape on the backside so the dry baking soda powder doesn't fall straight through."
+        },
+        {
+          "name": "Pack dry baking soda into the gap and level it flush",
+          "text": "Use a popsicle stick or finger to scrape excess powder flat—leaving it only slightly proud makes sanding 5x faster later."
+        },
+        {
+          "name": "Drip thin (low-viscosity) CA glue onto the powder",
+          "text": "Thin super glue wicks right through the powder; gel super glue sits on top and won't penetrate. Build deep repairs in 1.5mm layers."
+        },
+        {
+          "name": "Knock down immediately with a file or 150-grit sandpaper",
+          "text": "Because the composite cures harder than surrounding PLA, use a flat needle file or sanding block so you don't dish out the softer PLA around the repair."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Watch Out for Exothermic Heat & Fumes",
+      "text": "The reaction between baking soda and thin CA glue releases a sharp puff of acrid vapor and noticeable heat (briefly 70°C+ on big blobs). Keep your face back, work in a ventilated spot, and never drip glue onto powder stuck to your fingers.",
+      "tone": "warning"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use gel super glue instead of thin super glue with baking soda?",
+      "a": "No—gel CA is too thick to wick into the powder, leaving dry unbonded baking soda underneath a thin crust. Always use water-thin (5–20 cPs) cyanoacrylate."
+    },
+    {
+      "q": "Does baking soda + super glue work on PETG repairs too?",
+      "a": "Yes, especially if you scuff the PETG joint with 120-grit sandpaper first so the cured composite has mechanical tooth to grip."
+    },
+    {
+      "q": "Can I drill and tap a screw into a baking soda + CA repair?",
+      "a": "Yes! It's one of the fastest ways to rescue a stripped M3 self-tapping screw hole on a 10-hour enclosure print without reprinting."
+    }
+  ]
+}

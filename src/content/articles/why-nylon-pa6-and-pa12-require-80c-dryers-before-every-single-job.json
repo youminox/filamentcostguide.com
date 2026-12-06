@@ -1,0 +1,92 @@
+{
+  "id": 240,
+  "slug": "why-nylon-pa6-and-pa12-require-80c-dryers-before-every-single-job",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Why Nylon PA6 and PA12 Require 80C+ Dryers Before Every Single Job",
+  "metaTitle": "Why Nylon PA6 & PA12 Require 80°C+ Dryers Every Job (2026)",
+  "metaDescription": "Understand polyamide hydrogen bonding, why 55°C–65°C dryers fail on PA6/PA12, and how to dry Nylon at 80°C+ to protect high-margin B2B parts.",
+  "primaryKeyword": "drying nylon filament temperature",
+  "excerpt": "A 60°C PLA/PETG dryer barely touches moisture bound inside Nylon PA6. Here is why engineering shops use 80°C–90°C dryers before every job.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-nylon-pa6-and-pa12-require-80c-dryers-before-every-single-job.webp",
+  "imageAlt": "Carbon-fiber Nylon PA6-CF spool inside a high-temperature 80C filament dryer next to a printed industrial gear",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-high-temp-70c-filament-dryers-for-nylon-pc-and-asa",
+  "relatedSlugs": [
+    "best-high-temp-70c-filament-dryers-for-nylon-pc-and-asa",
+    "food-dehydrator-vs-dedicated-filament-dryer-safety-and-wattage-comparison",
+    "how-to-weigh-a-spool-before-and-after-drying-to-measure-water-loss"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Chemistry: Hydrogen Bonds Inside Polyamide"
+    },
+    {
+      "type": "p",
+      "text": "Unlike PLA or PETG where moisture mostly sits loosely between polymer chains, Nylon (PA6, PA66, and PA12) contains amide groups that form tight hydrogen bonds with water molecules. Breaking those bonds requires thermal energy well above 65°C. Running a standard 55°C–60°C budget dryer on Nylon PA6 leaves the core saturated—resulting in foaming, crackling nozzles, rough sandpaper-like walls, and 40% weaker parts."
+    },
+    {
+      "type": "table",
+      "caption": "Nylon Drying Requirements vs. Budget Dryer Limits",
+      "headers": ["Material", "Required Drying Temp", "Cycle Time", "Cost Per kg (US)", "Result at 55°C Budget Dryer"],
+      "rows": [
+        ["PA6 / PA6-CF", "80°C–90°C", "8–12 hours", "$45–$85/kg", "Fails (foaming & weak layers)"],
+        ["PA12 / PA12-CF", "75°C–85°C", "6–10 hours", "$55–$95/kg", "Severe under-drying"],
+        ["PAHT / PPA-CF", "85°C–100°C", "8–12 hours", "$80–$130/kg", "Unprintable without high-temp dryer"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why B2B Nylon Orders Demand Every-Job Drying"
+    },
+    {
+      "type": "p",
+      "text": "PA6 can absorb 2%–3% of its weight in water within 24 hours of open-air exposure. At $60–$90 per kilogram ($0.06–$0.09/g), a single failed 300g industrial jig wastes $18–$27 in filament alone, plus $40+ in machine time. Even if a spool was stored in a dry box, engineering shops run a 4-hour 80°C pre-dry and feed directly from a heated chamber during the print."
+    },
+    {
+      "type": "callout",
+      "title": "Check Spool Material Before Setting 80°C+",
+      "text": "High-temp Nylon spools usually ship on polycarbonate (PC) or high-temp ABS reels rated for 90°C–100°C. If you respooled Nylon onto a cheap recycled-PLA or polystyrene reel, 80°C will warp the spool flanges.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Nylon Pre-Print Protocol for High-Margin Parts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dry at 80°C–85°C for 8–12 hours before the first print",
+          "text": "Use a 70°C–90°C high-temp filament dryer, convection oven with accurate PID control, or modified food dehydrator."
+        },
+        {
+          "name": "Keep the dryer at 70°C while printing via PTFE",
+          "text": "For prints exceeding 3 hours, feed PA6/PA12 directly from the active dryer so outer wraps never re-absorb room humidity."
+        },
+        {
+          "name": "Seal warm into a <15% RH Mylar or gasket bin",
+          "text": "Pair with fresh molecular-sieve or orange silica desiccant immediately after unloading."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I dry PA6 or PA12 in a 70°C filament dryer if I just run it longer?",
+      "a": "70°C works moderately well for PA12 if run for 12–16 hours with good venting, but PA6 really needs 80°C–85°C to release deeply bound water molecules."
+    },
+    {
+      "q": "Is PA12 less sensitive to humidity than PA6?",
+      "a": "Yes. PA12 absorbs roughly half as much water as PA6, making it easier to print in humid workshops, though it still requires 75°C+ drying before critical jobs."
+    },
+    {
+      "q": "Why does wet Nylon look good on the first few layers and then get fuzzy?",
+      "a": "If the outer 2–3 meters were partially dried or you didn't feed from a dry box, the filament transitioning into the hotend becomes progressively wetter as the print continues."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": 282,
+  "slug": "how-nozzle-orifice-shape-affects-bridging-and-overhang-quality",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How Nozzle Orifice Shape Affects Bridging and Overhang Quality",
+  "metaTitle": "Nozzle Tip Geometry: How Orifice Shape Affects Bridges & Overhangs",
+  "metaDescription": "Flat nozzle tips iron overhangs better, while sharp-tipped nozzles squeeze into tight corners. Learn which nozzle geometry cuts support waste.",
+  "primaryKeyword": "nozzle tip geometry bridging overhangs",
+  "excerpt": "Two 0.4mm nozzles can produce wildly different overhangs. Here is how tip flat width, chamfer angle, and orifice polish impact your support costs.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-nozzle-orifice-shape-affects-bridging-and-overhang-quality.webp",
+  "imageAlt": "Close-up comparison of pointed versus wide-flat 3D printer nozzle tips next to overhang test prints",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-plated-copper-nozzles-for-high-temp-petg-and-asa-printing",
+  "relatedSlugs": [
+    "best-plated-copper-nozzles-for-high-temp-petg-and-asa-printing",
+    "how-a-worn-04mm-nozzle-causes-stringing-zits-and-failed-tolerances",
+    "why-copper-nozzles-excel-for-high-speed-petg-without-heat-loss"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Geometry Around the 0.4mm Hole"
+    },
+    {
+      "type": "p",
+      "text": "Most makers only check orifice diameter (0.4mm or 0.6mm), ignoring the flat shoulder surrounding the hole—often called the nozzle tip flat or land width. Standard V6 nozzles typically feature a 0.9mm to 1.0mm flat ring around a 0.4mm bore, while ultra-pointed nozzles taper down to a razor-thin 0.5mm–0.6mm tip."
+    },
+    {
+      "type": "p",
+      "text": "That tiny geometric difference directly controls how well molten plastic is compressed onto the layer below—especially on 45-to-60-degree overhangs where half the extruded line hangs in midair."
+    },
+    {
+      "type": "table",
+      "caption": "Nozzle Tip Geometry Trade-Offs for Commercial Print Quality",
+      "headers": ["Nozzle Tip Profile", "Tip Flat Diameter", "Overhang & Ironing Quality", "Bridging & Cooling Access", "Best Paid Use Case"],
+      "rows": [
+        ["Standard V6 Flat Tip", "0.9 – 1.0 mm", "High (good layer squish)", "Good", "General brackets, enclosures, top ironing"],
+        ["Wide-Flat Tip", "1.2 – 1.4 mm", "Very High on flat top surfaces", "Fair (radiates more heat onto bridges)", "Large flat lids, coasters, signage"],
+        ["Pointed / Sharp Cone", "0.5 – 0.6 mm", "Moderate (less downward squish)", "Excellent (cooling air hits trace fast)", "Miniatures, tight grooves, non-planar"],
+        ["Worn / Rounded Brass Tip", "Irregular >1.3 mm", "Poor (drags and curls overhangs)", "Poor (stringy bridges)", "Replace immediately ($1–$3 part)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Tip Shape Matters for Support Costs"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Cleaner 55-degree overhangs let you raise your support overhang threshold from 45 degrees to 55 degrees, cutting support filament waste by 20%–35% on housings.",
+        "Sharp-cone tips allow part-cooling airflow to hit the freshly extruded bridge immediately without being blocked by a wide brass shoulder.",
+        "Smooth nickel or WS2 coatings on plated copper tips prevent sticky PETG from clinging to the nozzle flat and curling upward."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Inspect Nozzle Flats Under a Phone Macro Lens",
+      "text": "If your bridging suddenly deteriorates on a 300-hour brass nozzle, check the tip with your phone's macro camera. Abrasive matte or white PLA wears the flat uneven, causing one side of an overhang to curl while the other prints fine.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Tune Slicer Line Width to Match Your Tip"
+    },
+    {
+      "type": "p",
+      "text": "Never set your line width wider than your nozzle's physical flat shoulder if you want crisp overhangs. For a 0.4mm nozzle with a 0.9mm flat, 0.42mm–0.45mm outer walls print cleanly; pushing 0.65mm line width on a narrow-tip nozzle leaves rounded, poorly supported edges on steep angles."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a plated copper nozzle bridge better than brass?",
+      "a": "Plated copper maintains more stable tip temperature and has a slicker non-stick nickel plating, which noticeably reduces PETG curling on bridges and steep overhangs."
+    },
+    {
+      "q": "Why do cheap $0.50 nozzles fail overhang tests?",
+      "a": "Budget nozzles often have burrs on the orifice rim or off-center holes, which pull extruded lines sideways as the nozzle turns corners."
+    },
+    {
+      "q": "Should I lower extrusion width for better bridging?",
+      "a": "In OrcaSlicer, setting Bridge Flow Ratio to 0.90–0.95 slightly stretches the molten strand across the gap, reducing sag without changing your outer wall widths."
+    }
+  ]
+}

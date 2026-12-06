@@ -1,0 +1,101 @@
+{
+  "id": 137,
+  "slug": "how-to-price-3d-printed-prototypes-with-multiple-client-revisions",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Price 3D Printed Prototypes with Multiple Client Revisions",
+  "metaTitle": "How to Price 3D Printed Prototypes & Revisions (US B2B Guide)",
+  "metaDescription": "Stop doing unlimited free CAD tweaks and test prints for B2B prototype clients. Use milestone revision pricing, hourly CAD rates, and batch iteration tiers.",
+  "primaryKeyword": "pricing 3d print prototype revisions",
+  "excerpt": "Engineers and inventors rarely get a prototype right on v1. If your quote doesn't cap revisions, v2 through v6 will erase your entire profit.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-3d-printed-prototypes-with-multiple-client-revisions.webp",
+  "imageAlt": "Three iterative versions of a 3D printed mechanical enclosure lined up on a US maker desk in front of dual CAD monitors",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-dual-monitor-desk-setups-for-cad-and-print-farm-management",
+  "relatedSlugs": [
+    "best-dual-monitor-desk-setups-for-cad-and-print-farm-management",
+    "how-to-charge-for-cad-design-and-stl-modification-time",
+    "how-to-price-b2b-prototype-runs-for-local-us-machine-shops"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Prototype Scope-Creep Problem"
+    },
+    {
+      "type": "p",
+      "text": "A local startup founder hires you to print a custom sensor housing for $120. After v1 arrives, they realize their PCB mounting holes are 1.5mm off and ask you to 'quickly nudge the standoffs and reprint it.' Then v3 needs a wider USB-C cutout. By v4, you have spent 5 hours in Fusion 360 and 18 hours of printer time—earning less than minimum wage."
+    },
+    {
+      "type": "p",
+      "text": "Professional US rapid-prototyping shops never bundle unlimited revisions into a flat print price. They separate **CAD Engineering**, **First-Article Print**, and **Revision Iterations** into clear line items."
+    },
+    {
+      "type": "table",
+      "caption": "Structured B2B Prototype & Revision Pricing Model (US Shop Benchmarks)",
+      "headers": ["Project Phase", "What's Included", "Typical US Rate", "Revision Policy"],
+      "rows": [
+        ["Phase 1: Initial CAD / Cleanup", "Parametric modeling or mesh repair", "$65 – $95 / hour (1 hr min)", "Includes 1 minor tolerance tweak"],
+        ["Phase 2: Prototype v1 Print", "1 functional print + caliper QC", "$35 – $120 per iteration", "Printed to approved STL/STEP"],
+        ["Phase 3: Client-Requested v2+ Prints", "Re-slice + new print + shipping", "Full print rate (or 15% repeat disc.)", "Paid per physical iteration"],
+        ["Phase 4: Extra CAD Revisions", "Hole moves, wall changes, new features", "$65 – $95 / hour (15-min increments)", "Billed before printing v2/v3"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Offer a '3-Iteration Prototype Bundle' That Closes More Deals"
+    },
+    {
+      "type": "p",
+      "text": "If a B2B client wants budget predictability, offer a prepaid **3-Revision Sprint Package** instead of open-ended hourly billing. For example: bundle initial CAD setup + up to 3 physical test prints (capped at 150g each) + 2 hours of revision CAD for $325 upfront. You lock in healthy revenue immediately, and the client knows their exact ceiling."
+    },
+    {
+      "type": "callout",
+      "title": "Always Separate Your Mistake From Client Design Changes",
+      "text": "If a part fails because your printer shifted layers or your caliper measurement was wrong, reprint it free. If the client changed their battery size or PCB dimensions, bill the revision at your standard CAD + print rate.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "4 Workflow Habits That Speed Up Prototype Revisions"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Print fit-check coupons first",
+          "text": "Instead of reprinting a 9-hour full enclosure to test a snap-fit clip, print a 20-minute cross-section coupon to verify clearance."
+        },
+        {
+          "name": "Use parametric CAD (Fusion 360 / Onshape)",
+          "text": "Store wall thickness, hole diameters, and clearances as named parameters so client tweaks take 3 minutes instead of 45."
+        },
+        {
+          "name": "Version-stamp every physical part",
+          "text": "Emboss `v1`, `v2`, `v3` in 0.4mm text on an inside face so neither you nor the client mixes up test iterations."
+        },
+        {
+          "name": "Require written sign-off before batch production",
+          "text": "Once v3 fits, get an email confirmation ('Approved v3 for 50-unit run') before committing the print farm."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I charge full price for a v2 prototype reprint?",
+      "a": "Yes for material, machine hours, and shipping—though many shops waive the $15–$25 order setup fee on same-week iterations if the client already supplied a print-ready STEP or STL."
+    },
+    {
+      "q": "What file format should I ask prototype clients for?",
+      "a": "Ask for `.STEP` or `.STP` files whenever possible rather than `.STL`. STEP files retain exact arcs and CAD geometry, making tolerance adjustments vastly faster."
+    },
+    {
+      "q": "Who owns the CAD files after a paid prototype project?",
+      "a": "State this in your quote: typically the client owns the final `.STEP`/`.STL` once paid in full, or you can charge a lower design rate if you retain manufacturing exclusivity."
+    }
+  ]
+}

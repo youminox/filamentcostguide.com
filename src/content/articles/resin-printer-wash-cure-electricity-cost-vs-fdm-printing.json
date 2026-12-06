@@ -1,0 +1,94 @@
+{
+  "id": 205,
+  "slug": "resin-printer-wash-cure-electricity-cost-vs-fdm-printing",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "Resin Printer + Wash & Cure Electricity Cost vs FDM Printing",
+  "metaTitle": "Resin vs FDM Electricity Cost: Wash & Cure Included (2026)",
+  "metaDescription": "Compare actual kWh and dollar electricity costs of MSLA resin printing (including wash and UV cure stations) vs FDM 3D printing in the US.",
+  "primaryKeyword": "resin vs fdm electricity cost",
+  "excerpt": "Resin printers skip the 100W heated bed, making them surprisingly cheap to power—until you factor in vat heaters, wash stations, and ventilation fans.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/resin-printer-wash-cure-electricity-cost-vs-fdm-printing.webp",
+  "imageAlt": "MSLA resin 3D printer beside a UV wash and cure station with a digital watt meter next to an FDM printer in a US workshop",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+  "relatedSlugs": [
+    "how-much-electricity-does-a-3d-printer-use-per-hour-in-the-us",
+    "how-much-does-it-cost-in-electricity-to-run-a-24-hour-print",
+    "best-smart-plugs-with-energy-monitoring-for-3d-printers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Resin Printers Use Half the Power of FDM Per Hour"
+    },
+    {
+      "type": "p",
+      "text": "An FDM printer spends most of its energy keeping a 220×220mm aluminum bed at 60°C–100°C and a hotend at 215°C+, averaging 100W–150W. An MSLA resin printer has no heated bed or hotend—just a monochrome LCD screen, UV LED array, and a single Z-axis stepper motor—drawing only 35W–55W on average."
+    },
+    {
+      "type": "h3",
+      "text": "The Hidden Resin Loads: Vat Heaters and Exhaust Fans"
+    },
+    {
+      "type": "p",
+      "text": "In a cool 62°F US basement or garage, photopolymer resin becomes too viscous to print reliably below 75°F (24°C). Adding a 60W–100W mini vat heater or enclosure heater brings resin power draw right back up to FDM levels, while continuous inline exhaust fans add another 20W–35W."
+    },
+    {
+      "type": "table",
+      "caption": "Electricity Comparison for a 6-Hour Batch Job (US Average $0.17/kWh)",
+      "headers": ["Workflow", "Avg Wattage", "Run Time", "Total kWh", "Electricity Cost"],
+      "rows": [
+        ["MSLA Resin Printer (Room Temp 74°F)", "45W", "6.0 hrs", "0.270 kWh", "$0.046"],
+        ["Wash & Cure Station (10m wash + 10m UV)", "48W", "0.33 hrs", "0.016 kWh", "$0.003"],
+        ["Inline Exhaust Fan (6.5 hrs)", "25W", "6.5 hrs", "0.163 kWh", "$0.028"],
+        ["Resin Total (with Vat Heater in Cold Room)", "115W equiv.", "6.0 hrs", "0.706 kWh", "$0.120"],
+        ["FDM Printer (PLA, 60°C Bed)", "115W", "6.0 hrs", "0.690 kWh", "$0.117"],
+        ["FDM Printer (ABS, 100°C Bed)", "185W", "6.0 hrs", "1.110 kWh", "$0.189"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Batch Density Changes the Per-Part Electricity Math"
+    },
+    {
+      "type": "p",
+      "text": "Resin printing cures an entire layer simultaneously, so printing 12 tabletop miniatures takes the exact same 4 hours and ~0.18 kWh as printing 1 miniature. On an FDM printer, 12 miniatures take roughly 12× longer, multiplying kWh per part. For small, high-detail batch parts, resin beats FDM on electricity per unit by 5×–10×."
+    },
+    {
+      "type": "callout",
+      "title": "Electricity Is Tiny Compared to IPA & Gloves",
+      "text": "Even though a wash and cure cycle uses less than half a cent of electricity ($0.003), isopropyl alcohol evaporation, nitrile gloves, and FEP film wear cost $0.45–$1.20 per batch. Always include consumables—not just kWh—when quoting resin jobs.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Your Exact Resin Station Draw"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Plug the resin printer, vat heater, wash/cure unit, and exhaust fan into a single smart power strip with kWh monitoring.",
+        "Log total kWh over 10 full print-wash-cure cycles and divide by total parts produced.",
+        "Remember that in states like California ($0.32/kWh) or Hawaii ($0.42/kWh), keeping a vat heater on 24/7 while idle wastes $12–$20/month—always use a thermostat or smart timer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much electricity does a wash and cure station use?",
+      "a": "Most desktop wash and cure stations draw 36W–50W. Running a 10-minute wash and a 10-minute UV cure consumes about 0.016 kWh—roughly $0.003 at the US average rate of $0.17/kWh."
+    },
+    {
+      "q": "Does a resin printer use more electricity than an FDM printer?",
+      "a": "No. At normal room temperature (72°F–78°F), an MSLA resin printer uses 35W–55W compared to 100W–185W for an FDM printer with a heated bed. Only when you run a resin vat heater and exhaust fan continuously do their wattages match."
+    },
+    {
+      "q": "Should I leave my resin vat heater on overnight between prints?",
+      "a": "No. Pre-heat the resin for 20–30 minutes before starting a print, or use a smart plug schedule, rather than burning 60W–100W all day when the printer is idle."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": 224,
+  "slug": "why-brand-new-vacuum-sealed-filament-spools-sometimes-arrive-wet",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Why Brand-New Vacuum-Sealed Filament Spools Sometimes Arrive Wet",
+  "metaTitle": "Why Brand-New Sealed Filament Spools Arrive Wet (2026)",
+  "metaDescription": "Learn why factory vacuum-sealed PLA, PETG, and TPU spools can arrive damp straight out of the box—from water-bath extrusion cooling to cardboard spool cores.",
+  "primaryKeyword": "new filament spool arrives wet",
+  "excerpt": "Vacuum-sealed plastic and a tiny 5g silica packet do not guarantee dry filament. Here is how moisture sneaks in at the factory and during ocean freight.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-brand-new-vacuum-sealed-filament-spools-sometimes-arrive-wet.webp",
+  "imageAlt": "Freshly unboxed vacuum-sealed filament spool with a tiny 5g silica packet next to a digital hygrometer and single-spool dryer",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-single-spool-filament-dryers-under-65-for-home-workshops",
+  "relatedSlugs": [
+    "how-wet-filament-ruins-margins-stringing-blobs-and-brittle-snap",
+    "how-to-tell-if-pla-has-absorbed-too-much-moisture-before-printing",
+    "best-single-spool-filament-dryers-under-65-for-home-workshops"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "3 Reasons 'Factory-Sealed' Does Not Mean 'Factory-Dry'"
+    },
+    {
+      "type": "p",
+      "text": "Many makers trust a tight vacuum bag as proof that a new spool is bone-dry. In commercial print farms, assuming a fresh spool is dry causes more surprise PETG and TPU stringing than almost anything else. Three manufacturing and shipping realities explain why:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Extrusion Water Cooling Baths: During manufacturing, hot 1.75mm filament exits the extruder die and passes directly through a long water trough to cool and hold diameter tolerance. If air-knife blowers miss residual surface moisture before winding, water gets sealed inside the spool.",
+        "Cardboard Spools Hold Up to 10% Moisture by Weight: Eco-friendly cardboard spools act like sponges in humid factory warehouses. Once vacuum-sealed, the cardboard slowly releases trapped moisture into the filament—far overwhelming the tiny 5-gram desiccant packet.",
+        "Permeable Bags & Shipping Micro-Pinholes: Standard PE/PA vacuum bags are not 100% vapor-impermeable over 6 months in humid ocean containers or US coastal warehouses, and sharp cardboard edges frequently poke tiny pinholes during rough parcel transit."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Typical Out-of-the-Box Moisture Risk by Material (US Retail Spools)",
+      "headers": ["Material", "Chance New Spool Needs Drying", "Recommended Pre-Dry Before Paid Job", "Risk of Skipping"],
+      "rows": [
+        ["Standard PLA / PLA+", "15%–25%", "Optional (4 hrs @ 48°C if stringy/brittle)", "Low–Moderate"],
+        ["PETG / Matte PLA", "45%–60%", "Recommended (5 hrs @ 60°C for PETG)", "High (stringing & blobs)"],
+        ["TPU (Flexible)", "70%–85%", "Mandatory (6 hrs @ 55°C)", "Very High (popping & weak layers)"],
+        ["Nylon / PA-CF / PVA", "90%+", "Mandatory (8–12 hrs @ 75°C)", "Critical (total print failure)"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Why the Tiny 5g Factory Silica Packet Can't Fix a Wet Spool",
+      "text": "A 5-gram silica packet can only adsorb about 1.2–1.5 grams of water total—often already spent absorbing air during packaging. It can maintain dryness in a tight bag, but it cannot pull bound water out of a damp 1,000g polymer spool.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "The 10-Second Unboxing Check for Print Farms"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Inspect the vacuum bag before cutting it open: if the plastic is loose or puffy instead of shrink-wrapped tight around the spool, assume it has a pinhole and dry it immediately.",
+        "Flex the filament tip gently on PLA: if it snaps cleanly like dry spaghetti instead of bending smoothly, dry it at 48°C for 4–5 hours.",
+        "Make pre-drying a standard intake step for all PETG, TPU, and Nylon spools—at $0.04/spool in electricity, it is cheap insurance."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do filament manufacturers use water baths if water ruins filament?",
+      "a": "Water baths cool molten extruded filament uniformly and rapidly so the 1.75mm diameter stays within ±0.02mm. Budget brands sometimes skip long post-winding oven drying to cut factory energy costs."
+    },
+    {
+      "q": "Are foil-lined Mylar bags better than clear vacuum bags?",
+      "a": "Yes. Metallized Mylar bags have a much lower moisture vapor transmission rate (MVTR) than thin clear plastic bags, keeping high-end Nylon and engineering spools dry far longer in transit."
+    },
+    {
+      "q": "Should I dry a brand-new spool if the vacuum bag is still tight?",
+      "a": "For standard PLA, you can usually test-print straight away. For PETG, TPU, and Nylon, pre-drying even a tightly sealed new spool for 4–8 hours eliminates factory-trapped moisture."
+    }
+  ]
+}

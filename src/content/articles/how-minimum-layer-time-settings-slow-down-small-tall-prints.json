@@ -1,0 +1,88 @@
+{
+  "id": 286,
+  "slug": "how-minimum-layer-time-settings-slow-down-small-tall-prints",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How Minimum Layer Time Settings Slow Down Small Tall Prints",
+  "metaTitle": "Minimum Layer Time Explained: Why Small Tall 3D Prints Run Slow",
+  "metaDescription": "Wonder why your fast printer crawls on small pegs, antennas, or finials? Learn how Minimum Layer Time works and how batching plates fixes your profit.",
+  "primaryKeyword": "minimum layer time print speed",
+  "excerpt": "Your 300 mm/s printer might be running at 18 mm/s on small tall parts. Here is how Minimum Layer Time throttles speed—and how batching fixes it.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-minimum-layer-time-settings-slow-down-small-tall-prints.webp",
+  "imageAlt": "Build plate filled with twelve small tall 3D printed PLA standoffs showing clean cooling vs a single melted spire",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "04mm-vs-06mm-nozzle-kits-which-saves-more-print-farm-money",
+  "relatedSlugs": [
+    "04mm-vs-06mm-nozzle-kits-which-saves-more-print-farm-money",
+    "how-acceleration-limits-3000-vs-10000-mms2-affect-real-print-time",
+    "how-z-hop-settings-prevent-knocked-over-tall-prints-without-stringing"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Fast Printers Crawl on Small Pegs and Finials"
+    },
+    {
+      "type": "p",
+      "text": "Suppose a customer orders a single 12mm-diameter, 90mm-tall replacement knob. You slice it at 200 mm/s, yet the slicer predicts 42 minutes—and when you watch the printer, the head creeps along like a 2016 bed slinger. That is your filament profile's Minimum Layer Time (often labeled \"Slow printing down for better layer cooling\") overriding every speed setting."
+    },
+    {
+      "type": "p",
+      "text": "Each 0.20mm layer on a 12mm peg only takes ~1.5 seconds at full speed. Without a forced slowdown, the hot nozzle stays directly over soft, uncooled PLA, turning the top of the peg into a droopy, warped mush."
+    },
+    {
+      "type": "table",
+      "caption": "12mm x 90mm Replacement Peg: Single Part vs Batching 6 on One Plate",
+      "headers": ["Plate Setup", "Time Per Layer @ Full Speed", "Cooling Throttle Applied", "Total Print Time", "Time Per Part"],
+      "rows": [
+        ["1 Peg (8s Min Layer Time)", "1.5 s", "Slowed to ~25 mm/s", "44 min", "44.0 min/part"],
+        ["6 Pegs (8s Min Layer Time)", "9.0 s total", "Full 200 mm/s speed!", "52 min", "8.7 min/part"],
+        ["12 Pegs (8s Min Layer Time)", "18.0 s total", "Full 200 mm/s speed!", "96 min", "8.0 min/part"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three Ways to Beat Minimum Layer Time Without Melting Parts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Batch 4–12 parts per plate (or add a sacrificial cooling tower)",
+          "text": "Printing multiple copies gives each part 8–12 seconds to cool naturally while the nozzle works on the other parts—no speed throttling needed."
+        },
+        {
+          "name": "Check the \"Min Print Speed\" floor in your cooling tab",
+          "text": "Default Min Print Speed is often 10–15 mm/s. For PLA with strong 5015/auxiliary fans, you can safely raise Min Print Speed to 25–30 mm/s and drop Layer Time from 8s to 5s."
+        },
+        {
+          "name": "Never quote single small tall parts at standard per-gram rates",
+          "text": "One 8g peg can consume 45 minutes of machine time. Always quote using actual slicer time, not part weight."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "PETG Needs Higher Minimum Layer Time Than PLA",
+      "text": "PETG prints hotter (240C) and uses less fan (20%–40%). If you drop Minimum Layer Time below 8–10 seconds on small PETG shafts, layers will sag and lose dimensional accuracy.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where is Minimum Layer Time in OrcaSlicer and Bambu Studio?",
+      "a": "Open Filament Settings > Cooling > Layer time. You will see two sliders: 'Max fan speed threshold' (often 6–8s) and 'Slow printing down for better layer cooling' with Min print speed."
+    },
+    {
+      "q": "Can I just turn off Minimum Layer Time to print faster?",
+      "a": "Only if you have massive auxiliary side-fan cooling or you are printing multiple parts on the bed. Turning it off on a single thin spire will melt the upper layers into a blob."
+    },
+    {
+      "q": "Does a 0.6mm nozzle help on small tall prints?",
+      "a": "Not much if you are already cooling-limited. A 0.6mm nozzle deposits even more heat per layer, so Minimum Layer Time will still throttle you unless you batch multiple parts."
+    }
+  ]
+}

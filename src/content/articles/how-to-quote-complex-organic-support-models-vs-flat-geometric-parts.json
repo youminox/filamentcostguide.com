@@ -1,0 +1,98 @@
+{
+  "id": 131,
+  "slug": "how-to-quote-complex-organic-support-models-vs-flat-geometric-parts",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Quote Complex Organic Support Models vs Flat Geometric Parts",
+  "metaTitle": "Quoting Organic Support Models vs Flat 3D Prints (US Math)",
+  "metaDescription": "Stop underpricing support-heavy miniatures, sculptures, and organic brackets. See how support removal labor and scar cleanup change your US quote.",
+  "primaryKeyword": "quoting high support vs flat 3d prints",
+  "excerpt": "Two 100g prints can have wildly different profit margins if one pops off a flat plate in 10 seconds and the other needs 25 minutes of support removal.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-quote-complex-organic-support-models-vs-flat-geometric-parts.webp",
+  "imageAlt": "Side-by-side comparison on a US workbench of a flat geometric bracket and an organic figurine encased in tree supports with flush cutters",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "how-to-factor-support-material-weight-into-customer-quotes",
+    "why-charging-3x-filament-cost-fails-on-long-12-hour-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Two 100-Gram Models Never Cost the Same to Produce"
+    },
+    {
+      "type": "p",
+      "text": "If you quote strictly by final part weight or raw print hours, flat geometric parts subsidize your complex organic orders. A flat 100g mounting plate prints with zero supports, pops off a PEI sheet in 10 seconds, and ships immediately. An organic 100g sculpture or overhanging duct often adds 35g of tree supports, prints 40% slower due to overhangs, and requires 20 minutes of careful flush-cutter and sanding cleanup."
+    },
+    {
+      "type": "table",
+      "caption": "Flat Geometric Part vs. Organic High-Support Model (100g Net Part Weight)",
+      "headers": ["Cost Component", "Flat Geometric Bracket", "Organic Support-Heavy Model", "Quote Difference"],
+      "rows": [
+        ["Usable + Support Filament ($22/kg)", "102g ($2.24)", "138g ($3.04)", "+$0.80"],
+        ["Machine Time (@ $2.50/hr)", "2.8 hrs ($7.00)", "4.6 hrs ($11.50)", "+$4.50"],
+        ["Support Removal & Scar Cleanup (@ $30/hr)", "1 min ($0.50)", "22 min ($11.00)", "+$10.50"],
+        ["Failure / Scrap Risk Buffer", "3% ($0.29)", "12% ($3.06)", "+$2.77"],
+        ["Total Production Cost (Before Markup)", "$10.03", "$28.60", "2.85x higher cost"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Use a 3-Tier Complexity Multiplier in Your Quoting Sheet"
+    },
+    {
+      "type": "p",
+      "text": "Instead of guessing cleanup minutes on every email, classify every incoming STL into one of three support tiers before generating the customer quote:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Tier 1 — Support-Free / Flat (1.0x labor): Chamfered brackets, enclosures, and flat-bottomed organizers. Bill 2 minutes of plate-clear labor.",
+        "Tier 2 — Moderate Supports (1.4x–1.6x labor): Functional housings with bridging or minor overhangs. Bill 10–12 minutes of deburring and support snapping.",
+        "Tier 3 — Dense Organic / Encapsulated (2.0x+ labor): Miniatures, figurines, cosplay armor, or internal channels. Bill 20–35 minutes of hand cleanup plus a 12% scrap buffer."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include Support Filament in Slicer Weight",
+      "text": "Always read the slicer's 'Total Filament Used (Model + Supports + Flush)' rather than just the bare STL mass. Tree supports on organic models routinely account for 20%–35% of total spool consumption.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "How to Reduce Support Quotes Without Losing the Sale"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Offer a split-and-glue orientation option",
+          "text": "Ask the client if you can slice an organic model along a flat plane and bond it afterward—often cutting support waste by 60% and improving underside surface finish."
+        },
+        {
+          "name": "Quote 'Raw Off-Plate' vs. 'Cleaned & Sanded' tiers",
+          "text": "Hobbyists and engineers often happily pay $15 less if they can snap off the tree supports themselves."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much extra should I charge for support removal?",
+      "a": "Charge your shop labor rate ($25–$45/hr in the US) for the actual minutes spent removing supports and sanding scars. For dense organic models, that usually adds $8 to $18 per piece."
+    },
+    {
+      "q": "Do tree supports cost less than normal grid supports?",
+      "a": "Usually yes—tree/organic supports typically use 15%–30% less filament and detach faster, though tall slender trees still carry a higher knock-over failure risk on bedslingers."
+    },
+    {
+      "q": "Should I charge more if a client sends a poorly oriented STL?",
+      "a": "Only if re-orienting or splitting it requires CAD repair time. Otherwise, re-orient it in the slicer to minimize supports and quote based on your optimized print profile."
+    }
+  ]
+}

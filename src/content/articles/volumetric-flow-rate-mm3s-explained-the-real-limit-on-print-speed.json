@@ -1,0 +1,84 @@
+{
+  "id": 260,
+  "slug": "volumetric-flow-rate-mm3s-explained-the-real-limit-on-print-speed",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "Volumetric Flow Rate (mm3/s) Explained: The Real Limit on Print Speed",
+  "metaTitle": "Volumetric Flow Rate (mm3/s) Explained: Real 3D Print Speed",
+  "metaDescription": "Setting 300 mm/s in your slicer does nothing if your hotend caps at 15 mm3/s. Learn the volumetric flow formula and how it cuts print time and cost.",
+  "primaryKeyword": "volumetric flow rate 3d printing speed",
+  "excerpt": "Linear speed (mm/s) is mostly marketing if your hotend cannot melt plastic fast enough. Here is the simple 3-number formula that governs real print speed.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/volumetric-flow-rate-mm3s-explained-the-real-limit-on-print-speed.webp",
+  "imageAlt": "Slicer preview screen showing volumetric flow rate color-coded across a 3D printed bracket beside a high-flow brass nozzle",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-high-flow-cht-style-nozzles-for-cutting-print-time",
+  "relatedSlugs": [
+    "best-high-flow-cht-style-nozzles-for-cutting-print-time",
+    "cht-multi-channel-nozzle-melt-gain-real-flow-benchmarks-for-petg",
+    "04mm-vs-06mm-nozzle-print-time-and-cost-savings-on-custom-brackets"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Volumetric Flow Formula Every Maker Should Know"
+    },
+    {
+      "type": "p",
+      "text": "Your hotend does not care how fast the gantry moves in millimeters per second—it only cares how many cubic millimeters of solid plastic it must melt every second (mm3/s). The exact formula is: Volumetric Flow = Line Width (mm) × Layer Height (mm) × Print Speed (mm/s). On a standard 0.4mm nozzle at 0.20mm layers and 0.42mm width, printing at 200 mm/s requires 16.8 mm3/s."
+    },
+    {
+      "type": "table",
+      "caption": "Volumetric Flow Demand (mm3/s) by Nozzle & Speed",
+      "headers": ["Nozzle & Layer Height", "Line Width", "100 mm/s Flow", "180 mm/s Flow", "250 mm/s Flow"],
+      "rows": [
+        ["0.4mm @ 0.20mm LH", "0.42mm", "8.4 mm3/s", "15.1 mm3/s", "21.0 mm3/s"],
+        ["0.4mm @ 0.28mm LH", "0.45mm", "12.6 mm3/s", "22.7 mm3/s", "31.5 mm3/s"],
+        ["0.6mm @ 0.30mm LH", "0.62mm", "18.6 mm3/s", "33.5 mm3/s", "46.5 mm3/s"],
+        ["0.8mm @ 0.40mm LH", "0.84mm", "33.6 mm3/s", "60.5 mm3/s", "84.0 mm3/s"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Your 300 mm/s Printer Slows Down on 0.6mm Nozzles"
+    },
+    {
+      "type": "p",
+      "text": "Modern slicers like OrcaSlicer and Bambu Studio enforce a 'Max Volumetric Speed' ceiling in every filament profile (often 15–22 mm3/s for PLA and 10–14 mm3/s for PETG). If you install a 0.6mm nozzle at 0.30mm layers and leave your filament capped at 15 mm3/s, the slicer automatically throttles your linear speed down to 80 mm/s—even if you typed 250 mm/s into the speed tab."
+    },
+    {
+      "type": "callout",
+      "title": "How High-Flow CHT Nozzles Unlock Real Time Savings",
+      "text": "Splitting the filament into 3 internal channels inside a CHT-style nozzle increases melt surface area, raising safe flow from ~16 mm3/s to ~24–28 mm3/s—cutting infill and thick-wall print times by 20%–30%.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Check Flow Bottlenecks in Your Slicer"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Slice your model and switch the preview color scheme from 'Line Type' to 'Flow' (mm3/s).",
+        "If infill and inner walls are flat-lined at your filament's max flow cap (say 15 mm3/s), faster acceleration settings will not speed up that print.",
+        "To actually print faster, either increase melt capacity (CHT nozzle or +5°C temp) or reduce part cooling/acceleration bottlenecks on short segments."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a typical safe volumetric flow rate for a standard V6 or MK8 hotend?",
+      "a": "A standard brass V6 hotend reliably melts 11–14 mm3/s of PLA and 8–10 mm3/s of PETG before under-extrusion begins."
+    },
+    {
+      "q": "Does increasing volumetric flow rate hurt part strength?",
+      "a": "Only if you push past your hotend's melt capacity, which extrudes cooler, poorly bonded plastic. Stay 15% below your tested failure limit for functional parts."
+    },
+    {
+      "q": "Why does PETG have a lower max volumetric flow than PLA?",
+      "a": "PETG has higher melt viscosity and needs slightly more residence time in the heater block to reach uniform core temperature without shearing or turning dull."
+    }
+  ]
+}

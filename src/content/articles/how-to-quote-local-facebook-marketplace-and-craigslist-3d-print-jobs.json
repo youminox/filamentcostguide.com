@@ -1,0 +1,93 @@
+{
+  "id": 105,
+  "slug": "how-to-quote-local-facebook-marketplace-and-craigslist-3d-print-jobs",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Quote Local Facebook Marketplace and Craigslist 3D Print Jobs",
+  "metaTitle": "How to Quote Local Facebook Marketplace & Craigslist 3D Prints",
+  "metaDescription": "Price local US 3D print-on-demand jobs on Facebook Marketplace and Craigslist without getting ghosted or underpaid for pickup coordination.",
+  "primaryKeyword": "how to quote local 3d print jobs",
+  "excerpt": "Local buyers skip shipping and Etsy fees, but they cost you messaging time and meetup coordination. Here is how to quote local jobs cleanly.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-quote-local-facebook-marketplace-and-craigslist-3d-print-jobs.webp",
+  "imageAlt": "Local US maker handing a freshly printed custom automotive bracket to a customer near a compact card reader on a workbench",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-compact-pos-card-readers-for-selling-3d-prints-at-maker-faires",
+  "relatedSlugs": [
+    "best-compact-pos-card-readers-for-selling-3d-prints-at-maker-faires",
+    "minimum-order-fee-strategy-for-small-2-filament-prints",
+    "how-to-price-rush-24-hour-turnaround-3d-printing-orders"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Local 3D Print Jobs Are Different From Online Orders"
+    },
+    {
+      "type": "p",
+      "text": "When you list custom 3D printing services on Facebook Marketplace, Craigslist, or Nextdoor, you avoid Etsy's 9.5%–10.8% fee stack and USPS postage. However, local buyers often send broken STL links, ask for 10 rounds of color questions, and occasionally no-show at pickup."
+    },
+    {
+      "type": "p",
+      "text": "If you quote $6.00 for a local bracket just because it only uses $1.20 of PETG, you will spend 35 minutes messaging and waiting on your porch for $4.80."
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Local US Quote Structure (Cash / Venmo / Card Tap)",
+      "headers": ["Order Tier", "Example Job", "Minimum / Formula", "Deposit Policy"],
+      "rows": [
+        ["Small One-Off", "Keycap, clip, knob (<3 hrs)", "$15.00–$20.00 minimum", "100% upfront before slicing"],
+        ["Medium Functional", "Garage bracket, tool mount (3–8 hrs)", "$12 setup + $2.50/hr + $0.06/g", "50%–100% upfront"],
+        ["Large / Multi-Part", "Cosplay prop, enclosure (12+ hrs)", "$15 setup + $3.00/hr + $0.06/g", "50% non-refundable deposit"],
+        ["CAD / Reverse-Eng", "Broken part recreation", "$45–$75/hr CAD + print quote", "100% CAD fee upfront"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A 4-Step Script That Filters Out Tire-Kickers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Ask for the STL/3MF file and material up front",
+          "text": "Reply: 'Happy to quote! Please send the STL/3MF link or file, desired color, and whether it needs indoor (PLA) or heat-resistant (PETG/ASA) strength.'"
+        },
+        {
+          "name": "Slice and send a single all-in price with pickup window",
+          "text": "Give one firm number (e.g., '$26 total, ready tomorrow after 5 PM at [neighborhood cross-streets]') instead of itemizing grams."
+        },
+        {
+          "name": "Collect a deposit before hitting Print",
+          "text": "Never start a custom job—especially in an unusual color—without Venmo, Zelle, Cash App, or a tap-to-pay invoice paid first."
+        },
+        {
+          "name": "Offer porch pickup or a public meetup spot",
+          "text": "Save 20 minutes per order by using a labeled porch pickup bin after payment clears, or batch meetups at a nearby coffee shop."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Watch Out for 'I Can Buy a Printer for That' Replies",
+      "text": "Do not discount below your $15–$20 shop minimum to win a bargain hunter. Local customers who value same-day or next-day turnaround without buying a $300 printer and learning CAD gladly pay $20–$45 for a working part.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I require a deposit for local 3D printing orders?",
+      "a": "Yes. Always collect 50% to 100% upfront via Venmo, Zelle, or card before starting the print, especially for custom colors or prints over 3 hours."
+    },
+    {
+      "q": "What is a fair minimum charge for local Facebook Marketplace 3D prints?",
+      "a": "Most US local makers enforce a $15 to $25 minimum order fee to cover file checking, bed prep, messaging, and pickup handoff."
+    },
+    {
+      "q": "How do I accept card payments in person for local 3D print jobs?",
+      "a": "Use a compact Bluetooth tap-to-pay reader (Square, Stripe, or PayPal Zettle) or send a quick payment link; standard US card-present fees run about 2.6% + $0.10."
+    }
+  ]
+}

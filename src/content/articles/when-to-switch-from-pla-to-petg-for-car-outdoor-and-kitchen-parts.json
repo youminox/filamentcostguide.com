@@ -1,0 +1,93 @@
+{
+  "id": 154,
+  "slug": "when-to-switch-from-pla-to-petg-for-car-outdoor-and-kitchen-parts",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "When to Switch from PLA to PETG for Car, Outdoor, and Kitchen Parts",
+  "metaTitle": "When to Switch from PLA to PETG for Car, Outdoor, and Kitchen Parts",
+  "metaDescription": "Use temperature, UV, and moisture thresholds to decide when paid 3D prints must switch from PLA to PETG—plus the exact per-part cost difference.",
+  "primaryKeyword": "when to use petg instead of pla",
+  "excerpt": "PLA softens at 55°C (131°F)—well below a parked US car dashboard. Here is the clear decision matrix for switching to PETG without overcharging clients.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/when-to-switch-from-pla-to-petg-for-car-outdoor-and-kitchen-parts.webp",
+  "imageAlt": "Comparison of a heat-warped PLA car phone mount next to an intact black PETG mount on a sunny workshop table with an infrared thermometer",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-petg-filaments-for-functional-custom-brackets-and-mounts",
+  "relatedSlugs": [
+    "best-petg-filaments-for-functional-custom-brackets-and-mounts",
+    "pla-heat-deflection-temperature-55c-avoiding-warped-summer-shipments",
+    "petg-vs-asa-for-outdoor-us-signage-cost-uv-resistance-and-fumes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 55°C Threshold: Where PLA Fails and PETG Takes Over"
+    },
+    {
+      "type": "p",
+      "text": "Standard PLA has a glass transition temperature near 55°C–60°C (131°F–140°F). On a 85°F US summer afternoon, a dark car interior easily reaches 145°F–160°F, turning a PLA dash mount into a drooping pretzel within an hour. PETG raises heat deflection to roughly 70°C–75°C (158°F–167°F) while adding impact toughness and better resistance to dishwashers, rain, and UV exposure."
+    },
+    {
+      "type": "table",
+      "caption": "PLA vs. PETG Decision Matrix for US Custom Orders (100g Part)",
+      "headers": ["Environment / Use Case", "Recommended Material", "Raw Material Cost (100g)", "Print Time & Energy Delta", "Why It Matters"],
+      "rows": [
+        ["Indoor desk organizer / decor", "PLA / PLA+", "$1.80–$2.20", "Baseline", "Crisper overhangs, faster speeds"],
+        ["Car interior / cupholder / mount", "PETG (or ASA)", "$2.10–$2.40", "+12% time, +$0.04 power", "Survives summer cabin heat"],
+        ["Outdoor garden / patio bracket", "PETG", "$2.10–$2.40", "+12% time, +$0.04 power", "Resists moisture and mild UV"],
+        ["Kitchen / near-dishwasher clip", "PETG", "$2.10–$2.40", "+12% time, +$0.04 power", "Handles warm rinse cycles better"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Switching Costs Only Pennies in Filament—But Needs Speed Adjustments"
+    },
+    {
+      "type": "p",
+      "text": "In 2026, bulk PETG spools cost $19–$24 per kg, nearly identical to quality PLA+. For a 100g bracket, switching from PLA to PETG adds only $0.20–$0.40 in raw filament. The real cost difference is machine time and drying: PETG prints roughly 10%–20% slower on volumetric flow and requires 4–6 hours in a filament dryer before printing to avoid stringing."
+    },
+    {
+      "type": "callout",
+      "title": "Watch Out for Dark Colors in Direct Sun",
+      "text": "Even PETG can soften on a black dashboard in Arizona or Texas summer sun (170°F+ surface temps). For windshield-adjacent parts in hot states, upgrade the quote to ASA or polycarbonate instead of PETG.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Material Upgrade Checklist for Client Quotes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Ask where the part will live",
+          "text": "Any mention of 'garage, car, patio, RV, boat, or kitchen' automatically disqualifies standard PLA."
+        },
+        {
+          "name": "Add a modest functional-resin surcharge",
+          "text": "Add $1.50–$3.00 per part (or 15% on machine time) to cover PETG's slower speeds, 75°C–80°C bed energy, and dryer overhead."
+        },
+        {
+          "name": "Adjust tolerances for PETG shrinkage and ooze",
+          "text": "Give mating holes an extra 0.10mm–0.15mm clearance compared to your PLA profile so hardware fits without reaming."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is PETG food-safe for kitchen parts?",
+      "a": "Natural/clear PETG resin is generally food-contact compliant, but 3D-printed layer lines trap moisture and bacteria. Sell printed kitchen items as hand-wash only or for dry goods unless coated with food-safe epoxy."
+    },
+    {
+      "q": "Does PETG weigh more than PLA for the same STL file?",
+      "a": "No—PETG is slightly less dense (1.27 g/cm³ vs. 1.24 g/cm³ is close, actually PETG is ~2.4% denser than PLA at 1.24 g/cm³), so a 100g PLA part weighs about 102.4g in PETG, a negligible ~$0.05 difference."
+    },
+    {
+      "q": "Can I print PETG on an open-frame printer without an enclosure?",
+      "a": "Yes. Unlike ABS or ASA, PETG prints reliably on open-frame printers as long as the filament is dry and the room is free of strong AC drafts."
+    }
+  ]
+}

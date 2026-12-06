@@ -1,0 +1,75 @@
+{
+  "id": 185,
+  "slug": "comparing-175mm-vs-285mm-filament-availability-and-cost-in-2026",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "Comparing 1.75mm vs 2.85mm Filament Availability and Cost in 2026",
+  "metaTitle": "1.75mm vs 2.85mm Filament Cost & Availability in 2026",
+  "metaDescription": "Should your US print shop stick with 1.75mm or run legacy 2.85mm printers? Compare 2026 spool prices, color availability, and flow rates.",
+  "primaryKeyword": "1.75mm vs 2.85mm filament cost",
+  "excerpt": "In 2026, 1.75mm dominates 95% of desktop print farms—while 2.85mm spools cost more, come in fewer colors, and sit longer on warehouse shelves.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/comparing-175mm-vs-285mm-filament-availability-and-cost-in-2026.webp",
+  "imageAlt": "Side-by-side comparison of 1.75mm and 2.85mm PLA filament strands measured with a digital caliper beside spools",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "how-much-does-1-gram-of-pla-filament-cost-in-2026",
+    "how-many-meters-of-filament-are-on-a-standard-1kg-175mm-spool"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 2026 Market Reality: 1.75mm vs. 2.85mm"
+    },
+    {
+      "type": "p",
+      "text": "Five years ago, 2.85mm (often sold as 3mm) filament was standard on Ultimaker, LulzBot, and industrial large-nozzle machines. By 2026, high-flow 1.75mm hotends routinely push 25–40 mm3/s—erasing 2.85mm's old volumetric flow advantage while offering dramatically better pricing and color selection."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Market Comparison: 1.75mm vs. 2.85mm PLA (1kg Spools)",
+      "headers": ["Factor", "1.75mm Standard", "2.85mm Legacy", "Impact on Shop Overhead"],
+      "rows": [
+        ["Typical US Street Price (1kg)", "$14–$24/kg", "$26–$42/kg", "2.85mm costs 45%–80% more per gram"],
+        ["Bulk 4-Pack / 5kg Availability", "Abundant (100+ brands)", "Limited (mostly B2B brands)", "Harder to hit $0.014/g bulk tiers"],
+        ["Meters per 1kg PLA Spool", "~330 meters", "~125 meters", "Same mass, thicker cross-section"],
+        ["Specialty Colors (Matte/Silk)", "Hundreds of SKUs", "Basic black/white/gray mostly", "Limits Etsy/retail catalog options"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When 2.85mm Still Makes Sense (And When to Convert)"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Keep 2.85mm if you run a fleet of legacy Ultimaker S-series or LulzBot machines printing industrial TPU/nylon jigs with 0.8mm+ nozzles—2.85mm resists buckling better in long Bowden tubes.",
+        "Convert to 1.75mm if you print PLA or PETG decor, brackets, or multi-color batches. A $150–$250 1.75mm toolhead conversion pays for itself after just 15–20 spools of cheaper 1.75mm filament."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Watch Out for Stale 2.85mm Warehouse Stock",
+      "text": "Because 2.85mm spools turn over much slower at US distributors, discounted spools are often 12–24 months old. Always inspect vacuum seals and dry 2.85mm spools thoroughly before a paid run.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does 2.85mm filament print faster than 1.75mm?",
+      "a": "Not on modern 2026 hardware. High-flow 1.75mm hotends with CHT-style nozzles match or exceed 2.85mm melt rates while offering faster retraction response."
+    },
+    {
+      "q": "How many meters are on a 1kg 2.85mm PLA spool?",
+      "a": "About 125 meters, compared to roughly 330 meters on a 1kg 1.75mm PLA spool—though both contain the exact same 1,000 grams of plastic."
+    },
+    {
+      "q": "Can I run 1.75mm filament in a 2.85mm printer without changing parts?",
+      "a": "No. You must swap the extruder drive path, PTFE guide tube, heatbreak, and nozzle to 1.75mm components or the filament will buckle and jam."
+    }
+  ]
+}

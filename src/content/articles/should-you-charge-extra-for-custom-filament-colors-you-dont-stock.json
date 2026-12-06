@@ -1,0 +1,75 @@
+{
+  "id": 117,
+  "slug": "should-you-charge-extra-for-custom-filament-colors-you-dont-stock",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "Should You Charge Extra for Custom Filament Colors You Don't Stock?",
+  "metaTitle": "Should You Charge Extra for Custom Filament Colors? (US Math)",
+  "metaDescription": "Buying a $24 specialty spool for a 90g custom order leaves 910g of dead inventory on your shelf. Learn when to charge a $15–$25 spool fee.",
+  "primaryKeyword": "charging extra for custom filament color",
+  "excerpt": "Ordering a $24 lime-green spool for one 80g customer print leaves 920g sitting on your rack for a year. Here is how to price non-stock colors.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/should-you-charge-extra-for-custom-filament-colors-you-dont-stock.webp",
+  "imageAlt": "Wall of organized filament spools in a US print farm with standard black, white, and gray rolls separated from specialty colors",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-heavy-duty-parts-organizer-bins-for-batch-3d-print-orders",
+  "relatedSlugs": [
+    "best-heavy-duty-parts-organizer-bins-for-batch-3d-print-orders",
+    "minimum-order-fee-strategy-for-small-2-filament-prints",
+    "how-to-quote-multi-color-ams-prints-including-purge-poop-waste"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Dead-Inventory Math Behind 'Sure, I Can Order Pink'"
+    },
+    {
+      "type": "p",
+      "text": "Say a customer orders a 100g bracket for $22 and asks for a specific pastel teal PETG you don't stock. You order a 1kg spool for $24.00. Even if you use 110g (with purge and supports), you just spent $24.00 out of pocket to collect $22.00—and you now own 890g of pastel teal PETG that may never sell again."
+    },
+    {
+      "type": "table",
+      "caption": "Custom Color Surcharge Policy by Order Size",
+      "headers": ["Filament Used by Order", "Spool Cost ($22–$28)", "Recommended Custom Color Fee", "Why It Works"],
+      "rows": [
+        ["Under 250g (Small Order)", "100% unstocked spool risk", "+$18 to $25 flat fee (or full spool)", "Covers spool + shipping + shelf storage"],
+        ["250g to 600g (Medium)", "Partial spool risk", "+$10 to $15 custom color fee", "Recovers leftover 400g–750g risk"],
+        ["700g+ (Large / Batch)", "Most of spool consumed", "$0 surcharge (stock price)", "Customer already buys the full roll"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3 Better Options Than Eating the Spool Cost"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Keep 6–8 core house colors (Matte Black, Cold White, Slate Gray, Olive, Navy, Red) at $0 surcharge and list them clearly.",
+        "Offer a 'Custom Color Spool Fee (+$20)' that lets the buyer pick any in-stock Amazon Prime filament—and optionally let them keep the leftover spool on local pickup.",
+        "Require a 3-unit minimum for custom colors so the order uses at least 300g–500g of the roll."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Hidden Cost: Color Calibration & Drying",
+      "text": "Every brand-new specialty spool needs 4–6 hours in a filament dryer (especially PETG/TPU) and sometimes a flow-rate tweak. A $15–$25 custom color fee pays for that extra prep too.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should I charge for a custom filament color I don't stock?",
+      "a": "For small orders under 250g, charge a $15 to $25 custom color fee—roughly the wholesale cost of the 1kg spool—unless the color is one you plan to add to your permanent catalog."
+    },
+    {
+      "q": "What filament colors should a small US print shop always keep in stock?",
+      "a": "Matte Black, White, Light Gray, and Dark Gray cover 70%+ of functional and Etsy orders, followed by Silk Gold/Silver, Red, and Navy Blue."
+    },
+    {
+      "q": "Should I charge extra for glow-in-the-dark or carbon-fiber filaments?",
+      "a": "Yes! Beyond spool cost ($28–$65/kg), abrasive glow, wood, and carbon-fiber filaments wear brass nozzles rapidly and require hardened steel nozzles, justifying a 2x–3x material multiplier."
+    }
+  ]
+}

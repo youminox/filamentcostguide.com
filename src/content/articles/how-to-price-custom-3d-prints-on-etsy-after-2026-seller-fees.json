@@ -1,0 +1,105 @@
+{
+  "id": 104,
+  "slug": "how-to-price-custom-3d-prints-on-etsy-after-2026-seller-fees",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Price Custom 3D Prints on Etsy After 2026 Seller Fees",
+  "metaTitle": "How to Price 3D Prints on Etsy After 2026 Seller Fees",
+  "metaDescription": "Break down Etsy's 6.5% transaction fee, 3% + $0.25 payment processing, $0.20 listing fee, and shipping cuts so your US 3D print shop keeps real profit.",
+  "primaryKeyword": "how to price 3d prints on etsy",
+  "excerpt": "Etsy charges transaction and payment fees on your shipping price too. Use this 2026 US fee formula so 'free shipping' doesn't erase your profit.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-custom-3d-prints-on-etsy-after-2026-seller-fees.webp",
+  "imageAlt": "Etsy 3D print shipping station with poly mailers, thermal shipping labels, and colorful PLA desk organizers",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-poly-mailers-and-fragile-packaging-supplies-for-etsy-3d-shops",
+  "relatedSlugs": [
+    "best-poly-mailers-and-fragile-packaging-supplies-for-etsy-3d-shops",
+    "how-to-calculate-etsy-offsite-ads-fee-impact-on-3d-print-margins",
+    "how-to-factor-packaging-and-void-fill-into-3d-print-shipping-quotes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Every 2026 Etsy Fee US 3D Print Sellers Pay"
+    },
+    {
+      "type": "p",
+      "text": "When you list a custom 3D print on Etsy in the US, Etsy takes multiple overlapping cuts—and crucially, the 6.5% transaction fee and 3% + $0.25 payment processing fee apply to the total order amount, including whatever you charge for shipping."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Etsy Seller Fee Stack (Standard Organic Sale)",
+      "headers": ["Fee Type", "Rate (US Seller)", "Applies To", "Example on $29.99 + $5.50 Ship ($35.49 Total)"],
+      "rows": [
+        ["Listing / Auto-Renew Fee", "$0.20", "Per item sold", "$0.20"],
+        ["Transaction Fee", "6.5%", "Item + Shipping", "$2.31"],
+        ["Etsy Payments Processing", "3.0% + $0.25", "Item + Shipping (+ tax in some calcs)", "$1.31"],
+        ["Total Standard Etsy Fees", "~9.5% + $0.45", "Total order payout", "$3.82 (10.8% of total)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 'Free Shipping' Trap on Low-Priced Prints"
+    },
+    {
+      "type": "p",
+      "text": "Etsy nudges sellers toward 'free shipping' on orders over $35 or built-in shipping. On a small 8oz 3D print, USPS Ground Advantage costs roughly $4.45–$5.25 depending on zone, plus $0.85 for a box/mailer and thermal label. If you bake $5.75 into your item price, you must also bake in Etsy's 9.5% cut on that $5.75 ($0.55)."
+    },
+    {
+      "type": "callout",
+      "title": "Etsy Reverse-Pricing Formula",
+      "text": "Target Etsy Price = (Production Cost + Packaging + Absorbed Shipping + $0.45 Fixed Fees) / (1 − 0.095 − Target Net Margin). For a 45% net margin, divide your total cost by 0.455.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Worked Example: Pricing a $7.50 Production-Cost Planter"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Sum all physical costs",
+          "text": "Filament, machine wear, and labor = $7.50. Corrugated box, kraft paper, and thermal label = $1.35. USPS Ground Advantage = $4.90. Total cost = $13.75."
+        },
+        {
+          "name": "Add Etsy fixed fees ($0.45)",
+          "text": "Total base to recover = $13.75 + $0.45 = $14.20."
+        },
+        {
+          "name": "Solve for a 40% net profit margin",
+          "text": "Divide $14.20 by (1 − 0.095 − 0.40) = 0.505. Your 'free shipping' Etsy listing price should be $28.12 (round to $28.50 or $28.99)."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "3 Ways to Boost Etsy Print Margins Without Raising Prices"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sell 2-packs and 4-packs: Shipping one 4-pack costs $5.20 instead of $19.60 across four separate orders, saving $0.45 per transaction in fixed fees too.",
+        "Use 0.6mm nozzles on geometric planters and organizers to cut print time by 35%–45%.",
+        "Keep a 12%–15% buffer if your shop crosses $10,000/year and becomes locked into Etsy Offsite Ads."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Etsy charge its 6.5% transaction fee on shipping?",
+      "a": "Yes. Etsy charges the 6.5% transaction fee and the 3% + $0.25 payment processing fee on the combined item price plus shipping charge."
+    },
+    {
+      "q": "What is the minimum price I should list a 3D print on Etsy?",
+      "a": "Because fixed fees ($0.45) and US shipping (~$4.50–$6.00) eat up small orders, most US sellers set a $14–$18 minimum listing price or bundle small prints into multi-packs."
+    },
+    {
+      "q": "How do I account for Etsy sales tax in my pricing?",
+      "a": "Etsy collects and remits US state sales tax automatically for most states, so you don't pay it out of pocket—though payment processing (3%) is calculated on the tax-inclusive total, adding roughly 0.2%–0.3% to your effective fee."
+    }
+  ]
+}

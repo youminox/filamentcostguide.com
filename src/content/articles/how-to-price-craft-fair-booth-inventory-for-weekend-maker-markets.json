@@ -1,0 +1,97 @@
+{
+  "id": 139,
+  "slug": "how-to-price-craft-fair-booth-inventory-for-weekend-maker-markets",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Price Craft Fair Booth Inventory for Weekend Maker Markets",
+  "metaTitle": "Pricing 3D Prints for Craft Fairs & Maker Markets (2026)",
+  "metaDescription": "Factor booth fees, 8 hours of standing labor, Square card fees, and impulse price tiers ($5–$35) so your weekend craft fair actually nets profit.",
+  "primaryKeyword": "pricing 3d prints for craft fairs",
+  "excerpt": "Zero shipping fees at a local market sounds great—until a $150 booth fee and 10 hours of setup eat your profits. Price your table with real market math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-craft-fair-booth-inventory-for-weekend-maker-markets.webp",
+  "imageAlt": "Outdoor US weekend maker market booth displaying tiered racks of colorful 3D printed fidgets, planters, and a compact card reader",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-compact-pos-card-readers-for-selling-3d-prints-at-maker-faires",
+  "relatedSlugs": [
+    "best-compact-pos-card-readers-for-selling-3d-prints-at-maker-faires",
+    "how-to-price-3d-printed-keychains-and-small-event-swag-profitably",
+    "how-to-price-seasonal-holiday-3d-prints-without-inventory-deadweight"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Cost of a Weekend Craft Fair Booth"
+    },
+    {
+      "type": "p",
+      "text": "Selling 3D prints in person at farmers markets, comic cons, and weekend maker fairs removes Etsy fees and USPS postage—but replaces them with booth rent ($50–$250/day), canopy/table amortization, Square/Stripe tap-to-pay fees (2.6% + $0.10), gas, and 8 to 10 hours of your weekend."
+    },
+    {
+      "type": "p",
+      "text": "If you bring $10 fidgets priced at a thin $4 margin, you have to sell 40 pieces just to break even on a $160 booth fee before earning a single dollar for your time."
+    },
+    {
+      "type": "table",
+      "caption": "Sweet-Spot Price Tiers for US Craft Fair 3D Print Booths",
+      "headers": ["Booth Price Tier", "Example 3D Prints", "Target Batch Cost", "Gross Profit / Sale", "Role on Your Table"],
+      "rows": [
+        ["$5 – $8 (Impulse)", "Keychains, mini articulated slugs, bookmarks", "$0.65 – $1.20", "$4.35 – $6.80", "Drives foot traffic & kid sales"],
+        ["$12 – $18 (Core)", "Medium dragons, coasters, phone stands", "$2.10 – $3.40", "$9.90 – $14.60", "Highest unit volume"],
+        ["$24 – $38 (Hero)", "Large silk dragons, geometric planters, lamps", "$4.50 – $7.50", "$19.50 – $30.50", "Pays off the booth fee fast"],
+        ["$45 – $75+ (Showpiece)", "Multi-color statues, dice towers, wall art", "$9.00 – $15.00", "$36.00 – $60.00", "Anchors perceived table value"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Use 'Bundle Pricing' to Double Your Average Ticket"
+    },
+    {
+      "type": "p",
+      "text": "Single $6 keychains or $15 fidgets don't move the needle fast enough. Use simple table signage like **'$6 each or 3 for $15'** and **'$16 each or 2 for $28'**. Because your batch filament cost on a $6 item is under $1.00, selling 3 for $15 jumps your gross profit from $5.00 to $12.00 on a single card swipe."
+    },
+    {
+      "type": "callout",
+      "title": "Round Prices to Whole Dollars (Tax-Included Option)",
+      "text": "At fast-moving booths, pricing items at clean whole numbers ($5, $10, $15, $25) speeds up cash change and tap-to-pay checkout. Check your state rules on displaying 'Tax Included' vs. adding sales tax automatically inside Square POS.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Booth Profit Formula Before You Book"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Calculate your Break-Even Revenue",
+          "text": "Add Booth Fee + Travel + $150 minimum day-rate for your time. A $100 booth needs at least $250 in gross profit (~$310 in sales) to be worth your Saturday."
+        },
+        {
+          "name": "Bring 3x your break-even inventory value",
+          "text": "If you need $350 in sales, stock at least $1,050 worth of diverse price tiers on the table so the booth looks full all afternoon."
+        },
+        {
+          "name": "Keep a custom-order QR sign on the table",
+          "text": "Turn booth browsers into high-margin custom commissions by displaying a QR code linking to your shop's quote form."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I charge the same price at craft fairs as I do on Etsy?",
+      "a": "Keep your base prices similar or slightly lower than your Etsy 'Free Shipping' price—since you save $5–$7 in postage—while keeping at least a 70%–80% gross margin on booth stock."
+    },
+    {
+      "q": "How much cash change should I bring to a maker market?",
+      "a": "Bring $80 to $120 in small bills ($1s, $5s, $10s), though 70%–85% of US craft fair buyers now pay via tap-to-pay credit card or Apple Pay."
+    },
+    {
+      "q": "What if a 3D print melts in the sun at an outdoor summer market?",
+      "a": "Standard PLA softens around 55°C (131°F). Use a shaded canopy tent, keep dark-colored PLA out of direct afternoon sun, or print outdoor-display stock in PETG."
+    }
+  ]
+}

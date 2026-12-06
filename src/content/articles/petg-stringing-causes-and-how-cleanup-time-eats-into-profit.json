@@ -1,0 +1,101 @@
+{
+  "id": 155,
+  "slug": "petg-stringing-causes-and-how-cleanup-time-eats-into-profit",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "PETG Stringing Causes and How Cleanup Time Eats Into Profit",
+  "metaTitle": "PETG Stringing Causes and How Cleanup Time Eats Into Profit",
+  "metaDescription": "Calculate how 8 minutes of stringing cleanup erases profit on PETG orders—and the drying, retraction, and travel fixes that eliminate angel hair.",
+  "primaryKeyword": "petg stringing cleanup cost",
+  "excerpt": "A $0.30 PETG material savings disappears fast if you spend 10 minutes torching and scraping strings off every batch. Here is the labor math and the fix.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/petg-stringing-causes-and-how-cleanup-time-eats-into-profit.webp",
+  "imageAlt": "Side-by-side black PETG brackets showing heavy stringing from wet filament next to a clean dried-filament print beside a heat gun",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison",
+  "relatedSlugs": [
+    "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison",
+    "best-bulk-petg-multi-packs-for-lowering-production-cost",
+    "petg-bed-adhesion-tips-preventing-glass-bed-chipping-and-lost-plates"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Labor Math: Why 8 Minutes of Stringing Cleanup Costs More Than the Filament"
+    },
+    {
+      "type": "p",
+      "text": "PETG is naturally stickier and more hygroscopic than PLA. When a spool sits out in 50%–65% US workshop humidity for a few days, absorbed moisture flashes to steam inside the melt zone and pushes ooze out of the nozzle during travel moves. You end up with cobwebs ('angel hair') and hardened blobs across every vertical post."
+    },
+    {
+      "type": "p",
+      "text": "At a modest $24/hour shop labor rate ($0.40/minute), spending just 8 minutes per part with a flush cutter, deburring tool, and heat gun adds $3.20 in hidden labor—often double the cost of the PETG filament itself. On a 20-piece B2B bracket order, that is 2.6 hours of unpaid cleanup ($64.00) eaten straight out of your margin."
+    },
+    {
+      "type": "table",
+      "caption": "Cleanup Labor Impact on a 20-Part PETG Batch ($24/hr Shop Rate)",
+      "headers": ["Filament Condition", "Cleanup Time / Part", "Total Batch Labor", "Labor Cost", "Electricity to Dry (6h @ 45W)"],
+      "rows": [
+        ["Wet PETG (ambient 55% RH)", "8.0 min", "160 min (2.67 hr)", "$64.00", "$0.00 (Skipped)"],
+        ["Partially dried, untuned travel", "3.5 min", "70 min (1.17 hr)", "$28.00", "$0.04"],
+        ["Dried 6h @ 65°C + tuned profile", "0.5 min", "10 min (0.17 hr)", "$4.00", "$0.04"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Root Causes of PETG Stringing (In Order of Impact)"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Moisture in the spool: Even brand-new vacuum-sealed spools can arrive damp. Drying at 65°C for 5–6 hours eliminates 70%+ of fine stringing immediately.",
+        "Excessive nozzle temperature: Printing at 250°C when 235°C–240°C gives full layer fusion lowers melt viscosity and increases drool.",
+        "Slow travel speed: Moving at 120 mm/s between towers gives the nozzle time to ooze; bumping non-print travel to 250–350 mm/s snaps the melt thread cleanly.",
+        "Over-retraction on direct-drive extruders: Pulling back 3mm+ on a direct drive sucks air into the nozzle and creates micro-blobs; 0.6mm–1.0mm at 35–45 mm/s is the sweet spot."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Drying Costs $0.04; Cleanup Costs $3.20",
+      "text": "Running a 45W filament dryer for 6 hours uses 0.27 kWh—about $0.04 at the US average of $0.16/kWh. Never skip drying to 'save time'; print directly from a dry box on overnight runs.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Quick Slicer Calibration Before Large PETG Batches"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dry the spool for 5–6 hours at 65°C",
+          "text": "Weigh the spool before and after if you want to verify moisture loss, then feed straight from the dryer or a sealed PTFE dry box."
+        },
+        {
+          "name": "Enable 'Avoid Crossing Perimeters' or 'Combing'",
+          "text": "Keep travel moves inside infill zones so any minor ooze stays hidden inside the part rather than on visible outer walls."
+        },
+        {
+          "name": "Time your first test plate cleanup",
+          "text": "If post-processing takes more than 45 seconds per piece, drop nozzle temp by 5°C or increase travel acceleration before launching the full 20-piece batch."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a heat gun remove PETG strings safely?",
+      "a": "A quick 1-second pass with a heat gun shrinks fine wisps, but lingering too long warps thin walls or leaves glossy melted spots. Fixing moisture and travel speed is faster and safer."
+    },
+    {
+      "q": "Why does PETG string more than PLA even when bone dry?",
+      "a": "PETG has a wider glass-to-liquid viscosity curve and clings to brass nozzles. Switching to a non-stick coated nozzle or keeping the nozzle tip wiped clean reduces buildup that drags across walls."
+    },
+    {
+      "q": "Should I add a cleanup surcharge to PETG quotes?",
+      "a": "Yes—if a geometry has many small pins, louvers, or separated towers, budget 2–3 minutes of cleanup per part even with a dialed-in dry profile."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": 262,
+  "slug": "how-a-worn-04mm-nozzle-causes-stringing-zits-and-failed-tolerances",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How a Worn 0.4mm Nozzle Causes Stringing, Zits, and Failed Tolerances",
+  "metaTitle": "Worn 0.4mm Nozzle Symptoms: Stringing, Zits & Bad Tolerances",
+  "metaDescription": "Sudden stringing and loose press-fits on a dry spool? Learn how a worn or ovalized 0.4mm nozzle orifice breaks retraction pressure and ruins part tolerances.",
+  "primaryKeyword": "worn nozzle symptoms 3d printing",
+  "excerpt": "Before you spend 3 hours tuning retraction on a dry spool, inspect your nozzle tip. An eroded 0.4mm orifice breaks melt-zone backpressure and ruins tolerances.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-a-worn-04mm-nozzle-causes-stringing-zits-and-failed-tolerances.webp",
+  "imageAlt": "Macro view of a 3D printed calibration test showing stringing and surface zits next to a worn flattened brass nozzle",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-brass-wire-brushes-and-nozzle-cleaning-needle-kits",
+  "relatedSlugs": [
+    "best-brass-wire-brushes-and-nozzle-cleaning-needle-kits",
+    "how-often-should-you-replace-a-brass-3d-printer-nozzle",
+    "how-to-do-a-cold-pull-atomic-method-to-clear-partial-clogs-in-3-minutes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Nozzle Wear Mimics Wet Filament and Bad Retraction"
+    },
+    {
+      "type": "p",
+      "text": "When abrasive pigments or carbon fibers grind a 0.40mm nozzle opening out to 0.48mm–0.55mm and flatten the outer tip chamfer, three mechanical failures happen simultaneously. First, the wider hole loses the capillary backpressure needed for retraction to pull molten plastic cleanly upward—causing cobweb stringing even on bone-dry PLA. Second, the flat, wide tip drags across adjacent lines and smears tiny zits onto outer walls. Third, actual extrusion width no longer matches your slicer's 0.42mm math."
+    },
+    {
+      "type": "table",
+      "caption": "Diagnosing Worn Nozzle vs. Wet Filament vs. Partial Clog",
+      "headers": ["Symptom", "Worn / Enlarged Nozzle", "Wet Filament", "Partial Clog"],
+      "rows": [
+        ["Audible popping / hissing", "No", "Yes", "No"],
+        ["Press-fit holes too tight/loose", "Yes (outer dims swell, holes shrink)", "Minor", "Random under-extrusion gaps"],
+        ["Top surface looks over-squished or plowed", "Yes (flattened tip drags)", "Bubbly/rough", "Thin, gapped lines"],
+        ["Fix cost", "$2–$18 nozzle swap", "$0.10 dryer cycle", "3-minute cold pull"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A 60-Second Workshop Inspection Routine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Brush the heated tip with a brass wire brush",
+          "text": "Heat to 200°C and wipe off baked-on crust so you can actually see the metal land around the orifice."
+        },
+        {
+          "name": "Test with a 0.4mm acupuncture cleaning needle",
+          "text": "If a 0.4mm needle wiggles loosely inside the hole with obvious side-to-side play, the orifice has eroded past 0.45mm."
+        },
+        {
+          "name": "Check the external cone profile",
+          "text": "Compare the installed nozzle against a brand-new spare—if the tip looks shorter and blunt instead of a crisp truncated cone, swap it immediately."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Trust Retraction Tuning on an Old Nozzle",
+      "text": "Spending an hour tweaking retraction distance and wiping settings on a 350-hour brass nozzle only masks hardware wear—and will cause under-extrusion the moment you install a fresh nozzle.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a worn nozzle cause layer shifts or knocked-over prints?",
+      "a": "Indirectly yes: a flattened, widened tip plows through slight curl on overhangs, increasing nozzle-catch risk on tall, narrow parts."
+    },
+    {
+      "q": "Why do M3 screw holes shrink when a 0.4mm nozzle wears out?",
+      "a": "A wider, blunter tip smears plastic slightly inward on tight circular perimeters, shrinking small vertical holes by 0.1mm–0.2mm."
+    },
+    {
+      "q": "Should I clean the outside of a nozzle with a steel brush or brass brush?",
+      "a": "Use a soft brass wire brush on brass or copper nozzles so you do not scratch the tip, and always turn off or unplug the heater (or avoid touching thermistor wires) when brushing."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": 187,
+  "slug": "3d-printer-psu-rating-350w-vs-actual-average-wattage-110w-explained",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "3D Printer PSU Rating (350W) vs Actual Average Wattage (110W) Explained",
+  "metaTitle": "3D Printer PSU Rating (350W) vs Actual 110W Draw Explained",
+  "metaDescription": "Stop overestimating electricity bills from your printer's 350W power supply label. Learn why duty cycle keeps steady PLA printing near 110W.",
+  "primaryKeyword": "3d printer psu rating vs actual watts",
+  "excerpt": "A 350W MeanWell power supply is sized for peak cold-bed startup—not continuous load. Here is why your electric bill is one-third of the sticker math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/3d-printer-psu-rating-350w-vs-actual-average-wattage-110w-explained.webp",
+  "imageAlt": "350W 24V power supply unit beside a Kill-A-Watt meter reading 110W on a desktop 3D printer in a US workshop",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+  "relatedSlugs": [
+    "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+    "how-much-electricity-does-a-3d-printer-use-per-hour-in-the-us",
+    "peak-warm-up-amps-vs-steady-print-amps-for-multi-printer-startup"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a 350W Power Supply Only Averages 110W"
+    },
+    {
+      "type": "p",
+      "text": "Many new print farm owners look at the 350W sticker on their printer's 24V power supply (such as a MeanWell LRS-350-24) and calculate 0.35 kW x 24 hours = 8.4 kWh per day. In reality, 350W is the maximum continuous output the PSU can safely deliver during the first 3–5 minutes when both the heated bed (220W) and hotend (40W–65W) run at 100% duty cycle simultaneously."
+    },
+    {
+      "type": "p",
+      "text": "Once the bed reaches 60C, PID temperature control pulses the bed heater on only 25%–35% of the time just to replace heat lost to room air. That drops steady-state draw to 95W–120W."
+    },
+    {
+      "type": "table",
+      "caption": "Power Draw Phases on a Typical 350W-Rated 24V Printer (210C / 60C PLA, 70F Room)",
+      "headers": ["Print Phase", "Duration", "Live Wall Wattage", "Bed Heater Duty Cycle", "kWh Consumed"],
+      "rows": [
+        ["Cold Warm-Up (21C -> 60C)", "4 minutes", "310W–340W", "100% solid ON", "0.022 kWh"],
+        ["First Layer (Low Fan)", "8 minutes", "125W–145W", "~40% PID pulse", "0.018 kWh"],
+        ["Steady Printing (Layers 2+)", "5h 48m", "95W–115W", "~28% PID pulse", "0.609 kWh"],
+        ["6-Hour Total / Average", "6.0 hours", "108W average", "~30% overall", "0.649 kWh ($0.11)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why PSU Nameplate Rating Still Matters for Breakers & UPS Sizing"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use average wattage (110W) for electricity cost quoting and utility budget projections.",
+        "Use peak warm-up wattage (340W—or 1,000W+ on AC-bed CoreXY printers) when sizing 15A US circuit breakers and UPS battery backups.",
+        "Account for PSU efficiency (~85%): A 24V DC load of 94W pulls ~110W from your 120V AC wall outlet."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "AC Mains Heated Beds Have Even Bigger Spikes",
+      "text": "High-speed enclosed printers with 120V AC silicone bed heaters can pull 900W–1,100W for 90 seconds during warm-up, then settle to 90W–120W while printing PLA.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "If I use a 350W PSU, am I paying for 350W all the time?",
+      "a": "No. A power supply only draws from the wall what the printer's heaters and motors actively demand, plus roughly 12%–15% conversion loss."
+    },
+    {
+      "q": "Why does my smart plug show wattage jumping from 45W to 280W every few seconds?",
+      "a": "That is normal PID temperature regulation cycling the heated bed on and off to hold 60C or 80C within ±0.2C."
+    },
+    {
+      "q": "Should I upgrade to a higher-wattage PSU to print faster?",
+      "a": "Only if your existing PSU is hitting thermal shutdown during high-temp ABS warm-ups. Swapping a 350W PSU for a 500W PSU does not make a healthy printer heat faster or print faster."
+    }
+  ]
+}

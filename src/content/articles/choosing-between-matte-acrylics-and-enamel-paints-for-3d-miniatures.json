@@ -1,0 +1,77 @@
+{
+  "id": 326,
+  "slug": "choosing-between-matte-acrylics-and-enamel-paints-for-3d-miniatures",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Choosing Between Matte Acrylics and Enamel Paints for 3D Miniatures",
+  "metaTitle": "Matte Acrylics vs Enamel Paints for 3D Miniatures (2026)",
+  "metaDescription": "Compare water-based hobby acrylics (Vallejo, Citadel) vs solvent enamels for 3D printed miniatures: dry time, detail retention, odor, and cost per figure.",
+  "primaryKeyword": "acrylic vs enamel paint 3d prints",
+  "excerpt": "Picking the wrong paint chemistry can clog 0.05mm miniature details or force 12-hour drying waits between layers. Here is how acrylics and enamels compare.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/choosing-between-matte-acrylics-and-enamel-paints-for-3d-miniatures.webp",
+  "imageAlt": "3D printed tabletop miniature figures on a painting handle beside dropper bottles of matte hobby acrylics and a small tin of enamel wash",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-acrylic-paint-sets-and-airbrushes-for-custom-print-orders",
+  "relatedSlugs": [
+    "best-acrylic-paint-sets-and-airbrushes-for-custom-print-orders",
+    "clear-coat-matte-vs-satin-vs-gloss-protecting-custom-painted-prints",
+    "how-to-price-fully-painted-vs-raw-unfinished-3d-printed-commissions"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Most Miniature Painters Use Acrylics First—And Enamels Second"
+    },
+    {
+      "type": "p",
+      "text": "Water-based hobby acrylics (like Vallejo Model Color, Army Painter Fanatic, or Pro Acryl) dry in 5–10 minutes, clean up with tap water, and lay down ultra-thin pigment films that preserve crisp 28mm–75mm miniature faces and armor rivets. Oil-based enamels (like Testors or AK Interactive washes) stay wet for hours, emit mineral-spirit fumes, and level out brushstrokes—making them slower for base coats, yet unbeatable for grime washes."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Miniature Paint Comparison (Per 32mm Tabletop Hero Commission)",
+      "headers": ["Property", "Matte Hobby Acrylics", "Solvent Enamel Paints", "Impact on Commission Speed"],
+      "rows": [
+        ["Typical US Bottle Cost", "$3.25 – $4.75 (17ml)", "$3.00 – $5.50 (14ml)", "Comparable per drop"],
+        ["Dry Time Between Coats", "5 – 15 minutes", "4 – 12 hours", "Acrylics 10x faster for layering"],
+        ["Brush Cleanup", "Water + brush soap", "Mineral spirits / thinner", "Lower shop consumable cost"],
+        ["Detail Preservation", "Excellent (high pigment)", "Moderate (thicker film)", "Crisper eyes & filigree"],
+        ["Best Workshop Role", "90% of base, layer & highlight", "Pin washes & realistic grime", "Combine both for pro results"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Combine Both Without Stripping Your Base Coat"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Prime first with a matte acrylic or lacquer primer (never paint directly on bare PLA or cured UV resin without primer, or water-based acrylics will bead up).",
+        "Block in all base colors, skin tones, and highlights using thinned matte acrylics on a wet palette.",
+        "If you want to use an enamel grime wash (like streaking grime), seal the dried acrylics with a quick gloss or satin varnish first, apply the enamel wash, and wipe raised armor plates clean with a cotton swab dipped in odorless mineral spirits."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Avoid Craft-Store Tube Acrylics on Paid Miniatures",
+      "text": "$1.50 craft-store acrylics use coarse fillers that turn chalky and bury fine 3D-printed facial details. Spending $3.50 on high-pigment miniature dropper bottles covers 40+ figures and cuts your coat count from 4 passes down to 2.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do matte acrylic paints need a clear coat on 3D printed tabletop miniatures?",
+      "a": "Yes—especially on gaming pieces handled with fingers every weekend. A thin coat of matte varnish protects high edges from rubbing down to bare primer."
+    },
+    {
+      "q": "Can I thin hobby acrylics with isopropyl alcohol instead of water?",
+      "a": "Only for airbrushing certain alcohol-based acrylics (like Tamiya X/XF); standard water-based dropper acrylics (Vallejo, Citadel) can curdle into gummy clumps if mixed with high-percentage IPA."
+    },
+    {
+      "q": "Why does enamel paint stay tacky on SLA resin miniatures?",
+      "a": "Either the resin wasn't fully post-cured under UV light, or the enamel wasn't stirred thoroughly before application. Always prime cured resin prints first."
+    }
+  ]
+}

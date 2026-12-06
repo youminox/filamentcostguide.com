@@ -1,0 +1,79 @@
+{
+  "id": 111,
+  "slug": "why-charging-3x-filament-cost-fails-on-long-12-hour-prints",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "Why Charging 3x Filament Cost Fails on Long 12-Hour Prints",
+  "metaTitle": "Why Charging 3x Filament Cost Fails on 12-Hour 3D Prints",
+  "metaDescription": "See the exact US workshop math proving why the '3x filament cost' rule pays under $0.75/hour on 12-hour detailed prints—and what formula to use instead.",
+  "primaryKeyword": "why 3x filament cost pricing fails",
+  "excerpt": "Multiplying filament cost by 3 works for fast 2-hour draft prints, but on a 12-hour, 90g detailed model it pays you pennies per hour.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-charging-3x-filament-cost-fails-on-long-12-hour-prints.webp",
+  "imageAlt": "Intricate 3D printed architectural model mid-print at 12 hours on a desktop CoreXY printer in a US workshop",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "how-much-to-charge-for-3d-printing-per-gram-vs-per-hour",
+    "how-to-calculate-machine-hourly-rate-for-your-3d-printer"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The '3x Filament Cost' Myth Exposed"
+    },
+    {
+      "type": "p",
+      "text": "You will see 'just charge 3x your filament cost' repeated in hobby forums every week. That shortcut assumes every print burns filament at the same speed. In reality, a 0.12mm layer-height figurine, a thin-walled lampshade, or a multi-color print can tie up your printer for 12 hours while using only 90 grams ($1.80) of PLA."
+    },
+    {
+      "type": "table",
+      "caption": "3x Filament Rule vs Real Cost on a 12-Hour, 90g Detailed Print",
+      "headers": ["Metric", "3x Filament Rule", "Real Workshop Cost + 50% Margin"],
+      "rows": [
+        ["Raw Filament (90g @ $0.02/g)", "$1.80", "$1.80 (+ $0.18 waste = $1.98)"],
+        ["Electricity (12h × 0.14kW × $0.16)", "Ignored", "$0.27"],
+        ["Machine Wear & Depreciation (12h × $0.55/hr)", "Ignored", "$6.60"],
+        ["Failure Risk Buffer (8%)", "Ignored", "$0.71"],
+        ["Prep, Support Removal & QC (20 min)", "Ignored", "$8.33"],
+        ["Quoted Price", "$5.40", "$35.78 (50% gross margin)"],
+        ["Net Profit / Loss", "-$12.49 LOSS", "+$17.89 PROFIT"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Long Prints Carry Exponentially Higher Risk"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Opportunity cost: A 12-hour print blocks an entire overnight or daytime production slot that could have earned $30–$45 on faster jobs.",
+        "Failure cost: A nozzle clog or power blip at hour 10 destroys 10 hours of machine time and 80g of plastic.",
+        "Support removal labor: Long, detailed prints typically have dense tree supports that take 15–25 minutes to clean without scarring the surface."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "The Minimum Hourly Revenue Check",
+      "text": "Before sending any quote, divide (Quote Price − Filament Cost − Shipping) by Slicer Print Hours. If the result is under $2.50/hr, your quote is too low—no matter how little filament the part uses.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does 3x filament cost actually work?",
+      "a": "Only as a rough sanity check on fast, heavy draft prints (like a 250g bin printed in 2.5 hours with a 0.6mm nozzle), and even then you must add a flat setup/labor fee."
+    },
+    {
+      "q": "How much should a 12-hour 3D print cost a customer?",
+      "a": "In the US, a 12-hour print typically quotes between $32 and $55 depending on filament weight, failure risk, and post-processing labor."
+    },
+    {
+      "q": "Does increasing print speed fix the 3x filament problem?",
+      "a": "Printing faster helps, but thin-walled or high-detail models are limited by cooling and minimum layer times, so you still need an hourly machine rate in your formula."
+    }
+  ]
+}

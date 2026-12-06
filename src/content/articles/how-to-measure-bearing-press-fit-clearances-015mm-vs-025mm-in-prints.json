@@ -1,0 +1,84 @@
+{
+  "id": 350,
+  "slug": "how-to-measure-bearing-press-fit-clearances-015mm-vs-025mm-in-prints",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Measure Bearing Press-Fit Clearances (0.15mm vs 0.25mm) in Prints",
+  "metaTitle": "Bearing Press-Fit Clearances in 3D Prints: 0.15mm vs 0.25mm",
+  "metaDescription": "608 bearings either fall right out or split your PLA housing. Learn how to measure and dial in 0.15mm vs. 0.25mm clearances with digital calipers.",
+  "primaryKeyword": "measuring press fit clearance calipers",
+  "excerpt": "A 22.00mm 608 bearing needs a 22.15mm–22.25mm printed pocket depending on material stiffness and horizontal expansion. Caliper-checking a 10-minute test ring saves full prints.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-measure-bearing-press-fit-clearances-015mm-vs-025mm-in-prints.webp",
+  "imageAlt": "Stainless digital calipers measuring the inside diameter of a 3D printed PETG bearing housing beside a steel 608ZZ ball bearing",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+  "relatedSlugs": [
+    "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+    "how-to-check-dimensional-tolerance-with-digital-calipers-before-shipping",
+    "how-to-build-a-simple-quality-control-gono-go-gauge-for-repeat-orders"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a 22.00mm CAD Hole Won't Fit a 22.00mm 608 Bearing"
+    },
+    {
+      "type": "p",
+      "text": "Every maker who designs a spool roller or fidget spinner around a standard 608ZZ skate bearing (22.00mm OD × 8.00mm ID × 7.00mm wide) hits the same wall: modeling a 22.00mm hole produces a ~21.75mm–21.85mm printed bore. Hammering a steel bearing into an undersized PLA ring cracks the layers, while making it too loose lets the bearing rattle out."
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Radial/Diametral Clearances for 608 & 625 Bearings (0.4mm Nozzle)",
+      "headers": ["Fit Type", "CAD Pocket ID (For 22.00mm Bearing)", "Measured Printed ID Target", "Best Material & Use Case"],
+      "rows": [
+        ["Firm Press-Fit (Arbor / Bench Vise)", "+0.10mm to +0.15mm (22.15mm)", "21.95mm–22.02mm", "PETG or Nylon (flexes slightly without cracking)"],
+        ["Snug Hand-Press (Thumb Push)", "+0.20mm to +0.25mm (22.25mm)", "22.03mm–22.08mm", "PLA / PLA+ (rigid, snaps if forced)"],
+        ["Slip Fit (Retained by Screw / Cap)", "+0.30mm to +0.35mm (22.35mm)", "22.12mm–22.20mm", "Removable idler pulleys & jigs"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Dial In Exact Bearing Fit in 10 Minutes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure the actual steel bearing with calipers first",
+          "text": "Budget 608 bearings usually measure 21.98mm–22.00mm OD, but verify yours before guessing."
+        },
+        {
+          "name": "Print a 4-hole test coupon (22.10, 22.15, 22.20, 22.25mm)",
+          "text": "A 4mm-tall test strip uses just 6g of filament ($0.12) and prints in 10 minutes—saving a 6-hour housing reprint."
+        },
+        {
+          "name": "Measure the inner bore in two axes (X and Y) with ID caliper jaws",
+          "text": "Check both 0° and 90° to confirm your belts are tight and the bore isn't oval, then test-press the bearing."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Add a 0.5mm Lead-In Chamfer & Seam Placement",
+      "text": "Model a 0.5mm × 45° chamfer at the mouth of the bearing pocket to guide the bearing straight, and set your slicer's Z-seam to 'Aligned' or 'Nearest' away from the load side—a protruding seam inside the bore adds 0.15mm of local interference.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use 0.15mm or 0.25mm clearance for PLA bearing housings?",
+      "a": "For rigid PLA, start at +0.20mm to +0.25mm total diametral clearance (e.g., 22.25mm CAD hole for a 22mm bearing). At +0.15mm, rigid PLA often splits along the layer lines unless your hole compensation is already calibrated."
+    },
+    {
+      "q": "How do I fix a printed bearing pocket that came out 0.10mm too loose?",
+      "a": "Wrap one thin layer of Kapton tape or painter's tape around the outer race of the bearing, or apply a tiny drop of blue Loctite/super glue to retain it in prototypes."
+    },
+    {
+      "q": "Does 'Precise Wall' or 'Outer Before Inner' wall order help bearing tolerances?",
+      "a": "Yes—printing outer walls first (or enabling Precise Wall in OrcaSlicer/Bambu Studio) prevents inner infill pressure from pushing the bore walls inward."
+    }
+  ]
+}

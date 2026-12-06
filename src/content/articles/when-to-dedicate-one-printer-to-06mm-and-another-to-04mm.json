@@ -1,0 +1,81 @@
+{
+  "id": 290,
+  "slug": "when-to-dedicate-one-printer-to-06mm-and-another-to-04mm",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "When to Dedicate One Printer to 0.6mm and Another to 0.4mm",
+  "metaTitle": "When to Dedicate Printers to 0.6mm vs 0.4mm Nozzles (Farm ROI)",
+  "metaDescription": "Stop swapping nozzles mid-week. Learn the exact order-volume math for dedicating one printer to 0.6mm workhorse jobs and another to 0.4mm detail.",
+  "primaryKeyword": "dedicating printers by nozzle size",
+  "excerpt": "Every hot nozzle swap costs 15–25 minutes of labor plus recalibration risk. Once you hit two printers, dedicating nozzle sizes pays for itself fast.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/when-to-dedicate-one-printer-to-06mm-and-another-to-04mm.webp",
+  "imageAlt": "Two side-by-side 3D printers in a US print farm labeled 0.4mm Detail and 0.6mm Production",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "04mm-vs-06mm-nozzle-kits-which-saves-more-print-farm-money",
+  "relatedSlugs": [
+    "04mm-vs-06mm-nozzle-kits-which-saves-more-print-farm-money",
+    "06mm-nozzle-030mm-layers-the-sweet-spot-for-paid-storage-bins",
+    "how-to-swap-a-hotend-nozzle-without-stripping-threads-or-leaking"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Labor Cost of Frequent Nozzle Swaps"
+    },
+    {
+      "type": "p",
+      "text": "On a single-printer side hustle, swapping between a 0.4mm and 0.6mm nozzle feels free. In reality, heating up, unloading filament, wrenching the hot nozzle, re-running Z-offset or bed mesh, and printing a quick first-layer check eats 20 minutes of shop labor—plus every swap introduces a tiny chance of a cross-threaded block or leaking heatbreak."
+    },
+    {
+      "type": "table",
+      "caption": "Annual Cost of Swapping Nozzles 3x/Week vs Dedicated Two-Printer Setup",
+      "headers": ["Workflow", "Swaps / Year", "Labor @ $30/hr", "Leak / Scrap Risk", "Annual Hidden Cost"],
+      "rows": [
+        ["1 Printer Swapping 3x/Week", "156 swaps", "52 hours ($1,560)", "~3% scrap incidents", "$1,650+ in lost time"],
+        ["2 Printers (One 0.4mm, One 0.6mm)", "~6 swaps (wear only)", "2 hours ($60)", "Near zero", "$60/year"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Split Your Catalog Between 0.4mm and 0.6mm"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "0.6mm Dedicated Machine (The Margin Workhorse): Storage bins, Gridfinity trays, planters, structural brackets, cosplay armor base plates, and wood/carbon-fiber filaments (using hardened steel).",
+        "0.4mm Dedicated Machine (The Detail Specialist): Custom logos, fine-threaded enclosures, miniatures, multi-color keychains, and thin-wall snap fits."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Label Both Physical Printers and Slicer Presets",
+      "text": "Put a bright painter's tape label on the front frame ('0.6mm HARDENED') and enable nozzle-diameter mismatch warnings in Klipper/OrcaSlicer so you never accidentally send a 0.4mm G-code file to the 0.6mm machine.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "The Break-Even Trigger for Buying Printer #2"
+    },
+    {
+      "type": "p",
+      "text": "Once your single printer runs more than 60 hours per week and you swap nozzles at least twice a week, a $250–$400 second printer pays for itself in under 90 days purely through eliminated swap downtime and parallel 0.6mm batching."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What if I only have one printer with quick-swap nozzles like Revo or Bambu A1?",
+      "a": "Tool-free quick-swap systems cut swap time from 20 minutes down to 2 minutes, making single-printer nozzle switching much more practical until you hit capacity."
+    },
+    {
+      "q": "Should my 0.6mm dedicated printer use brass or hardened steel?",
+      "a": "Hardened steel (or tungsten carbide) is ideal for a dedicated 0.6mm workhorse so you can switch seamlessly between standard PLA, matte PLA, wood-fill, and CF-PETG without swapping nozzles."
+    },
+    {
+      "q": "Can a 0.6mm printer still take overflow 0.4mm jobs?",
+      "a": "For functional brackets and housings without tiny text, yes—just slice with Arachne at 0.20mm layer height and a 0.55mm line width."
+    }
+  ]
+}

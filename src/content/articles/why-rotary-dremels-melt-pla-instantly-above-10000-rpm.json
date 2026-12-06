@@ -1,0 +1,77 @@
+{
+  "id": 310,
+  "slug": "why-rotary-dremels-melt-pla-instantly-above-10000-rpm",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Why Rotary Dremels Melt PLA Instantly Above 10,000 RPM",
+  "metaTitle": "Why Rotary Dremels Melt PLA Above 10,000 RPM (Speed Guide)",
+  "metaDescription": "Stop ruining 12-hour PLA prints with a rotary tool. Learn the 60°C glass-transition physics, safe 5,000–8,000 RPM limits, and best bits for cleanup.",
+  "primaryKeyword": "dremel melting pla speed warning",
+  "excerpt": "A single-speed 35,000 RPM rotary tool turns solid PLA into a smeared mess in under two seconds. Here is the friction physics and safe RPM range.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-rotary-dremels-melt-pla-instantly-above-10000-rpm.webp",
+  "imageAlt": "Variable-speed rotary tool set to low RPM beside a PLA print showing a melted smear vs a clean low-speed carbide burr cut",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-rotary-dremel-tools-and-polishing-bits-for-3d-print-cleanup",
+  "relatedSlugs": [
+    "best-rotary-dremel-tools-and-polishing-bits-for-3d-print-cleanup",
+    "how-to-clear-tight-screw-holes-and-dowel-slots-with-diamond-needle-files",
+    "how-to-friction-weld-3d-prints-using-a-rotary-tool-and-scrap-filament"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 60°C Glass-Transition Problem"
+    },
+    {
+      "type": "p",
+      "text": "Standard PLA begins softening around 55°C–60°C (131°F–140°F) and has poor thermal conductivity, meaning frictional heat stays trapped right at the contact point instead of dissipating through the part. At 15,000 to 35,000 RPM, a fine sanding drum or felt polishing wheel rubs the same square millimeter hundreds of times per second—spiking local surface temperature past 120°C in under two seconds and welding plastic onto your bit."
+    },
+    {
+      "type": "table",
+      "caption": "Safe Rotary Tool RPM & Bit Selection for 3D Printed Plastics",
+      "headers": ["Bit Type", "Safe RPM (PLA)", "Safe RPM (PETG / ABS)", "Best Application"],
+      "rows": [
+        ["Coarse Carbide Burr (Single-Cut)", "5,000 – 8,000 RPM", "6,000 – 10,000 RPM", "Hogging out internal support blobs"],
+        ["120-Grit Sanding Drum", "4,000 – 6,000 RPM (light taps)", "5,000 – 8,000 RPM", "Wide interior curves only"],
+        ["Brass / Nylon Bristle Brush", "5,000 – 7,000 RPM", "6,000 – 9,000 RPM", "Clearing fuzzy stringing in crevices"],
+        ["Felt Polishing Wheel + Compound", "Do not exceed 5,000 RPM", "5,000 – 7,000 RPM", "Only after wet-sanding to 1000+ grit"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four Rules to Keep Your Rotary Tool from Scrapping Paid Prints"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Buy a variable-speed rotary tool that starts at 5,000 RPM (avoid fixed-speed 35,000 RPM cordless models except for friction welding).",
+        "Use toothed carbide burrs or spiral routing bits instead of abrasive sanding bands—sharp flutes slice clean chips that carry heat away.",
+        "Keep the bit moving continuously in 1-second sweeping passes; never dwell in one spot.",
+        "Dip the workpiece in cool water or mist it lightly if you are doing heavy interior clearance grinding on a thick prop."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "The Scrap Cost of One Slip",
+      "text": "Gouging or melting through the outer wall of a 14-hour, 320g cosplay chest plate costs ~$7.00 in PLA, ~$0.40 in electricity, and 14 hours of lost printer capacity. For exterior visible surfaces, always switch to hand files or wet sandpaper.",
+      "tone": "warning"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a Dremel cut-off wheel to slice thick tree supports off PLA?",
+      "a": "Abrasive cut-off wheels melt right through PLA and leave a thick rolled slag edge. Use flush cutters or a razor saw for clean cold cuts instead."
+    },
+    {
+      "q": "Why does a felt polishing wheel turn my PLA matte and gummy?",
+      "a": "Felt creates intense dry friction. Even at 6,000 RPM, dry buffing melts the top microns of PLA unless you keep the wheel moving rapidly with a water-based plastic polish."
+    },
+    {
+      "q": "What is the best rotary bit for enlarging a hole inside a 3D print?",
+      "a": "A 3mm or 1/8-inch single-cut tungsten carbide burr at 5,000–7,000 RPM removes material cleanly without grabbing like a twist drill bit."
+    }
+  ]
+}

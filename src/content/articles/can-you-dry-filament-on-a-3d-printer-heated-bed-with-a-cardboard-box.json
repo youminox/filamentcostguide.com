@@ -1,0 +1,90 @@
+{
+  "id": 238,
+  "slug": "can-you-dry-filament-on-a-3d-printer-heated-bed-with-a-cardboard-box",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Can You Dry Filament on a 3D Printer Heated Bed with a Cardboard Box?",
+  "metaTitle": "Drying Filament on a 3D Printer Heated Bed: Cost & Safety (2026)",
+  "metaDescription": "Compare the heated-bed cardboard box method against a $45 filament dryer: electricity cost, lost printer uptime, thermal unevenness, and fire safety.",
+  "primaryKeyword": "drying filament on heated bed box method",
+  "excerpt": "Drying a spool on your printer's heated bed works in an emergency, but it ties up a $300–$800 printer and burns 3x more electricity than a $45 dryer.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/can-you-dry-filament-on-a-3d-printer-heated-bed-with-a-cardboard-box.webp",
+  "imageAlt": "3D printer heated build plate covered by a vented cardboard filament box with a digital thermometer beside a dedicated single-spool dryer",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-single-spool-filament-dryers-under-65-for-home-workshops",
+  "relatedSlugs": [
+    "best-single-spool-filament-dryers-under-65-for-home-workshops",
+    "why-you-should-vent-your-filament-dryer-lid-slightly-during-drying",
+    "how-over-drying-pla-above-55c-causes-spool-softening-and-jamming"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Yes, It Works—But the Opportunity Cost Is Terrible"
+    },
+    {
+      "type": "p",
+      "text": "If you have an urgent print due tomorrow and no filament dryer yet, placing a spool on your 3D printer's heated bed under a poked-hole cardboard filament box will dry the filament. However, doing this regularly in a US workshop makes zero financial sense: a 220x220mm or 256x256mm heated bed draws 150W–350W continuously and locks your revenue-generating printer out of production for 6 hours."
+    },
+    {
+      "type": "table",
+      "caption": "Heated Bed Box Method vs. Dedicated $45 Single-Spool Dryer (6-Hour PETG Cycle)",
+      "headers": ["Metric", "Heated Bed + Cardboard Box", "Dedicated Single-Spool Dryer ($45)"],
+      "rows": [
+        ["Average Power Draw", "160W–240W", "48W–65W"],
+        ["Electricity Cost ($0.16/kWh)", "$0.15–$0.23 per cycle", "$0.05–$0.06 per cycle"],
+        ["Lost Printer Production (6 hrs @ $3/hr)", "$18.00 opportunity cost", "$0.00 (prints while drying another roll)"],
+        ["Airflow & Temp Uniformity", "Poor (bottom hot, top cool)", "Consistent fan circulation"],
+        ["Overnight Fire / Thermal Risk", "Higher (cardboard on 70°C bed)", "Low (PTC self-limiting heater)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Do the Bed Method Safely in an Emergency"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Elevate the spool 5mm–10mm off the PEI sheet",
+          "text": "Rest the spool on four small silicone spacers or bottle caps so the bottom plastic flange doesn't sit directly on a 70°C plate."
+        },
+        {
+          "name": "Cut two 1-inch vent holes in the top of the box",
+          "text": "Without top vents, moisture stays trapped inside the cardboard dome. Keep cardboard flaps away from the bed's rear power cable."
+        },
+        {
+          "name": "Flip the spool halfway through",
+          "text": "After 3 hours, flip the spool upside down so the top half receives even radiant heat."
+        },
+        {
+          "name": "Never leave a cardboard box unattended overnight",
+          "text": "Only run the heated-bed method while you are awake in the workshop, and verify your printer's thermal runaway protection is enabled."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Payback Math: Just 3 Cycles",
+      "text": "If your printer earns even $3/hour in net margin, tying it up for three 6-hour drying sessions costs $54 in lost production—more than the $45 price of a dedicated single-spool dryer.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What bed temperature should I set for drying PLA or PETG under a box?",
+      "a": "Set the heated bed to 50°C–55°C for PLA (air inside the box reaches ~45°C) and 70°C–75°C for PETG (air inside reaches ~60°C–65°C). Always elevate the spool off the plate."
+    },
+    {
+      "q": "Can I dry Nylon on a 3D printer heated bed?",
+      "a": "It is difficult. Even with the bed at 100°C, an uninsulated cardboard box rarely holds the 75°C–80°C uniform air temperature Nylon PA6 needs, and keeping a bed at 100°C for 8 hours risks warping magnetic stickers."
+    },
+    {
+      "q": "Why does my printer turn off the heated bed after 30 minutes?",
+      "a": "Many Klipper and Marlin firmwares have an idle timeout (15–30 minutes) when no print job is running. You either need to disable the idle timeout temporarily or run a dummy G-code heating loop."
+    }
+  ]
+}

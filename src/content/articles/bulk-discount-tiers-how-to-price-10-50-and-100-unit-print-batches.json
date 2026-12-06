@@ -1,0 +1,85 @@
+{
+  "id": 108,
+  "slug": "bulk-discount-tiers-how-to-price-10-50-and-100-unit-print-batches",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "Bulk Discount Tiers: How to Price 10, 50, and 100-Unit Print Batches",
+  "metaTitle": "Bulk Discount Tiers: Pricing 10, 50 & 100-Unit 3D Print Batches",
+  "metaDescription": "Stop giving 40% discounts on 10-unit 3D print orders. Use real US setup-amortization math to structure 10, 50, and 100-unit batch tiers.",
+  "primaryKeyword": "bulk discount pricing 3d printing",
+  "excerpt": "Batch printing saves you setup and messaging time, not filament or machine hours. Here is how to build 10, 50, and 100-unit discount tiers that protect profit.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/bulk-discount-tiers-how-to-price-10-50-and-100-unit-print-batches.webp",
+  "imageAlt": "Rows of 50 identical black PETG brackets sorted into heavy-duty organizer bins in a US print farm",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-heavy-duty-parts-organizer-bins-for-batch-3d-print-orders",
+  "relatedSlugs": [
+    "best-heavy-duty-parts-organizer-bins-for-batch-3d-print-orders",
+    "how-to-price-3d-printed-keychains-and-small-event-swag-profitably",
+    "how-to-price-b2b-prototype-runs-for-local-us-machine-shops"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Actually Gets Cheaper in a 50-Unit Batch (and What Doesn't)"
+    },
+    {
+      "type": "p",
+      "text": "Unlike injection molding—where tooling costs $8,000 and unit cost drops 90% at volume—FDM 3D printing still consumes nearly the same grams of filament and printer hours per part whether you print 1 or 100. Your real savings come from three places: amortizing the quoting/slicing setup fee, packing full build plates to cut bed-heat cycles, and buying filament in multi-spool cases."
+    },
+    {
+      "type": "table",
+      "caption": "Example Batch Pricing for a 35g, 1.2-Hour Bracket ($12.00 Setup + $3.60 Variable Cost/Unit)",
+      "headers": ["Order Quantity", "Amortized Setup/Unit", "Variable Cost/Unit", "Recommended Unit Price", "Discount vs 1-Unit", "Gross Margin"],
+      "rows": [
+        ["1 Unit", "$12.00", "$3.60", "$24.00", "0% (Base)", "35% (min order)"],
+        ["10 Units", "$1.20", "$3.45", "$9.30", "12% off 10-pack base", "50%"],
+        ["25 Units", "$0.48", "$3.30", "$7.55", "19% off 10-unit tier", "50%"],
+        ["50 Units", "$0.24", "$3.15", "$6.50", "30% off 10-unit tier", "48%"],
+        ["100 Units", "$0.12", "$2.95", "$5.55", "40% off 10-unit tier", "45%"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Build Your Own Batch Tier Sheet"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Separate Fixed Setup ($10–$20) from Per-Unit Variable Cost (filament + machine hours + per-part cleanup).",
+        "Test-slice a full build plate: Packing 12 parts on one plate often cuts per-part print time by 10%–18% because bed heating, homing, and purge lines happen once instead of 12 times.",
+        "Apply bulk filament pricing only at 25+ units: If 50 units consume 2kg+ of filament, price from your bulk 4-pack or 10-pack spool cost ($14–$16/kg) instead of single-spool retail ($22/kg)."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Discount Below Your Machine Hourly Floor",
+      "text": "Check your batch quote's effective hourly revenue: (Total Batch Price − Filament − Shipping) / Total Print Hours. For 50–100 unit runs, keep this above $2.25/hr per printer so a low-margin bulk order doesn't starve your farm of profitable retail work.",
+      "tone": "warn"
+    },
+    {
+      "type": "h3",
+      "text": "Require a Paid First-Article Sample on 50+ Unit Orders"
+    },
+    {
+      "type": "p",
+      "text": "Before printing 100 units, ship or hand-deliver 1–2 approved sample parts ($25–$40, credited toward the batch). Discovering a 0.3mm bolt-hole clearance issue after printing 80 parts is an expensive mistake."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a normal bulk discount for 10, 50, and 100 3D printed parts?",
+      "a": "Typical US print farms offer 8%–12% off at 10 units, 18%–25% off at 50 units, and 25%–35% off at 100 units compared to their small-batch unit price—keeping gross margins around 45%–50%."
+    },
+    {
+      "q": "Why doesn't 3D printing get 80% cheaper at 100 units like injection molding?",
+      "a": "Because every part still requires full filament weight and printer bed time. Without expensive steel molds, economies of scale come mainly from shared setup, full build plates, and bulk spool discounts."
+    },
+    {
+      "q": "Should I ask for a 50% deposit on a 100-unit 3D print order?",
+      "a": "Yes. Always collect at least 50% upfront on custom batch orders over $150 to cover filament procurement and lock in machine capacity."
+    }
+  ]
+}

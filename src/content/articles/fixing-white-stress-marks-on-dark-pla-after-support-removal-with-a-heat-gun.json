@@ -1,0 +1,89 @@
+{
+  "id": 298,
+  "slug": "fixing-white-stress-marks-on-dark-pla-after-support-removal-with-a-heat-gun",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Fixing White Stress Marks on Dark PLA After Support Removal with a Heat Gun",
+  "metaTitle": "Fix White Stress Marks on Dark PLA with a Heat Gun (10-Sec Trick)",
+  "metaDescription": "Chalky white stress marks ruin black and navy PLA prints. Learn how a 2-second mini heat-gun pass restores deep color without warping thin parts.",
+  "primaryKeyword": "remove white stress marks pla heat gun",
+  "excerpt": "Stress-whitening happens when PLA bends slightly during support or brim removal. A controlled 2-second heat-gun sweep erases it completely.",
+  "readTime": "4 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/fixing-white-stress-marks-on-dark-pla-after-support-removal-with-a-heat-gun.webp",
+  "imageAlt": "Compact crafting heat gun erasing chalky white stress marks on a matte black PLA 3D printed bracket",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-mini-heat-guns-for-removing-stringing-and-whitening",
+  "relatedSlugs": [
+    "best-mini-heat-guns-for-removing-stringing-and-whitening",
+    "how-to-remove-tree-supports-cleanly-without-gouging-outer-walls",
+    "how-to-remove-stringing-wisps-in-5-seconds-with-a-mini-heat-gun"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Causes Chalky White Marks on Black & Navy PLA?"
+    },
+    {
+      "type": "p",
+      "text": "When you bend a brim, pry off a stubborn tree support, or flex a part off a cold build plate, the PLA polymer chains stretch microscopically. Those tiny micro-voids (called crazing or stress-whitening) scatter light, turning rich black or dark blue plastic an ugly chalky gray—making a brand-new paid print look used."
+    },
+    {
+      "type": "p",
+      "text": "Warming the outer 0.1mm skin just past PLA's 60C glass-transition point lets the stretched polymer chains relax back into place, restoring the original factory color in seconds."
+    },
+    {
+      "type": "table",
+      "caption": "Heat Source Comparison for Removing PLA Stress-Whitening",
+      "headers": ["Tool", "Temp Control", "Risk of Warping / Soot", "Best Workshop Use"],
+      "rows": [
+        ["Mini Craft Heat Gun (300W)", "Moderate (~200C–300C gentle air)", "Very Low", "Daily Etsy / farm finishing station"],
+        ["Variable-Temp SMD Hot Air Station", "Exact (150C–450C digital)", "Lowest", "Thin-wall parts, miniatures, dark matte PLA"],
+        ["Industrial 1500W Paint Heat Gun", "Too hot (500C+ blast)", "High (melts tabs in 1s)", "Use only at 10+ inch distance"],
+        ["Butane Lighter / Torch", "Open flame (>1,000C)", "Very High (leaves glossy melt & soot)", "Emergency only—not for client orders"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Safe 2-Second Sweep Technique"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Hold the nozzle 3–4 inches away and keep it moving",
+          "text": "Never park the heat gun in one spot. Sweep smoothly across the whitened zone in 1-to-2-second passes."
+        },
+        {
+          "name": "Stop the instant the dark color snaps back",
+          "text": "You will literally watch the white mark vanish like magic. Pause 10 seconds before hitting the same area again so internal walls stay rigid."
+        },
+        {
+          "name": "Avoid over-glossing matte PLA",
+          "text": "Matte PLA turns slightly shiny if overheated. Use quick, distant passes on matte filaments."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Keep Thin Snap-Tabs Away from the Heat Stream",
+      "text": "Thin 1.2mm clips and spring tabs heat through completely in 2 seconds and will droop permanently. Shield delicate tabs with a gloved finger or metal ruler while sweeping nearby.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a heat gun also fix white stress marks on PETG?",
+      "a": "PETG resists stress-whitening better than PLA, and when it does whiten, it requires slightly more heat (~85C+ surface temp) to relax back."
+    },
+    {
+      "q": "Why did my black PLA turn glossy after using a heat gun?",
+      "a": "You held the heat gun too close or too long, melting the micro-texture of the layer lines. Back up 2 inches and use faster passes."
+    },
+    {
+      "q": "Can a hair dryer remove PLA stress marks?",
+      "a": "Usually no—most hair dryers max out around 60C–70C at the nozzle and take too long, warming the whole part until it warps before the surface skin relaxes."
+    }
+  ]
+}

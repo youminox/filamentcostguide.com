@@ -1,0 +1,92 @@
+{
+  "id": 183,
+  "slug": "how-to-anneal-pla-parts-without-dimensional-shrinkage-loss",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How to Anneal PLA Parts Without Dimensional Shrinkage Loss",
+  "metaTitle": "How to Anneal PLA Without Warping or Dimensional Loss",
+  "metaDescription": "Boost PLA heat resistance past 95C without ruining bolt holes. Learn salt-packing, oven ramp rates, and XY/Z shrinkage compensation math.",
+  "primaryKeyword": "annealing pla dimensional shrinkage",
+  "excerpt": "Raw PLA softens at 55C in a parked US car. Annealing pushes heat deflection past 95C, but uncompensated parts shrink 1.5%–3% in XY and expand in Z.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-anneal-pla-parts-without-dimensional-shrinkage-loss.webp",
+  "imageAlt": "Annealed PLA automotive bracket packed in fine salt inside a convection oven tray beside digital calipers",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-tough-pla-brands-for-snap-fit-enclosures-and-clips",
+  "relatedSlugs": [
+    "best-tough-pla-brands-for-snap-fit-enclosures-and-clips",
+    "when-to-switch-from-pla-to-petg-for-car-outdoor-and-kitchen-parts",
+    "pla-vs-pla-is-the-extra-3-per-spool-worth-it-for-paid-orders"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Annealing Warps Unprepared PLA Parts"
+    },
+    {
+      "type": "p",
+      "text": "Standard PLA exits the nozzle and cools rapidly into an amorphous state, locking internal stresses along extrusion lines. When you heat it past its glass transition temperature (~60C) to grow heat-resistant crystalline structures, those stresses relax: the part typically shrinks 1.5%–2.5% in X and Y while swelling 1%–2% in Z."
+    },
+    {
+      "type": "table",
+      "caption": "Typical PLA Dimensional Shift & Heat Resistance After Annealing (85C for 45 Min)",
+      "headers": ["Annealing Method", "XY Shrinkage", "Z Expansion", "Heat Deflection (HDT)", "Best Use Case"],
+      "rows": [
+        ["Free-Air Oven (No Support)", "-1.8% to -3.0%", "+1.5% to +2.5%", "90C–105C", "Non-critical brackets, simple blocks"],
+        ["Packed Fine Salt / Plaster", "-0.3% to -0.7%", "+0.2% to +0.5%", "95C–110C", "Precision housings, bolt-hole mounts"],
+        ["HTPLA (High-Temp Formula)", "-0.5% to -1.0%", "+0.4% to +0.8%", "110C–130C", "Under-hood or sun-exposed fixtures"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Precision Salt-Packed Annealing Workflow"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Print at 100% infill or 5+ walls with XY compensation",
+          "text": "Sparse infill collapses unevenly when softened. Print a 20mm calibration cube, anneal it first, and enter the measured XY/Z scale factors into your slicer."
+        },
+        {
+          "name": "Bury the part in powdered or finely ground salt",
+          "text": "Use a food processor to pulverize table salt into flour-like powder, then pack it tightly inside cavities and around walls in a metal baking pan."
+        },
+        {
+          "name": "Ramp slowly to 85C–90C in a calibrated convection oven",
+          "text": "Never use a kitchen oven without an independent digital thermometer—home ovens swing ±15C and can melt the part."
+        },
+        {
+          "name": "Hold for 45–60 minutes, then cool inside the closed oven",
+          "text": "Pulling hot parts into 21C room air causes outer-skin contraction and bowing. Let the pan cool naturally to room temperature before unburying."
+        },
+        {
+          "name": "Brush and rinse residual salt",
+          "text": "Shake off dry powder and rinse briefly in lukewarm water if any salt clings to textured surfaces."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Cost Check: When to Just Print PETG or ASA Instead",
+      "text": "Salt-packing, oven time, and calibration tests add 20–30 minutes of shop labor ($7–$12). Unless a client specifically requires PLA stiffness or bio-based resin, switching to PETG or ASA is usually cheaper for heat-exposed parts.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What temperature should I anneal standard PLA at?",
+      "a": "80C to 90C for 45 minutes is ideal for most standard and Tough PLA+ blends. Higher-temp HTPLA formulations typically call for 100C–110C."
+    },
+    {
+      "q": "Does annealing make PLA stronger or more brittle?",
+      "a": "It increases stiffness and heat deflection dramatically, though standard PLA can become slightly more brittle on sharp impacts unless you use an impact-modified Tough PLA+."
+    },
+    {
+      "q": "Can I use a filament dryer to anneal PLA?",
+      "a": "Only if your dryer reaches 85C–90C reliably. Most standard 70C filament dryers do not get hot enough to trigger full crystallization quickly."
+    }
+  ]
+}

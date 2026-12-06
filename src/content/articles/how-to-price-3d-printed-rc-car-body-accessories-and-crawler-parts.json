@@ -1,0 +1,84 @@
+{
+  "id": 387,
+  "slug": "how-to-price-3d-printed-rc-car-body-accessories-and-crawler-parts",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price 3D Printed RC Car Body Accessories and Crawler Parts",
+  "metaTitle": "Pricing 3D Printed RC Car & Crawler Parts (2026 US Guide)",
+  "metaDescription": "How to price 3D printed 1/10 scale RC crawler bumpers, roof racks, and TPU mud flaps in the US, covering PETG/TPU material math and batching.",
+  "primaryKeyword": "pricing 3d printed rc car parts",
+  "excerpt": "1/10 scale RC crawler builders spend heavily on scale realism and trail durability. Here is how to price TPU, PETG-CF, and multi-part accessory kits.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-3d-printed-rc-car-body-accessories-and-crawler-parts.webp",
+  "imageAlt": "3D printed 1/10 scale RC crawler bumper, roof rack, and flexible TPU mud flaps beside M2.5 hardware on a US workshop mat",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-3d-scanners-for-reverse-engineering-paid-replacement-parts",
+  "relatedSlugs": [
+    "best-3d-scanners-for-reverse-engineering-paid-replacement-parts",
+    "pricing-functional-automotive-clips-and-interior-brackets-for-local-mechanics",
+    "how-to-price-3d-printed-camera-lens-caps-hoods-and-gopro-mounts"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Scale Realism vs. Trail Abuse: Choosing the Right Filament"
+    },
+    {
+      "type": "p",
+      "text": "RC crawler owners (Traxxas TRX-4, Axial SCX10, Vanquish) buy two completely different categories of 3D prints: cosmetic scale accessories (coolers, fuel cells, snorkels) and impact-absorbing chassis parts (bumpers, rock sliders, inner fenders, mud flaps). If you print a rock slider in brittle PLA, it will shatter on the first granite trail—and your shop's reputation goes with it."
+    },
+    {
+      "type": "p",
+      "text": "Using 95A TPU ($0.032/g) for flexible mirrors, snorkels, and mud flaps, and PETG-CF or PA6-CF ($0.038–$0.095/g) for bumpers and battery trays gives buyers parts that survive tumbles down concrete stairs."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost Breakdown for 1/10 Scale RC Parts"
+    },
+    {
+      "type": "table",
+      "caption": "RC Crawler & Accessory Unit Economics (US Workshop Math)",
+      "headers": ["Part / Kit", "Filament & Print Time", "Material + Power + Wear", "M2/M3 Hardware & Labor", "Total COGS", "Target Retail Price"],
+      "rows": [
+        ["TPU Side Mirrors + Snorkel Set", "22g 95A TPU / 1.1 hrs", "$0.70 + $0.85 = $1.55", "M2 Screws + 5 min = $2.90", "$4.45", "$14.95–$17.95"],
+        ["Scale Expedition Roof Rack", "95g PETG-CF / 3.2 hrs", "$3.61 + $2.48 = $6.09", "M2.5 Bolts + 8 min = $4.60", "$10.69", "$28.95–$34.00"],
+        ["High-Clearance Crawler Front Bumper", "110g PA6-CF / 3.8 hrs", "$10.45 + $3.10 = $13.55", "Brass Inserts + 10 min = $6.10", "$19.65", "$46.00–$54.00"],
+        ["4-Piece Inner Fender Flare Set", "140g PETG / 4.2 hrs", "$3.64 + $3.26 = $6.90", "Hardware Bag + 7 min = $4.10", "$11.00", "$29.95–$36.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include M2 / M2.5 Stainless Hardware",
+      "text": "RC hobbyists hate hunting for tiny metric screws. Adding a sealed bag of 8 stainless M2.5x10mm socket-head cap screws ($0.35 in bulk) turns a bare print into a bolt-on upgrade kit.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Smart Bundling for RC Hobbyists"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Batch small scale props (fire extinguisher, recovery boards, jerry can, jack) on one multi-color plate as a '$19.95 Trail Scale Pack' ($3.80 COGS).",
+        "Keep shipping under $5.00 by packing bumpers and fender sets in 9x6x3 bubble mailers or lightweight boxes under 8 oz.",
+        "Sponsor 2–3 local RC crawler club comps with $25 gift certificates to build word-of-mouth among repeat buyers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the strongest filament for 3D printed RC car bumpers?",
+      "a": "Carbon-fiber nylon (PA6-CF) and 95A–98A TPU are the toughest options. PA6-CF offers rigid impact strength, while thick-walled TPU absorbs rock hits without cracking."
+    },
+    {
+      "q": "Can I use PLA for RC crawler roof accessories?",
+      "a": "Decorative items like scale coolers or toolboxes can be printed in PLA+, but anything exposed to summer car trunks or trail impacts should be PETG, ASA, or TPU."
+    },
+    {
+      "q": "How do I price custom-fitted RC parts for a new chassis?",
+      "a": "If a customer sends a body shell for custom 3D scanning and CAD fitment, charge a $60–$120 NRE design fee—or waive half the fee if they let you sell the resulting STL/part publicly."
+    }
+  ]
+}

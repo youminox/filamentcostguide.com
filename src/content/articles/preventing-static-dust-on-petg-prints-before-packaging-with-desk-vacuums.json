@@ -1,0 +1,84 @@
+{
+  "id": 359,
+  "slug": "preventing-static-dust-on-petg-prints-before-packaging-with-desk-vacuums",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Preventing Static Dust on PETG Prints Before Packaging with Desk Vacuums",
+  "metaTitle": "Preventing Static Dust on PETG Prints Before Packaging",
+  "metaDescription": "Glossy black PETG parts attract lint, filament wisps, and shop dust like a magnet. Learn how anti-static desk vacuuming protects Etsy reviews and cuts cleanup time.",
+  "primaryKeyword": "removing dust from petg prints before shipping",
+  "excerpt": "Nothing screams amateur like opening a package to find a glossy black PETG bracket covered in white lint and wispy strings. Here is how to prep prints fast without scratching.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/preventing-static-dust-on-petg-prints-before-packaging-with-desk-vacuums.webp",
+  "imageAlt": "US maker using a cordless handheld desk vacuum with a soft brush nozzle to clean static dust off glossy black PETG 3D printed parts before bagging",
+  "amazonProductFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-handheld-cordless-vacuums-for-cleaning-filament-scraps",
+  "relatedSlugs": [
+    "best-handheld-cordless-vacuums-for-cleaning-filament-scraps",
+    "daily-bench-cleanup-routine-to-keep-belt-pulleys-free-of-filament-bits",
+    "how-to-use-a-digital-scale-to-verify-client-shipping-weight-and-avoid-usps-postage-dues"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why PETG Holds a Static Charge Worse Than PLA"
+    },
+    {
+      "type": "p",
+      "text": "PETG is a high-resistivity polymer that builds up a strong triboelectric static charge the moment you peel it off a textured PEI sheet or wipe it with a dry paper towel. That static charge pulls airborne shop dust, cardboard fibers, and tiny brim shavings straight onto the glossy surface—especially visible on dark colors like jet black, navy, and dark gray."
+    },
+    {
+      "type": "p",
+      "text": "Blowing on parts with canned air or shop compressors just blasts dust onto nearby wet prints and leaves moisture spots. A dedicated cordless desk vacuum with a soft bristle brush lifts dust and loose filament hairs cleanly off the part in seconds."
+    },
+    {
+      "type": "h2",
+      "text": "Packaging Prep Methods: Speed, Scratch Risk & Cost"
+    },
+    {
+      "type": "table",
+      "caption": "Comparing PETG Pre-Packaging Dust Removal Methods (Per 20-Part Batch)",
+      "headers": ["Method", "Time / 20 Parts", "Surface Scratch Risk", "Static Return?", "Best Use Case"],
+      "rows": [
+        ["Cordless Desk Vacuum + Soft Brush", "2.5 min", "Very Low", "Low", "Daily bench cleanup & pre-bagging"],
+        ["Dry Microfiber Cloth Wipe", "4.0 min", "Medium (swirls on gloss)", "High (adds static)", "Only if dampened with 70% IPA"],
+        ["Compressed Air Can ($7/can)", "2.0 min", "Low", "Medium", "Expensive consumable ($0.35/batch); scatters dust"],
+        ["Anti-Static ESD Brush + Vacuum", "2.5 min", "None", "Minimal", "High-gloss black PETG & clear lenses"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Use Dry Paper Towels on Glossy PETG",
+      "text": "Wood-pulp paper towels act like 2,000-grit sandpaper on glossy PETG and leave behind white cellulose lint that clings even harder due to static friction. Stick to a soft-bristle vacuum attachment or a clean, lint-free microfiber cloth.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Fast 3-Step Pre-Shipping Cleanroom Routine"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Pass a quick heat-gun or butane-torch sweep (0.5 seconds) over the part to melt any microscopic PETG angel hairs before brushing.",
+        "Vacuum the packing mat first, then brush-vacuum each PETG part from top to bottom using a cordless desk vacuum with a HEPA filter.",
+        "Slide parts immediately into resealable poly bags or anti-static pouches before setting them near cardboard shipping boxes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a regular shop vac damage small 3D printed parts?",
+      "a": "Yes—full-size shop vacs can suck lightweight 5g–15g prints straight up the hose or scratch glossy faces with stiff plastic nozzles. A lower-suction handheld desk vacuum with a soft brush head is much safer."
+    },
+    {
+      "q": "Does isopropyl alcohol (IPA) damage PETG when wiping off dust?",
+      "a": "No, 70% or 91% isopropyl alcohol is safe on PETG and evaporates quickly while neutralizing surface static charge, though you should never use acetone on PETG."
+    },
+    {
+      "q": "How do I keep dust off prints while they are still cooling on the bed?",
+      "a": "Keep your packing station at least 4–6 feet away from cardboard cutting areas, and vacuum printer enclosures weekly so chamber fans aren't circulating old filament fuzz."
+    }
+  ]
+}

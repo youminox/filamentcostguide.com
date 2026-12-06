@@ -1,0 +1,75 @@
+{
+  "id": 296,
+  "slug": "how-much-extra-to-charge-clients-for-heat-set-threaded-inserts",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How Much Extra to Charge Clients for Heat-Set Threaded Inserts",
+  "metaTitle": "How Much to Charge for Heat-Set Threaded Inserts (US Pricing)",
+  "metaDescription": "Brass inserts cost $0.05 each, so why do US print shops charge $0.50–$1.25 per installed insert? See the full hardware, labor, and risk math.",
+  "primaryKeyword": "pricing heat set inserts in 3d prints",
+  "excerpt": "Never bill heat-set inserts at raw hardware cost. Between heating time, alignment, and scrap risk on the last hole, here is what US shops charge.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-much-extra-to-charge-clients-for-heat-set-threaded-inserts.webp",
+  "imageAlt": "Compartment organizer tray of M3, M4, and M5 brass knurled heat-set inserts beside a printed invoice and caliper",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-heat-set-threaded-insert-kits-and-soldering-tips",
+  "relatedSlugs": [
+    "best-heat-set-threaded-insert-kits-and-soldering-tips",
+    "how-to-install-brass-heat-set-inserts-without-crooked-threads",
+    "how-to-estimate-finishing-labor-minutes-accurately-before-quoting"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a $0.05 Brass Insert Costs $0.50–$1.00 Installed"
+    },
+    {
+      "type": "p",
+      "text": "Buying M3 or M4 knurled brass inserts in 200-packs brings hardware cost down to $0.04–$0.08 per piece. That low sticker price tricks new shops into throwing inserts in \"for free\" on custom enclosures. Yet each installed insert adds real bench time—setup, iron warm-up, pressing, squaring, and thread-checking—plus the risk of ruining a 6-hour print if the eighth insert melts through a thin wall."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Print Shop Pricing Tiers for Installed Heat-Set Inserts",
+      "headers": ["Order Volume", "Hardware Cost / Insert", "Bench Labor (~45s @ $36/hr)", "Scrap Risk Buffer", "Recommended Client Price / Insert"],
+      "rows": [
+        ["Prototype / Low Qty (1–10 inserts)", "$0.06", "$0.45", "$0.25", "$1.00 – $1.50 each (or $5 min)"],
+        ["Small Batch (11–50 inserts)", "$0.05", "$0.35", "$0.15", "$0.65 – $0.85 each"],
+        ["Production Run (50+ inserts w/ Press Jig)", "$0.04", "$0.22", "$0.08", "$0.40 – $0.55 each"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Present Insert Pricing on B2B Quotes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use a flat $5.00–$8.00 setup fee for one-off prototypes that only need 2–4 inserts, so firing up the soldering station still pays.",
+        "List 'M3/M4 Brass Heat-Set Inserts (Installed & Thread-Checked)' as an optional upgrade line item—engineers happily pay $0.75/insert to avoid buying a soldering iron and doing it themselves.",
+        "Specify your insert brand/dimensions (e.g., M3 x 5.7mm x 4.6mm OD) on the quote if the client is providing the STL."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Charge More for Blind Deep-Pocket Inserts",
+      "text": "If a client's CAD puts inserts inside a recessed pocket where your iron shaft barely fits, double your per-insert labor estimate—or require a standard vertical clearance channel before quoting.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do customers mind paying $0.75–$1.00 per installed insert?",
+      "a": "Almost never. Commercial and hobbyist buyers value ready-to-assemble parts and gladly pay $3–$4 extra for four clean, pre-installed brass threads."
+    },
+    {
+      "q": "Should I supply the matching M3/M4 screws too?",
+      "a": "Offering a 'Hardware Pack Included' add-on ($1.50–$3.00) is an easy upsell that prevents customers from stripping your inserts with the wrong coarse-thread screw."
+    },
+    {
+      "q": "What if a client wants 100 inserts installed—should I buy an arbor press?",
+      "a": "Yes. A $45 vertical insert press pays for itself on the first 150-insert order by cutting installation time per hole from ~45 seconds down to ~15 seconds."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": 112,
+  "slug": "how-to-build-a-reusable-3d-print-pricing-spreadsheet-in-google-sheets",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Build a Reusable 3D Print Pricing Spreadsheet in Google Sheets",
+  "metaTitle": "Build a 3D Print Pricing Spreadsheet in Google Sheets (Formulas)",
+  "metaDescription": "Build a clean Google Sheets 3D print cost calculator with copy-paste formulas for filament waste, kWh electricity, machine wear, labor, and Etsy fees.",
+  "primaryKeyword": "3d print pricing spreadsheet template",
+  "excerpt": "Stop re-doing calculator math for every quote. Set up a 12-row Google Sheet with locked shop constants and instant Etsy vs direct-sale price columns.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-build-a-reusable-3d-print-pricing-spreadsheet-in-google-sheets.webp",
+  "imageAlt": "Laptop displaying a structured 3D print pricing spreadsheet next to a spool of PLA filament and digital calipers",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "how-to-calculate-3d-print-cost-complete-formula-for-us-makers",
+    "how-to-price-custom-3d-prints-on-etsy-after-2026-seller-fees"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Tab 1: Your Locked US Shop Constants"
+    },
+    {
+      "type": "p",
+      "text": "The secret to a fast quoting spreadsheet is separating constants you update once a quarter (electricity rate, hourly machine rate, labor rate, Etsy fee %) from the three numbers you type per job (grams, print hours, and hands-on labor minutes)."
+    },
+    {
+      "type": "table",
+      "caption": "Copy-Paste Google Sheets Layout & Exact Formulas",
+      "headers": ["Cell", "Label", "Example Value / Formula", "Notes"],
+      "rows": [
+        ["B2", "Spool Price ($/kg)", "$20.00", "Update per material (e.g. $28 for CF-PETG)"],
+        ["B3", "Waste Multiplier", "1.10", "Absorbs purge lines + spool tails"],
+        ["B4", "US Electricity ($/kWh)", "$0.16", "Check your local utility bill"],
+        ["B5", "Avg Printer Wattage (kW)", "0.14", "140W average measured with Kill-A-Watt"],
+        ["B6", "Machine Wear ($/hr)", "$0.60", "Depreciation + nozzles + PEI plates"],
+        ["B7", "Shop Labor ($/hr)", "$28.00", "Prep, support removal, QC, packing"],
+        ["B10", "Slicer Weight (g)", "120", "Input per job"],
+        ["B11", "Slicer Time (hrs)", "4.5", "Input per job (e.g., 4h30m = 4.5)"],
+        ["B12", "Hands-On Labor (min)", "12", "Input per job"],
+        ["B14", "Landed Production Cost", "=(B10*(B2/1000)*B3)+(B11*B5*B4)+(B11*B6)+((B12/60)*B7)", "Outputs $11.04"],
+        ["B15", "Direct Price (50% Margin)", "=B14/(1-0.50)", "Outputs $22.08"],
+        ["B16", "Etsy Price (45% Net Margin)", "=(B14+1.35+0.45)/(1-0.095-0.45)", "Includes $1.35 box + Etsy 9.5% + $0.45"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Make Your Sheet Quoting-Ready"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Add a Material Lookup dropdown in B2",
+          "text": "Create a small table on Tab 2 (PLA = $18, PETG = $22, Silk PLA = $28, ASA = $32, PAHT-CF = $65) and use Data Validation + VLOOKUP so you never type spool prices manually."
+        },
+        {
+          "name": "Include a Failure Buffer row (5%–12%)",
+          "text": "Multiply your material + machine subtotal by 1.08 for standard PLA/PETG, or 1.15 for tricky ASA/Nylon prints."
+        },
+        {
+          "name": "Add a Quantity column for batch amortization",
+          "text": "Divide fixed quoting/setup minutes by Quantity so 10-unit and 50-unit quotes automatically drop per-unit overhead."
+        },
+        {
+          "name": "Save a 'Quote Log' tab",
+          "text": "Record every sent quote, whether the client accepted, and actual print time—after 20 jobs you will know your exact win rate and time variance."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Need Instant Math Without Opening Sheets?",
+      "text": "Use our free 3D Print Cost Calculator on the homepage for quick one-off estimates, and keep your Google Sheet for SKU catalogs and multi-tier B2B quotes.",
+      "tone": "info"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When should I upgrade from a Google Sheet to dedicated 3D print quoting software?",
+      "a": "Once you quote more than 15–20 custom jobs per week or want customers to upload STL files and see instant automated prices on your website."
+    },
+    {
+      "q": "How do I enter slicer time like 3h 45m into Google Sheets?",
+      "a": "Convert minutes to decimals (3 + 45/60 = 3.75 hours) or enter separate Hours and Minutes cells and use =(Hours + Minutes/60) in your formula."
+    },
+    {
+      "q": "Should I include packaging in my Google Sheet production cost?",
+      "a": "Yes—keep a Packaging cell ($0.50 for mailers, $1.35 for small boxes) in your shipped-order formula so it is never forgotten."
+    }
+  ]
+}

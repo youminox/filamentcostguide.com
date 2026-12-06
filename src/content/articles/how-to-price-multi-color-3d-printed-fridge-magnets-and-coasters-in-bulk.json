@@ -1,0 +1,84 @@
+{
+  "id": 375,
+  "slug": "how-to-price-multi-color-3d-printed-fridge-magnets-and-coasters-in-bulk",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price Multi-Color 3D Printed Fridge Magnets and Coasters in Bulk",
+  "metaTitle": "Pricing Multi-Color 3D Printed Fridge Magnets & Coasters in Bulk",
+  "metaDescription": "AMS filament purge waste can cost more than the magnet itself! Learn how full-plate batching cuts purge waste by 90% and unlocks profitable bulk pricing.",
+  "primaryKeyword": "pricing multi color 3d printed coasters",
+  "excerpt": "Printing one 4-color coaster wastes 45g of AMS purge poop—printing 9 coasters on the same plate drops purge waste to 5g per coaster. Batching is everything.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-multi-color-3d-printed-fridge-magnets-and-coasters-in-bulk.webp",
+  "imageAlt": "Full 3D printer build plate packed with 12 multi-color custom logo fridge magnets and coasters beside small neodymium magnets",
+  "amazonProductFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-multi-color-ams-3d-printers-for-high-margin-custom-orders",
+  "relatedSlugs": [
+    "best-multi-color-ams-3d-printers-for-high-margin-custom-orders",
+    "how-to-price-custom-3d-printed-desk-nameplates-and-office-signs",
+    "pricing-custom-cookie-cutters-and-cake-toppers-food-safe-coating-costs"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Multi-Color Purge Trap: 1 Unit vs. Full Build Plate"
+    },
+    {
+      "type": "p",
+      "text": "On an AMS or multi-filament printer, a single 4-color custom logo coaster only weighs 28g ($0.56), yet 30 color swaps across 8 layers can easily dump 45g of purge poop ($0.90) into the chute. Your purge waste literally costs 1.6x more than the coaster itself."
+    },
+    {
+      "type": "p",
+      "text": "The magic of multi-color batching is that purge waste depends on the number of color changes per layer, NOT the number of parts on the bed. Putting 9 identical coasters on one build plate spreads that exact same 45g purge across 9 units—just 5g ($0.10) per coaster."
+    },
+    {
+      "type": "h2",
+      "text": "Bulk Multi-Color Pricing Matrix (Coasters & Fridge Magnets)"
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Bulk Multi-Color Cost vs. Quote ($20/kg PLA, Incl. Magnets/Cork)",
+      "headers": ["Batch Size", "Part + Purge Grams / Unit", "Hardware (Magnet/Cork)", "Shop Cost / Unit", "Bulk Quote / Unit"],
+      "rows": [
+        ["1x Custom Magnet (One-Off)", "14g + 40g purge ($1.08)", "$0.18 (2x 8x3mm N52)", "$4.85 (incl. setup)", "$12.00 – $16.00"],
+        ["25x Event Fridge Magnets", "14g + 2.5g purge ($0.33)", "$0.18 (2x 8x3mm N52)", "$1.35", "$3.75 – $5.00 ea"],
+        ["4-Pack Custom Coasters + Holder", "30g + 5g purge ($0.70)", "$0.35 (stick-on cork)", "$7.80 / 4-pack", "$22.00 – $29.00 / set"],
+        ["50x Brewery / Cafe Logo Coasters", "30g + 3g purge ($0.66)", "$0.35 (stick-on cork)", "$1.75", "$4.50 – $6.25 ea"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Keep Multi-Color Faces to the First 3–4 Layers",
+      "text": "Design magnets and coasters face-down on a textured PEI plate with only the bottom 0.6mm–0.8mm (3–4 layers) in multi-color, then switch to solid single-color backing for the rest of the thickness. That caps total swaps at 12–16 per plate instead of 60+.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3 Ways to Sell Bulk Magnets & Coasters Locally"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pitch local craft breweries, coffee roasters, and wedding planners with physical 4-pack samples—businesses love tactile logo coasters over disposable cardboard.",
+        "Use PETG for hot-coffee coasters: PLA softens under a piping-hot ceramic mug (70°C+), whereas PETG handles hot mugs without leaving ring marks.",
+        "Glue N52 neodymium magnets into recessed pockets with a drop of medium CA superglue—never rely on friction press-fits alone for fridge magnets."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum order quantity (MOQ) I should set for custom multi-color logos?",
+      "a": "Set an MOQ of 10 to 20 units for custom business logos (or charge a flat $25 logo-setup fee for smaller orders) so you always fill at least one full build plate."
+    },
+    {
+      "q": "Should I use 8x3mm or 6x2mm magnets for 3D printed fridge magnets?",
+      "a": "Two 8x3mm N52 neodymium magnets hold 4–5 sheets of paper securely on a fridge without sliding; tiny 6x2mm magnets often slide down under their own print weight."
+    },
+    {
+      "q": "How do I cut AMS flush waste even further?",
+      "a": "Lower your flushing volume multiplier to 0.65–0.75 in your slicer (except when transitioning from black to white) and enable 'Flush into infill' on thicker coaster bases."
+    }
+  ]
+}

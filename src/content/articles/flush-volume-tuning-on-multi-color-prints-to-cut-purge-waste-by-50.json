@@ -1,0 +1,93 @@
+{
+  "id": 178,
+  "slug": "flush-volume-tuning-on-multi-color-prints-to-cut-purge-waste-by-50",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "Flush Volume Tuning on Multi-Color Prints to Cut Purge Waste by 50%",
+  "metaTitle": "Flush Volume Tuning: Cut Multi-Color Purge Waste by 50%",
+  "metaDescription": "Stop throwing away $3–$5 of PLA poop per multi-color print. Learn how to tune AMS flushing volumes, use purge-to-infill, and protect your Etsy margins.",
+  "primaryKeyword": "reduce ams purge waste flushing volumes",
+  "excerpt": "Default slicer purge multipliers dump way more filament into the chute than needed. Dialing in flush volumes and batching plates slashes waste in half.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/flush-volume-tuning-on-multi-color-prints-to-cut-purge-waste-by-50.webp",
+  "imageAlt": "Multi-color 3D printed PLA figurine next to a digital scale holding a pile of purge poop scraps on a US workbench",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-silk-pla-filaments-for-high-margin-etsy-decor-prints",
+  "relatedSlugs": [
+    "best-silk-pla-filaments-for-high-margin-etsy-decor-prints",
+    "how-much-does-1-gram-of-pla-filament-cost-in-2026",
+    "adaptive-layer-height-cutting-print-time-25-without-hurting-surface-look"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Cost of Default Multi-Color Flushing"
+    },
+    {
+      "type": "p",
+      "text": "Out of the box, multi-material slicers like Bambu Studio and OrcaSlicer use a 1.00 flushing multiplier to guarantee zero color bleed—even when switching from white to black where bleed is nearly invisible. On a 4-color 120g keychain or decor piece, default settings routinely generate 140g to 220g of purge waste, doubling your material cost and adding 90 minutes of color-swap time."
+    },
+    {
+      "type": "table",
+      "caption": "Purge Waste & Cost Impact on a 10-Piece Multi-Color Plate (4 Colors, $24/kg PLA)",
+      "headers": ["Flushing Strategy", "Model Weight", "Purge + Tower Waste", "Waste Cost ($0.024/g)", "Print Time"],
+      "rows": [
+        ["Default Multiplier (1.00)", "180g", "195g", "$4.68", "9h 45m"],
+        ["Tuned Multiplier (0.60)", "180g", "117g", "$2.81", "8h 20m"],
+        ["Tuned (0.55) + Flush into Infill", "180g", "78g", "$1.87", "7h 55m"],
+        ["Tuned + Flush into Fidget Object", "180g + 65g bonus", "52g", "$1.25", "8h 05m"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pair-by-Pair Flush Matrix Rules"
+    },
+    {
+      "type": "p",
+      "text": "Instead of cranking every color pair down blindly, adjust transitions based on pigment opacity:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Light-to-Dark (e.g., White to Black or Navy): Cut flush volume to 120–160 mm3. Dark pigment dominates immediately, so heavy purging is pure waste.",
+        "Dark-to-Light (e.g., Black or Red to White/Yellow): Keep flush volume higher at 380–500 mm3 to prevent gray or pink tinting.",
+        "Similar Hues (e.g., Blue to Teal or Gold to Orange): Drop to 180–240 mm3 for clean transitions without visible banding.",
+        "Silk PLA Transitions: Silk polymers cling slightly longer in the melt zone; test a small 4-layer swatch before dropping below 0.65 multiplier."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3 Ways to Turn Purge Waste Into Sellable Inventory"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Fill the entire build plate: 10 copies of a multi-color model produce the exact same purge waste as 1 copy, dropping waste per unit by 90%.",
+        "Enable Flush into Objects' Infill: Route transition filament into internal gyroid infill on opaque dark parts (avoid this on white or translucent shells).",
+        "Add a Flush Object to the plate: Place a functional shop bin, coaster, or mystery-color fidget toy on the corner and check 'Flush into this object' in the object tab."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Retraction Before Cut Saves Another 15%–25%",
+      "text": "Enabling long retraction when cutting filament pulls molten plastic back out of the nozzle tip before the cutter fires, reducing the residual slug that has to be flushed on the next color.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How low can I set the flushing volume multiplier safely?",
+      "a": "Most US print farms run 0.55 to 0.65 for standard opaque PLA colors. Dropping below 0.45 often causes muddy streaks when transitioning from black or red into white or yellow."
+    },
+    {
+      "q": "Should I include purge waste in my customer quote?",
+      "a": "Yes. Always sum model weight, prime tower weight, and flushed filament weight from the slicer preview before multiplying by your per-gram filament rate."
+    },
+    {
+      "q": "Does batching multiple copies really reduce purge waste per unit?",
+      "a": "Yes. Purge happens once per color change per layer regardless of how many parts are on the bed, so printing 8 parts instead of 1 cuts purge cost per part by 87.5%."
+    }
+  ]
+}

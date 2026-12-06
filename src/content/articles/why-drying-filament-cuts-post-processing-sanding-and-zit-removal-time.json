@@ -1,0 +1,85 @@
+{
+  "id": 237,
+  "slug": "why-drying-filament-cuts-post-processing-sanding-and-zit-removal-time",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Why Drying Filament Cuts Post-Processing Sanding and Zit Removal Time",
+  "metaTitle": "How Drying Filament Cuts Sanding & Zit Removal Labor (2026)",
+  "metaDescription": "See how 6 cents of electricity in a filament dryer saves 15–25 minutes of post-processing labor per paid print by eliminating steam blobs and stringing.",
+  "primaryKeyword": "drying filament reduces post processing",
+  "excerpt": "Removing steam zits and stringing by hand eats $8–$15 of shop labor per order. Pre-drying filament costs pennies and delivers clean-off-the-plate parts.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-drying-filament-cuts-post-processing-sanding-and-zit-removal-time.webp",
+  "imageAlt": "Comparison of two 3D-printed PETG parts on a workbench—one rough and stringy from wet filament beside sandpaper, the other smooth from a dry spool",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "sunlu-s2-vs-fixdry-nt1-which-filament-dryer-pays-off-faster",
+  "relatedSlugs": [
+    "sunlu-s2-vs-fixdry-nt1-which-filament-dryer-pays-off-faster",
+    "how-wet-filament-ruins-margins-stringing-blobs-and-brittle-snap",
+    "how-drying-tpu-eliminates-popping-bubbles-and-weak-layer-adhesion"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Labor Is Your Most Expensive 3D Printing Input"
+    },
+    {
+      "type": "p",
+      "text": "In a commercial US print shop or Etsy side hustle, filament is cheap ($0.02/g) and electricity is tiny ($0.03/hour), but your hands are expensive ($25–$35/hour). When a damp PETG or PLA+ spool leaves tiny steam blisters, micro-zits, and cobweb stringing across 10 batch parts, someone has to hit every part with a heat gun, flush cutters, deburring blade, and 220-grit sandpaper before shipping."
+    },
+    {
+      "type": "table",
+      "caption": "Post-Processing Labor Comparison: Wet vs. Pre-Dried PETG (Batch of 10 Brackets)",
+      "headers": ["Workflow Stage", "Unconditioned Wet Spool", "Pre-Dried Spool (65°C, 5 hrs)"],
+      "rows": [
+        ["Drying Electricity ($0.16/kWh)", "$0.00", "$0.07"],
+        ["Stringing & Heat-Gun Cleanup", "8 minutes", "1 minute"],
+        ["Flush-Cut & Sanding Steam Zits", "18 minutes", "2 minutes (brim only)"],
+        ["Total Labor Cost (@ $28/hr)", "$12.13", "$1.40"],
+        ["Net Margin Saved Per Batch", "—", "+$10.66 saved"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Steam Zits Are Worse Than Normal Z-Seams"
+    },
+    {
+      "type": "p",
+      "text": "A slicer Z-seam sits in one predictable vertical line that you can hide on a back corner. Moisture bubbles pop randomly across visible front faces and inside tight screw bosses. Sanding a convex PETG zit often scuffs the surrounding glossy finish, forcing you to either flame-polish the whole surface or reprint the order."
+    },
+    {
+      "type": "callout",
+      "title": "The 7-Cent Margin Rule",
+      "text": "Spending $0.07 on a 5-hour dryer cycle saves roughly $10.66 in cleanup labor on a single 10-part batch—a 150x return on electricity cost.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3 Signs Your Cleanup Time Is a Moisture Problem"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Fuzzy or matte-looking vertical walls on normally glossy PETG or silk PLA.",
+        "Tiny pinhead craters or raised pimples scattered randomly away from the Z-seam.",
+        "Fine spiderweb wisps that persist even after tuning retraction distance and speed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can retraction tuning fix wet-filament stringing?",
+      "a": "No. Retraction only manages nozzle pressure; it cannot stop expanding steam inside the melt zone from oozing filament out of the tip during travel moves."
+    },
+    {
+      "q": "How much faster is post-processing with dry TPU?",
+      "a": "Dry TPU 95A prints almost completely free of whiskers, cutting cleanup from 10+ minutes of careful trimming with curved scissors down to 30 seconds."
+    },
+    {
+      "q": "Does drying silk PLA improve surface shine?",
+      "a": "Yes. Removing moisture prevents micro-foaming in the outer perimeter, restoring uniform metallic sheen without dull, chalky bands."
+    }
+  ]
+}

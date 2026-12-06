@@ -1,0 +1,105 @@
+{
+  "id": 157,
+  "slug": "2kg-and-5kg-bulk-spools-vs-1kg-spools-true-savings-after-shipping",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "2kg and 5kg Bulk Spools vs 1kg Spools: True Savings After Shipping",
+  "metaTitle": "2kg and 5kg Bulk Spools vs 1kg Spools: True Savings After Shipping",
+  "metaDescription": "Compare landed cost per kg of 2kg and 5kg bulk filament spools vs. 1kg Prime multi-packs after US freight, external spool rollers, and moisture risk.",
+  "primaryKeyword": "2kg 5kg spools vs 1kg savings",
+  "excerpt": "A 5kg spool looks cheap until you add $14 freight, heavy-duty bearing rollers, and moisture exposure. Here is the true US landed cost math.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/2kg-and-5kg-bulk-spools-vs-1kg-spools-true-savings-after-shipping.webp",
+  "imageAlt": "Large 5kg black PLA master spool mounted on an external ball-bearing roller beside standard 1kg filament boxes on a US print farm shelf",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-2kg-and-5kg-master-filament-spools-for-continuous-overnight-runs",
+  "relatedSlugs": [
+    "best-2kg-and-5kg-master-filament-spools-for-continuous-overnight-runs",
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "why-recyclable-refill-masterspools-rarely-save-money-unless-bought-in-bulk"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Sticker Price vs. Landed Cost Per Kilogram"
+    },
+    {
+      "type": "p",
+      "text": "When US print farms scale up, jumping from 1kg spools to 2kg, 3kg, or 5kg master spools seems like an obvious way to slash material costs and avoid mid-print spool swaps. Yet many direct-from-factory 5kg spools exclude free shipping, adding $10 to $18 in UPS Ground freight—which can erase the bulk discount compared to a $14/kg Amazon Prime 4-pack."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Landed Cost Comparison: 1kg Multi-Pack vs. 2kg vs. 5kg Spools",
+      "headers": ["Pack Format", "Sticker Price", "Est. US Shipping", "Landed Cost / kg", "Cost / Gram", "Spool Swaps per 10kg"],
+      "rows": [
+        ["1kg Single Spool (Prime)", "$19.99", "$0.00", "$19.99/kg", "$0.0200/g", "10 swaps"],
+        ["4x 1kg Bulk Pack (Prime)", "$56.00", "$0.00", "$14.00/kg", "$0.0140/g", "10 swaps"],
+        ["2kg Spool (Direct / Prime)", "$31.00", "$0.00–$5.00", "$15.50–$18.00/kg", "$0.0155–$0.0180/g", "5 swaps"],
+        ["5kg Master Spool (Direct)", "$65.00", "$14.00", "$15.80/kg", "$0.0158/g", "2 swaps"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where 5kg Spools Actually Win: Unattended Overnight Runs"
+    },
+    {
+      "type": "p",
+      "text": "Even when a 5kg spool lands at $15.80/kg instead of $14.00/kg, it pays for itself in labor and reliability on large parts. If you print 850g architectural bases or 1.4kg cosplay helmets, a 1kg spool forces constant monitoring and leaves awkward 120g tails. A 5kg spool eliminates mid-job runouts and cuts operator reload touches by 80%."
+    },
+    {
+      "type": "h3",
+      "text": "Hidden Hardware & Storage Costs to Factor In"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Heavy-duty ball-bearing roller: Standard stock spool holders drag or snap under an 11-pound (5kg) spool; budget $18–$30 for a steel-bearing stand.",
+        "Extruder pull force: Direct-drive extruders must overcome higher rotational inertia, so use low-friction 608ZZ bearings and a clean PTFE reverse-bowden guide.",
+        "Oversized dry storage: A 5kg spool (often 300mm diameter) will not fit in standard 4L cereal boxes or compact 1kg dryers; you need a 20-quart gasketed tote with rechargeable desiccant."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "The 14-Day Moisture Rule for 5kg Spools",
+      "text": "Never buy a 5kg spool in a color you only print occasionally. If a 5kg PETG spool sits open on a rack for two months in humid summer air, drying a 11-pound reel requires a large oven or industrial dehydrator—otherwise you risk 3kg of stringy scrap.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "When to Choose Each Size"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Buy 1kg 4-packs for multi-color or slow-moving SKUs",
+          "text": "Lower landed cost ($14/kg), zero extra roller hardware, and easy sealing in 1-gallon Mylar bags or 4L dry boxes."
+        },
+        {
+          "name": "Buy 2kg–3kg spools for steady single-color brackets",
+          "text": "Sweet spot for most home print farms: fits many larger dry boxes and runs two full days without swaps."
+        },
+        {
+          "name": "Buy 5kg spools only for high-burn black/white/gray runs",
+          "text": "Reserve 5kg reels for colors you consume within 10–14 days on continuous overnight or weekend production."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a standard 1kg filament dryer hold a 2kg or 5kg spool?",
+      "a": "Most single-spool dryers only fit 1kg reels (200mm diameter). Some 2-spool or 4-spool dryers accept 2kg spools if the center divider is removed, while 5kg spools require a food dehydrator conversion or heated dry cabinet."
+    },
+    {
+      "q": "Do 5kg spools cause under-extrusion from spool weight?",
+      "a": "Only on friction-fit plastic pegs. Mounting the spool on 608 ball bearings drops pull resistance below a standard 1kg spool on a bare peg."
+    },
+    {
+      "q": "Are 5kg cardboard spools safe?",
+      "a": "Large 5kg cardboard flanges can bend in transit or shed dust under 11 pounds of weight. Prefer sturdy molded plastic or reinforced spools for 5kg sizes."
+    }
+  ]
+}

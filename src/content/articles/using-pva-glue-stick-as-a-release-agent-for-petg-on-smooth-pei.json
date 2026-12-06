@@ -1,0 +1,96 @@
+{
+  "id": 281,
+  "slug": "using-pva-glue-stick-as-a-release-agent-for-petg-on-smooth-pei",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "Using PVA Glue Stick as a Release Agent for PETG on Smooth PEI",
+  "metaTitle": "PVA Glue Stick as a PETG Release Agent on Smooth PEI (Save Your Bed)",
+  "metaDescription": "PETG can weld permanently to bare smooth PEI and rip chunks out of your $35 build plate. Learn how a thin PVA glue stick layer prevents damage.",
+  "primaryKeyword": "pva glue stick release agent petg",
+  "excerpt": "With PETG on smooth PEI, glue stick isn't for extra stick—it's a $0.03 sacrificial release barrier that saves $35–$50 build plates.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/using-pva-glue-stick-as-a-release-agent-for-petg-on-smooth-pei.webp",
+  "imageAlt": "US maker applying a thin layer of purple PVA glue stick onto a smooth PEI spring steel plate before printing PETG brackets",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-bed-adhesives-and-glue-sticks-for-petg-and-nylon-release",
+  "relatedSlugs": [
+    "best-bed-adhesives-and-glue-sticks-for-petg-and-nylon-release",
+    "how-textured-pei-plates-eliminate-first-layer-failures-on-batch-runs",
+    "how-to-clean-oil-off-pei-build-plates-with-dish-soap-vs-isopropyl-alcohol"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why PETG Bonds Too Well to Bare Smooth PEI"
+    },
+    {
+      "type": "p",
+      "text": "Smooth PEI sheets give bottom surfaces a sleek, glass-like finish that customers love on enclosures and brackets. While PLA pops off smooth PEI cleanly once cooled, PETG shares similar surface chemistry with PEI at 75C–85C bed temperatures. Printing PETG directly onto clean smooth PEI often fuses the first layer to the polymer film, tearing bubbles or chunks out of your plate when you flex it."
+    },
+    {
+      "type": "p",
+      "text": "A single swipe of washable PVA glue stick creates a microscopic water-soluble barrier between the molten PETG and the PEI sheet. You still get rock-solid adhesion during the print, but the part releases cleanly afterward."
+    },
+    {
+      "type": "table",
+      "caption": "Cost of Skipping a Release Agent vs Using PVA Glue Stick (US Workshop Math)",
+      "headers": ["Approach", "Cost Per Print", "Risk of Torn PEI Sheet", "Bottom Surface Finish"],
+      "rows": [
+        ["Bare Smooth PEI + PETG", "$0.00", "High (destroys $35 plate in 1–5 prints)", "Mirror smooth (if intact)"],
+        ["Smooth PEI + Thin PVA Glue Stick", "$0.02–$0.03", "Near zero", "Clean satin-matte"],
+        ["Textured PEI (No Glue)", "$0.00", "Very low", "Pebbled texture"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Apply PVA Glue Without Leaving Streaks on Paid Parts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Clean the cold plate with warm water and dish soap",
+          "text": "Remove old residue and hand oils, then dry completely with a lint-free microfiber cloth."
+        },
+        {
+          "name": "Apply one thin, even pass of PVA glue stick",
+          "text": "Do not cake it on. Thick ridges transfer directly onto the bottom of your customer's print."
+        },
+        {
+          "name": "Mist lightly with water and wipe flat (optional pro trick)",
+          "text": "A damp paper towel spreads the PVA into a uniform, invisible film that leaves zero streaks on the part's bottom face."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Wait for the Plate to Cool Below 40C",
+      "text": "Even with PVA glue, never yank hot PETG off a 75C smooth PEI sheet. Let the spring steel plate cool on a metal bench for 5 minutes; most parts will self-release with a gentle flex.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "When to Switch to Textured PEI Instead"
+    },
+    {
+      "type": "p",
+      "text": "If you print 20+ PETG brackets a week, washing glue stick off smooth PEI every few runs adds 3–5 minutes of labor per batch. Keep smooth PEI + PVA for jobs that explicitly require a smooth bottom face, and run textured PEI dry for everyday functional PETG production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does purple disappearing glue stick work as well as clear PVA?",
+      "a": "Yes. Both use the same washable PVA base; the purple dye simply helps you see missed spots on the build plate before it turns clear as it dries."
+    },
+    {
+      "q": "Can I wash PVA glue off the bottom of a finished PETG print?",
+      "a": "Yes. Rinse the bottom face under lukewarm tap water for 10 seconds and wipe with a soft cloth—PVA dissolves completely without affecting PETG."
+    },
+    {
+      "q": "How many prints can I run before reapplying glue stick?",
+      "a": "Usually 3 to 5 prints in the same spot, as long as you dab a tiny bit of fresh glue where the previous part lifted the film."
+    }
+  ]
+}

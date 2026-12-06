@@ -1,0 +1,84 @@
+{
+  "id": 193,
+  "slug": "what-failure-rate-percentage-should-you-add-to-custom-print-quotes",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "What Failure Rate Percentage Should You Add to Custom Print Quotes?",
+  "metaTitle": "3D Printing Failure Rate Buffer: What % to Add to Quotes?",
+  "metaDescription": "Even dialed-in print farms experience 3%–10% scrap. Learn which failure buffer percentage to apply by material, print duration, and order size.",
+  "primaryKeyword": "3d printing failure rate buffer percentage",
+  "excerpt": "Quoting at 0% failure risk means one warped 12-hour print wipes out the profit from five good orders. Here is how to tier your scrap buffer fairly.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/what-failure-rate-percentage-should-you-add-to-custom-print-quotes.webp",
+  "imageAlt": "Failed spaghetti 3D print next to a clean finished part and a cost-quoting notepad on a US workshop desk",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-ups-battery-backups-for-preventing-power-outage-print-failures",
+  "relatedSlugs": [
+    "best-ups-battery-backups-for-preventing-power-outage-print-failures",
+    "how-one-power-flicker-can-ruin-an-80-job-without-a-ups-backup",
+    "how-to-calculate-3d-printer-depreciation-over-a-3000-hour-lifespan"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Zero-Defect Quoting Destroys Print Shop Margins"
+    },
+    {
+      "type": "p",
+      "text": "Every 3D printer eventually suffers a corner lift, power blink, nozzle clog, or cosmetic layer shift. If your shop averages a 5% scrap rate across the year and you quote at 0% failure, you absorb 100% of those wasted grams, machine hours, and missed shipping deadlines out of your net profit."
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Failure Buffer Percentages by Job Risk Profile",
+      "headers": ["Job Profile", "Typical Real Scrap Rate", "Recommended Quote Buffer", "Primary Failure Drivers"],
+      "rows": [
+        ["Repeatable PLA Catalog (<4 hrs)", "2%–4%", "+5%", "Minor adhesion slips, spool tails"],
+        ["Standard PETG Functional Parts", "5%–7%", "+8%", "Stringing blobs, occasional warping"],
+        ["Overnight / 16h+ Large Prints", "8%–12%", "+12%", "Power flickers, late-stage knocks"],
+        ["ABS / ASA / Nylon Engineering", "10%–18%", "+15% to +20%", "Warping, layer split, tolerance rejects"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Apply the Buffer to Your Cost Formula"
+    },
+    {
+      "type": "p",
+      "text": "Apply the failure percentage to your total production cost (filament + machine time + electricity + prep labor), not just the raw plastic. If a custom PETG bracket costs $8.00 in filament and machine time to produce, an 8% failure buffer adds $0.64 to the baseline cost ($8.64) before your profit markup."
+    },
+    {
+      "type": "callout",
+      "title": "Lower Your Buffer Over Time With Hardware Safeguards",
+      "text": "Adding a UPS battery backup, drying PETG/Nylon before every run, and keeping spare textured PEI plates clean can cut shop-wide failure rates from 9% down to ~3%—turning that saved buffer straight into extra profit.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Tracking Your Actual Monthly Scrap Rate"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Keep a dedicated 'Scrap Bin' next to your printers and weigh every failed print at the end of the month.",
+        "Divide total scrap grams by total filament grams purchased that month.",
+        "Adjust your calculator's failure % quarterly so your quotes reflect real shop data rather than guesses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I list a 'failure fee' as a separate line item on customer invoices?",
+      "a": "No. Bake the failure buffer into your unit production rate—customers expect to pay for good delivered parts, not see internal scrap math."
+    },
+    {
+      "q": "What is a healthy failure rate for a commercial print farm?",
+      "a": "Well-maintained US print farms typically run between 2% and 5% failure rate on proven PLA/PETG catalog parts, and 8%–12% on one-off custom client geometries."
+    },
+    {
+      "q": "Why do long 20-hour prints need a higher failure buffer?",
+      "a": "A failure at hour 18 wastes 18 hours of capacity and most of a spool, whereas a failure on a 1-hour print only costs a few cents and 30 minutes."
+    }
+  ]
+}

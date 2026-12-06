@@ -1,0 +1,154 @@
+{
+  "id": 30,
+  "slug": "best-filament-sample-packs-for-client-color-matching",
+  "cluster": "pla-and-petg-filaments",
+  "type": "transactional",
+  "title": "Best Filament Sample Packs for Client Color Matching",
+  "metaTitle": "Best Filament Sample Packs for Client Color Matching (2026)",
+  "metaDescription": "Find the best 3D filament sample packs and 250g mini-spool bundles for client color matching, B2B prototypes, and custom Etsy swatch boards.",
+  "primaryKeyword": "best 3d filament sample pack",
+  "excerpt": "Stop buying $22 full-kilogram spools for a single 40g accent color—build a pro client swatch library for a fraction of the cost.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/best-filament-sample-packs-for-client-color-matching.webp",
+  "imageAlt": "Fan of 3D printed color swatches arranged next to mini filament coils on a desk",
+  "amazonFocus": "Multi-color 200g/250g PLA sample bundles",
+  "targetTransactionalSlug": "best-filament-sample-packs-for-client-color-matching",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "best-white-pla-filaments-for-lithophanes-and-custom-signage",
+    "best-silk-pla-filaments-for-high-margin-etsy-decor-prints"
+  ],
+  "transactionalPicks": [
+    {
+      "name": "OVERTURE PLA Multi-Color Mini Spool / Sample Bundles",
+      "badge": "Best Swatch-to-Bulk Match",
+      "bestFor": "Matching client brand colors that you can later reorder in 1kg bulk",
+      "priceTier": "$$ (~$24–$32 per pack)",
+      "specs": "1.75mm ±0.03mm · 250g mini spools · Consistent pigment codes",
+      "pros": [
+        "Mini spools fit standard spool holders without tangling like loose coils",
+        "Exact same pigment formulas as OVERTURE 1kg full spools",
+        "250g is enough for multiple prototypes plus a physical swatch tile"
+      ],
+      "cons": [
+        "Higher cost per gram (~$0.032/g) than 1kg 4-packs",
+        "Fewer neon/specialty silk shades in standard mini packs"
+      ],
+      "costImpactNote": "Testing 4 colors via a 4x250g bundle costs ~$28 instead of $80+ for four full 1kg spools that sit half-used.",
+      "amazonKey": "OVERTURE_PLA"
+    },
+    {
+      "name": "Polymaker PolyTerra Matte PLA Multi-Packs",
+      "badge": "Best Designer Palette",
+      "bestFor": "Interior designers, packaging mockups, and muted pastel Etsy lines",
+      "priceTier": "$$ (~$25–$35)",
+      "specs": "1.75mm ±0.03mm · Matte bio-PLA · Curated earth & pastel tones",
+      "pros": [
+        "Curated architectural and earth-tone shades clients love",
+        "Consistent matte sheen across every color in the family",
+        "Easy to photograph for Etsy color-option dropdowns"
+      ],
+      "cons": [
+        "Matte colors look darker when wet or clear-coated",
+        "Higher per-gram price in small-spool formats"
+      ],
+      "costImpactNote": "One $28 multi-pack lets you photograph 4–8 real printed swatches for your store listing without tying up $150 in inventory.",
+      "amazonKey": "POLYMAKER_POLYTERRA_PLA"
+    },
+    {
+      "name": "eSUN PLA+ 1.75mm Core Color Spools",
+      "badge": "Best Functional Swatch Baseline",
+      "bestFor": "B2B clients ordering mechanical enclosures and branded giveaways",
+      "priceTier": "$$ (~$19–$23/kg)",
+      "specs": "1.75mm ±0.03mm · High-toughness PLA+ · Wide US stock",
+      "pros": [
+        "Guaranteed US warehouse restock when a client approves a 50-unit order",
+        "Predictable dimensional shrinkage across colors",
+        "Great for multi-color logo inlays and keychains"
+      ],
+      "cons": [
+        "Mostly sold in 1kg spools rather than tiny 50g coils",
+        "Slight gloss difference between dark and bright pigments"
+      ],
+      "costImpactNote": "Never quote a custom 500-piece B2B run from a sample pack brand that doesn't sell 1kg–5kg bulk refills.",
+      "amazonKey": "ESUN_PLA_PLUS"
+    },
+    {
+      "name": "Digital Precision Gram Scale (0.1g, 5kg)",
+      "badge": "Essential Sample Inventory Tool",
+      "bestFor": "Weighing remaining mini-spool grams before starting multi-color jobs",
+      "priceTier": "$ (~$13–$20)",
+      "specs": "0.1g resolution · 5kg capacity · Tare function",
+      "pros": [
+        "Prevents running out of a 250g sample spool at 92% completion",
+        "Tracks exact gram cost for small custom accent prints",
+        "Also weighs finished packages for USPS shipping labels"
+      ],
+      "cons": [
+        "Requires logging empty mini-spool tare weights once",
+        "Needs flat workbench surface for 0.1g accuracy"
+      ],
+      "costImpactNote": "Catching a short spool before hitting Print saves $5–$15 in wasted partial prints and lost machine hours.",
+      "amazonKey": "DIGITAL_GRAM_SCALE"
+    }
+  ],
+  "buyersGuidePoints": [
+    "Avoid loose unspooled 50g filament coils unless you have a dedicated respooler—they tangle easily and ruin unattended prints.",
+    "Only sample colors from brands that sell identical 1kg or 4-pack bulk refills so you can scale up smoothly after client sign-off.",
+    "Print standardized 2mm-thick swatch cards with 0.4mm, 0.8mm, and 1.2mm step-thickness windows so clients see both color and translucency."
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Sample Packs Protect Cash Flow for Custom Print Shops"
+    },
+    {
+      "type": "p",
+      "text": "One of the fastest ways new print shops trap their working capital is buying a full $22 kilogram spool every time a customer asks for \"sage green\" or \"burnt orange.\" If that job only uses 65 grams, you are left with $20 of dead inventory sitting on a shelf for a year. 250g mini-spool sample packs let you offer 12+ curated colors while keeping total shelf investment under $100."
+    },
+    {
+      "type": "table",
+      "caption": "Inventory Capital Comparison: 8 Specialty Accent Colors",
+      "headers": ["Purchasing Strategy", "Total Filament Bought", "Upfront Cash Tied Up", "Effective Cost / Gram", "Tangle Risk"],
+      "rows": [
+        ["8x Full 1kg Spools", "8,000g", "$168.00", "$0.021/g", "Low"],
+        ["2x 4-Pack (250g Mini Spools)", "2,000g", "$58.00", "$0.029/g", "Low"],
+        ["Loose 50g Coils (10-Pack)", "500g", "$22.00", "$0.044/g", "High"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Build a Client-Ready Swatch Ring"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Print a 35mm x 60mm swatch card with embossed brand name, material type (PLA/PETG), and nozzle temp.",
+        "Include a thin 0.4mm–1.2mm stepped window so clients can judge opacity for backlit signage or lithophanes.",
+        "Store the physical swatch ring near your shipping desk and mail a duplicate set to repeat corporate accounts."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Pricing Rule for Custom Color Requests",
+      "text": "If a client demands an off-menu color you must order specially, pass 100% of the full spool cost into their first-order setup fee—or offer a curated swatch pack color with zero surcharge.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are 3D printing pen filament refills good for printer sample packs?",
+      "a": "Usually no. Many 3D pen refills are loose coils with looser diameter tolerances (±0.05mm or worse) that tangle and cause under-extrusion on desktop printers."
+    },
+    {
+      "q": "How many swatch tiles can I print from a 250g mini spool?",
+      "a": "A standard 8g swatch card uses almost negligible filament—you can print a swatch plus 8–10 medium prototypes from a single 250g mini spool."
+    },
+    {
+      "q": "Do colors match perfectly between sample spools and 1kg spools?",
+      "a": "Within the same brand and product line (like OVERTURE PLA or PolyTerra), colors match closely, though slight dye-lot shifts can still occur between production runs."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": 180,
+  "slug": "how-to-price-tpu-flexible-parts-vs-rigid-plapetg-orders",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How to Price TPU Flexible Parts vs Rigid PLA/PETG Orders",
+  "metaTitle": "How to Price TPU Flexible 3D Prints vs PLA & PETG Orders",
+  "metaDescription": "TPU costs more per spool, prints 2x–3x slower, and takes longer to clean up than PLA. Use this US pricing formula so flexible orders stay profitable.",
+  "primaryKeyword": "tpu flexible filament pricing vs pla",
+  "excerpt": "Quoting 95A TPU at your standard PLA rate is a fast way to lose money. Account for 45 mm/s speed caps, spool drying, and string cleanup.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-tpu-flexible-parts-vs-rigid-plapetg-orders.webp",
+  "imageAlt": "Black 95A TPU flexible protective bumper beside a rigid PLA bracket and a digital caliper on a US workshop bench",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-tough-pla-brands-for-snap-fit-enclosures-and-clips",
+  "relatedSlugs": [
+    "best-tough-pla-brands-for-snap-fit-enclosures-and-clips",
+    "pla-vs-petg-cost-per-part-material-speed-and-failure-comparison",
+    "how-much-does-1-gram-of-pla-filament-cost-in-2026"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why TPU Cannot Be Priced Like PLA or PETG"
+    },
+    {
+      "type": "p",
+      "text": "At first glance, a $28–$35/kg spool of 95A TPU only looks ~40% more expensive per gram than $20/kg PLA. But raw material is the smallest difference. TPU is limited by volumetric flow (typically 3–6 mm3/s instead of 18–25 mm3/s for PLA), requires active filament drying before printing, and produces fine wisps that demand manual heat-gun or flush-cutter cleanup."
+    },
+    {
+      "type": "table",
+      "caption": "US Workshop Cost Breakdown: 80g Protective Bumper in PLA+ vs. PETG vs. 95A TPU",
+      "headers": ["Cost Component", "Tough PLA+ ($22/kg)", "PETG ($22/kg)", "95A TPU ($32/kg)"],
+      "rows": [
+        ["Filament (80g + 8% waste)", "$1.90", "$1.90", "$2.76"],
+        ["Print Time", "1h 15m", "1h 40m", "3h 30m"],
+        ["Machine Time ($2.00/hr)", "$2.50", "$3.33", "$7.00"],
+        ["Drying + Post-Processing Labor", "$0.75", "$1.25", "$3.50"],
+        ["Failure Risk Buffer", "4% ($0.21)", "6% ($0.39)", "10% ($1.33)"],
+        ["True Production Cost", "$5.36", "$6.87", "$14.59"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 3 Cost Multipliers to Build Into TPU Quotes"
+    },
+    {
+      "type": "h3",
+      "text": "1. Slower Volumetric Flow & Machine Opportunity Cost"
+    },
+    {
+      "type": "p",
+      "text": "While your printer crawls at 35–55 mm/s on a TPU job, it cannot run high-turnover PLA or PETG batches. Always price TPU using your full hourly machine rate—never a flat per-gram fee—so a 3.5-hour flexible print earns the same hourly shop profit as 3.5 hours of rigid production."
+    },
+    {
+      "type": "h3",
+      "text": "2. Mandatory Drying & PTFE Feed Friction"
+    },
+    {
+      "type": "p",
+      "text": "95A and softer 85A TPU absorb moisture rapidly and cannot run through long, high-friction AMS tubes reliably. Factor in 4–6 hours of filament dryer electricity (~$0.05) plus 5–10 minutes of direct-spool loading and unloading."
+    },
+    {
+      "type": "h3",
+      "text": "3. Support Removal Difficulty"
+    },
+    {
+      "type": "p",
+      "text": "TPU supports weld tightly to overhangs because flexible layers stretch instead of snapping cleanly. If a client's CAD file requires extensive supports under TPU, add 15–20 minutes of flush-cutter and heat-gun labor—or quote a slight geometry revision to eliminate overhangs."
+    },
+    {
+      "type": "callout",
+      "title": "Simple TPU Quote Rule of Thumb",
+      "text": "If you do not have time to run a full slicer breakdown, a 2.2x to 2.5x multiplier over your equivalent PLA part price usually covers TPU's slower print speed, higher spool price, and extra cleanup.",
+      "tone": "tip"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Set volumetric flow limits to 3.5–5.5 mm3/s in your slicer before estimating print hours.",
+        "Always dry 95A TPU at 55C for 4–6 hours before starting a paid batch.",
+        "Add 5–10 minutes of manual string and brim cleanup labor per unit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does TPU print so much slower than PLA?",
+      "a": "Flexible filament compresses like a spring inside the extruder gear path if pushed too fast, causing buckling or under-extrusion. Most direct-drive printers cap 95A TPU at 3–6 mm3/s volumetric flow."
+    },
+    {
+      "q": "Should I charge even more for 85A or 82A ultra-soft TPU?",
+      "a": "Yes. Softer shore hardnesses (85A and below) print even slower (20–30 mm/s), jam more often, and require looser extruder tension—add an extra 25%–40% labor and failure buffer over 95A."
+    },
+    {
+      "q": "Can I use a 0.6mm nozzle to speed up TPU prints?",
+      "a": "Yes, a 0.6mm nozzle reduces backpressure and lets you push wider lines at lower linear speeds, often cutting TPU print time by 20%–30% while improving layer bonding."
+    }
+  ]
+}

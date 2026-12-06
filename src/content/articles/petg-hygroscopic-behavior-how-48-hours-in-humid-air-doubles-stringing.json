@@ -1,0 +1,98 @@
+{
+  "id": 181,
+  "slug": "petg-hygroscopic-behavior-how-48-hours-in-humid-air-doubles-stringing",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "PETG Hygroscopic Behavior: How 48 Hours in Humid Air Doubles Stringing",
+  "metaTitle": "PETG Moisture & Stringing: Why 48 Hours in Humid Air Costs You",
+  "metaDescription": "Open PETG spools absorb moisture fast in humid US workshops, doubling stringing and cleanup labor. See the dry-vs-wet cost math and drying workflow.",
+  "primaryKeyword": "petg moisture absorption stringing",
+  "excerpt": "Leaving a PETG spool out over a humid weekend turns clean brackets into hairy messes. Here is how moisture drives up labor and scrap—and the $0.06 fix.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/petg-hygroscopic-behavior-how-48-hours-in-humid-air-doubles-stringing.webp",
+  "imageAlt": "Comparison of two 3D printed PETG brackets showing clean walls from a dry spool versus heavy stringing from a humid spool",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-bulk-petg-multi-packs-for-lowering-production-cost",
+  "relatedSlugs": [
+    "best-bulk-petg-multi-packs-for-lowering-production-cost",
+    "petg-stringing-causes-and-how-cleanup-time-eats-into-profit",
+    "best-petg-filaments-for-functional-custom-brackets-and-mounts"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Happens Inside Wet PETG at 240C"
+    },
+    {
+      "type": "p",
+      "text": "PETG is moderately hygroscopic—far thirstier than standard PLA. In a 55%–65% relative humidity US garage or basement, an unsealed spool absorbs enough water within 48 hours to change its melt behavior. Inside a 240C nozzle, trapped water flashes into steam, expanding the molten polymer and forcing micro-oozing across travel moves."
+    },
+    {
+      "type": "table",
+      "caption": "Dry PETG vs. 48-Hour Humid-Exposed PETG (Batch of 12 Functional Mounts)",
+      "headers": ["Metric", "Freshly Dried PETG (<20% RH)", "48h Open-Air PETG (60% RH)", "Cost Impact (12-Part Batch)"],
+      "rows": [
+        ["Stringing & Blobs", "Minimal wisps", "Heavy cobwebs & zits", "Visible surface defects"],
+        ["Cleanup Labor / Part", "30 seconds", "4.5 minutes", "+48 min labor ($16.00 at $20/hr)"],
+        ["Rejected / Scrap Parts", "0 of 12", "2 of 12 (weak Z-bonds)", "+$3.80 material + 3h reprint"],
+        ["Drying Electricity (6h @ 65C)", "$0.06 (0.36 kWh)", "$0.00", "Saves ~$19.74 net per batch"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Signs Your PETG Needs Drying Before a Paid Run"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Audible popping or crackling sounds coming from the nozzle during purge lines.",
+        "Matte, rough, or bubbly outer perimeters on filament that normally prints glossy.",
+        "Sudden appearance of thick hair-like strings across short 10mm–20mm travel gaps.",
+        "Brittle layer delamination when flexing a test bracket."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Workshop Drying & Storage SOP for PETG"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dry at 65C for 4–6 hours",
+          "text": "Use a dedicated filament dryer with active airflow; avoid exceeding 70C or the PETG can soften and fuse on the spool."
+        },
+        {
+          "name": "Print directly from a dry box or sealed AMS",
+          "text": "Keep silica gel desiccant packs inside your enclosure or feeder so a 14-hour overnight print does not re-absorb moisture mid-job."
+        },
+        {
+          "name": "Vacuum-seal or bin-store immediately after",
+          "text": "Return unused spools to airtight 4-liter cereal containers or gasketed totes with fresh orange-indicating silica beads."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Brand-New Spools Are Not Always Dry",
+      "text": "Factories cool extruded filament in water baths before vacuum-sealing. Always dry a fresh PETG spool for 4 hours before starting a high-value commercial batch.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I fix wet PETG stringing by raising retraction distance?",
+      "a": "No. Retraction tuning cannot stop steam bubbles from expanding inside the nozzle. Drying the spool at 65C is the only reliable fix."
+    },
+    {
+      "q": "How much electricity does drying one PETG spool cost in the US?",
+      "a": "A typical single-spool dryer draws 45W–65W average once up to 65C. Running it for 6 hours uses ~0.35 kWh, which costs roughly $0.05–$0.07 at US residential rates."
+    },
+    {
+      "q": "How long can PETG sit out in a climate-controlled room?",
+      "a": "At 35%–40% indoor AC humidity, PETG stays crisp for 5–7 days. In a 60%+ humid garage or summer workshop, stringing often starts within 24–48 hours."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": 199,
+  "slug": "how-cold-garage-temps-spike-heated-bed-power-draw-in-winter",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How Cold Garage Temps Spike Heated Bed Power Draw in Winter",
+  "metaTitle": "Cold Garage 3D Printing: How Winter Temps Spike Power Draw",
+  "metaDescription": "Printing in a 45F winter US garage can double your heated bed power draw and cause warping. See the kWh math and how an enclosure fixes it.",
+  "primaryKeyword": "cold garage 3d printer electricity cost",
+  "excerpt": "Dropping garage ambient temps from 70F to 45F forces your heated bed to work 45%–70% harder—and risks thermal runaway errors on open printers.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-cold-garage-temps-spike-heated-bed-power-draw-in-winter.webp",
+  "imageAlt": "3D printer inside an insulated zip-up enclosure in a chilly US garage next to a digital thermometer reading 46F",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-insulated-3d-printer-enclosures-to-cut-heated-bed-power-draw",
+  "relatedSlugs": [
+    "best-insulated-3d-printer-enclosures-to-cut-heated-bed-power-draw",
+    "how-heated-bed-insulation-cuts-steady-state-printer-power-by-20",
+    "corexy-vs-bedslinger-power-consumption-why-enclosed-printers-use-less-kwh"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Winter Garage Physics: Why Delta-T Explodes"
+    },
+    {
+      "type": "p",
+      "text": "Your heated bed loses heat directly proportional to the temperature gap (Delta-T) between the build plate and the air around it. In a 70F (21C) office, an 80C PETG bed has a 59C Delta-T. Move that same open-frame printer into an unheated 45F (7C) US Midwest or Northeast garage in January, and the Delta-T jumps to 73C—plus cold drafts strip heat even faster."
+    },
+    {
+      "type": "table",
+      "caption": "250mm Printer Steady-State Draw: 70F Office vs. 45F Garage (80C PETG Bed)",
+      "headers": ["Environment & Setup", "Ambient Temp", "Avg Steady Watts", "kWh per 12h Print", "Warping / Error Risk"],
+      "rows": [
+        ["Climate-Controlled Office (Open)", "70F (21C)", "155W", "1.86 kWh ($0.31)", "Low"],
+        ["Cold Garage (Open Printer)", "45F (7C)", "245W (+58%)", "2.94 kWh ($0.49)", "High (corner lift & heating timeouts)"],
+        ["Cold Garage + Insulated Enclosure", "45F outside / 90F inside", "135W (-45%)", "1.62 kWh ($0.27)", "Very Low"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Cold Garages Cause More Than Just Higher Electric Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Thermal runaway / heating failed errors: Weak 24V beds can struggle to climb from 7C to 100C before firmware safety timers trip.",
+        "Rapid upper-layer contraction: Even if the bed stays at 60C, 45F air hitting layer 50 shrinks the plastic and peels corners off the PEI plate.",
+        "Condensation and stiff grease: Sub-50F linear rails and thick bearing grease increase stepper drag until the machine warms up."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Do Not Run a 1,500W Space Heater for One 150W Printer",
+      "text": "Heating an entire two-car garage with a 1,500W space heater costs ~$0.25/hour—ten times more than the printer itself. Instead, trap the printer's own waste heat inside a $60 insulated enclosure.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum safe room temperature to run a 3D printer?",
+      "a": "Most manufacturers specify 50F–86F (10C–30C) ambient. Below 50F, an enclosure is strongly recommended to prevent warping, brittle PLA, and thermistor errors."
+    },
+    {
+      "q": "Will a cold garage make my PLA filament brittle?",
+      "a": "Cold temperatures make PLA stiffer and more prone to snapping in sharp Bowden bends, especially if the garage is also damp."
+    },
+    {
+      "q": "How warm does an unheated enclosure get inside a 45F garage?",
+      "a": "With a 60C–80C bed running, an insulated fabric or foam-lined enclosure typically stabilizes at 85F–100F (30C–38C)—ideal for PLA and PETG."
+    }
+  ]
+}

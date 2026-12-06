@@ -1,0 +1,97 @@
+{
+  "id": 302,
+  "slug": "how-to-hide-multi-part-helmet-seams-using-spot-putty-and-wet-sanding",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Hide Multi-Part Helmet Seams Using Spot Putty and Wet Sanding",
+  "metaTitle": "How to Hide 3D Print Helmet Seams with Spot Putty & Wet Sanding",
+  "metaDescription": "Eliminate visible glue lines on multi-part 3D printed helmets using automotive glazing spot putty, wet sanding grits, and real US workshop time math.",
+  "primaryKeyword": "hiding 3d print seams spot putty",
+  "excerpt": "Glue alone never hides a 6-piece helmet seam under gloss paint. Here is the automotive spot-putty and wet-sanding workflow that makes joints disappear.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-hide-multi-part-helmet-seams-using-spot-putty-and-wet-sanding.webp",
+  "imageAlt": "US 3D printing workbench showing a multi-part PLA cosplay helmet with red automotive spot putty smoothed along the seam beside wet/dry sandpaper",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-uv-resin-and-spot-filler-putty-for-hiding-layer-seams",
+  "relatedSlugs": [
+    "best-uv-resin-and-spot-filler-putty-for-hiding-layer-seams",
+    "super-glue-vs-2-part-epoxy-vs-plastic-welding-for-multi-part-props",
+    "step-by-step-guide-to-sanding-priming-and-painting-pla-cosplay-props"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Multi-Part Helmet Seams Still Show After Primer"
+    },
+    {
+      "type": "p",
+      "text": "A full-scale wearable helmet split into 6 to 10 plates on a 256mm build volume leaves 35 to 60 linear inches of mating seams. Even when you align parts with 4mm dowel pins and bond them with cyanoacrylate or two-part epoxy, micro-gaps of 0.2mm to 0.8mm remain. High-build filler primer bridges 0.05mm layer lines, not structural valleys—if you skip spot putty, every joint telegraphs right through your final topcoat."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Workshop Cost & Labor Per Helmet Seam Method (50 Linear Inches)",
+      "headers": ["Seam Method", "Material Cost / Helmet", "Dry + Cure Wait", "Active Sanding Time", "Shrinkage Risk"],
+      "rows": [
+        ["Bondo Glazing & Spot Putty (1K)", "$1.80", "30–45 min", "35 min", "Moderate on gaps > 1.5mm"],
+        ["2-Part Polyester Putty (Evercoat)", "$3.40", "15–20 min", "25 min", "Very low (zero solvent shrink)"],
+        ["UV-Cure Resin + Talc Paste", "$2.90", "2 min (UV lamp)", "30 min", "None (100% solids)"],
+        ["Filler Primer Only (No Putty)", "$6.50 (4+ heavy coats)", "4+ hours", "70+ min", "High (valleys reappear)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Spot Putty and Wet-Sanding Sequence"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Knock down the proud glue ridge dry at 120 grit",
+          "text": "Before applying any filler, sand the cured seam flat with a firm foam block wrapped in 120-grit aluminum oxide paper so you aren't burying a high ridge under putty."
+        },
+        {
+          "name": "Apply thin, feathered passes with a plastic spreader",
+          "text": "Press 1K nitrocellulose spot putty (such as Bondo Glazing & Spot Putty, ~$9 per 4.5 oz tube) firmly into the seam at a 45-degree angle. Keep layers under 1mm thick so trapped solvents don't pin-hole or shrink."
+        },
+        {
+          "name": "Wet-sand at 220 grit, then 400 grit with a sanding block",
+          "text": "Dip silicon carbide wet/dry paper in water with two drops of dish soap. Never sand with bare fingers over a curved helmet dome—use a flexible EVA foam block so you bridge the seam evenly instead of carving a trough."
+        },
+        {
+          "name": "Shoot a guide coat of gray filler primer",
+          "text": "A single light mist of gray filler primer reveals any remaining low spots immediately. Touch up pinholes with a second razor-thin skim of putty, wet-sand at 400 grit, and move to final color."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Workshop Math: Don't Underquote Seam Labor",
+      "text": "At a $35/hour US finishing shop rate, 45 minutes of puttying and wet-sanding adds $26.25 in labor plus ~$2.00 in consumables. Always add at least $30–$40 per helmet when a client upgrades from 'raw glued parts' to 'seamless primed finish.'",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "Ventilation and Resin-Free Safety Notes"
+    },
+    {
+      "type": "p",
+      "text": "One-part lacquer spot putties off-gas xylene and toluene while curing, and wet-sanding keeps PLA micro-dust suspended in slurry rather than airborne. Always apply spot putty in a cross-ventilated garage or spray booth with an organic-vapor P100 respirator, and wipe wet-sanding slurry onto disposable shop towels rather than flushing plastic grit down household drains."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I apply spot putty directly on bare PLA without primer first?",
+      "a": "Yes, 1K glazing putty adheres well to scuffed 120-grit PLA, though many prop makers shoot one light tack coat of filler primer first so the putty feathers even more cleanly without rolling at the edges."
+    },
+    {
+      "q": "Why did my spot putty crack along the helmet seam a week later?",
+      "a": "Cracking happens when putty is piled thicker than 2mm in one pass or when the underlying PLA joint flexes. Reinforce the inside of the helmet seam with fiberglass mesh and 2-part epoxy before puttying the outside."
+    },
+    {
+      "q": "Is UV resin faster than spot putty for hiding 3D print seams?",
+      "a": "UV resin cures in 60–120 seconds under a 405nm torch, saving 30 minutes of dry time per pass, but it requires nitrile gloves, safety glasses, and thorough isopropyl alcohol wiping before priming."
+    }
+  ]
+}

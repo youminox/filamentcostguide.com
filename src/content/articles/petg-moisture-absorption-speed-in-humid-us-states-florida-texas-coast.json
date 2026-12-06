@@ -1,0 +1,105 @@
+{
+  "id": 227,
+  "slug": "petg-moisture-absorption-speed-in-humid-us-states-florida-texas-coast",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "PETG Moisture Absorption Speed in Humid US States (Florida, Texas, Coast)",
+  "metaTitle": "PETG Moisture Absorption Speed in Humid US States (2026)",
+  "metaDescription": "See how fast PETG absorbs humidity in Florida, Gulf Coast Texas, and Pacific Northwest garages—plus US scrap-rate math and drying schedules.",
+  "primaryKeyword": "petg humidity absorption humid climates",
+  "excerpt": "In a 70% RH Houston or Orlando garage, freshly opened PETG can start stringing in under 12 hours. Here is the regional moisture math and cost impact.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/petg-moisture-absorption-speed-in-humid-us-states-florida-texas-coast.webp",
+  "imageAlt": "US 3D printing workshop in a humid coastal garage with a digital hygrometer reading 68 percent humidity beside a PETG spool and dual-spool filament dryer",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-dual-spool-filament-dryers-for-printing-petg-and-tpu",
+  "relatedSlugs": [
+    "best-dual-spool-filament-dryers-for-printing-petg-and-tpu",
+    "how-long-does-dried-petg-stay-printable-in-open-workshop-air",
+    "target-relative-humidity-20-rh-for-storing-opened-petg-and-tpu"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Coastal US Workshops Ruin PETG Faster Than Expected"
+    },
+    {
+      "type": "p",
+      "text": "PETG is moderately hygroscopic, meaning its polymer chains pull water vapor directly from the air. While makers in dry Mountain West states like Colorado or Arizona can leave a PETG spool on a top-mounted holder for a week with minimal issues, shops in Miami, Houston, New Orleans, or coastal Georgia face ambient relative humidity (RH) between 60% and 85% for most of the year. At 70% RH and 78°F (25.5°C), outer filament wraps reach print-degrading moisture levels in roughly 8 to 14 hours."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated PETG Open-Air Print Window & Scrap Risk by US Climate Zone",
+      "headers": ["US Workshop Region", "Typical Indoor/Garage RH", "Safe Open-Air Window", "Expected Scrap Rate Without Dryer"],
+      "rows": [
+        ["Arid West (Phoenix, Denver)", "20%–35% RH", "5–10 days", "2%–4%"],
+        ["Temperate Midwest (Chicago, Columbus)", "40%–55% RH", "24–48 hours", "6%–10%"],
+        ["Gulf Coast & Florida (Houston, Tampa)", "65%–80% RH", "6–12 hours", "15%–25%"],
+        ["Pacific Northwest Garages (Seattle, Portland)", "60%–75% RH", "8–16 hours", "12%–20%"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Real Dollar Cost of Humid-Climate PETG Failures"
+    },
+    {
+      "type": "p",
+      "text": "A single 220g functional PETG bracket that fails at hour 7 due to steam-induced nozzle blobs and weak layer bonding costs far more than the $4.84 in filament ($22/kg). In a US print shop charging $3.50/hour for machine time and $25/hour for labor, losing two brackets per spool adds $58.68 in wasted machine capacity, electricity, and re-slicing time."
+    },
+    {
+      "type": "callout",
+      "title": "Coastline Rule of Thumb",
+      "text": "If your workshop hygrometer reads above 50% RH, never mount PETG on an open spool holder for overnight prints. Feed directly from a heated dual-spool dryer or a gasketed dry box with active silica gel.",
+      "tone": "warn"
+    },
+    {
+      "type": "h3",
+      "text": "How Humidity Changes PETG Melt Behavior"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Micro-steam pockets flash to vapor inside a 240°C nozzle, creating audible pops and surface zits.",
+        "Hydrolysis slightly lowers polymer molecular weight, increasing stringing across travel moves.",
+        "Inter-layer weld strength drops by 15%–30% on snap-fit clips and outdoor mounting brackets."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Humid-State PETG Workflow"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pre-dry every newly opened spool at 65°C for 4 hours",
+          "text": "Even factory vacuum bags can trap moisture or develop micro-pinholes during humid port transit."
+        },
+        {
+          "name": "Print through a 4-inch PTFE guide from the dryer",
+          "text": "Keeping the spool inside a 50°C–55°C holding environment prevents outer wraps from re-absorbing moisture mid-print."
+        },
+        {
+          "name": "Seal immediately into a <20% RH container after the job",
+          "text": "Transferring warm spools straight to an airtight cereal box or gasket tote preserves dryness without extra drying cycles."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How fast does PETG absorb moisture in Florida or Houston?",
+      "a": "In unconditioned garages at 70%–80% RH, the outer layer of a PETG spool can absorb enough moisture to cause stringing and surface zits within 6 to 12 hours."
+    },
+    {
+      "q": "Does running a room dehumidifier eliminate the need for a filament dryer?",
+      "a": "A room dehumidifier helps bring a closed office down to 45% RH, but it costs $25–$45/month in electricity and still won't dry already-wet PETG. A dedicated filament dryer targets 15%–20% RH locally for pennies per cycle."
+    },
+    {
+      "q": "Can wet PETG be saved after sitting out all summer?",
+      "a": "Yes. Unlike severely hydrolyzed nylon, most damp PETG recovers full print quality after 6 to 8 hours at 65°C in a vented filament dryer."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": 234,
+  "slug": "how-to-build-a-6-spool-gasket-tote-dry-box-with-pvc-rod-for-under-35",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How to Build a 6-Spool Gasket Tote Dry Box with PVC Rod for Under $35",
+  "metaTitle": "DIY 6-Spool Gasket Tote Dry Box Under $35 (2026 Build)",
+  "metaDescription": "Build an airtight 6-spool filament dry box using a gasketed plastic tote, 3/4-inch PVC pipe, and desiccant for under $35 ($5.83 per spool).",
+  "primaryKeyword": "diy gasket tote filament dry box",
+  "excerpt": "For under $35 at a US hardware store, a gasketed storage tote and 3/4-inch PVC rod give you airtight storage and direct feeding for 6 spools.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-build-a-6-spool-gasket-tote-dry-box-with-pvc-rod-for-under-35.webp",
+  "imageAlt": "Clear weather-tight plastic storage tote holding six 1kg filament spools on a white PVC pipe axle with silica gel tray and digital hygrometer",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-large-plastic-tote-bins-with-gasket-seals-for-bulk-spool-storage",
+  "relatedSlugs": [
+    "best-large-plastic-tote-bins-with-gasket-seals-for-bulk-spool-storage",
+    "best-bowden-ptfe-bulkhead-fittings-for-feeding-directly-from-dry-boxes",
+    "desiccant-bead-saturation-math-how-many-grams-of-silica-per-spool"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Parts List & Exact US Hardware Store Cost ($33.50 Total)"
+    },
+    {
+      "type": "p",
+      "text": "Commercial 4-spool dry boxes often cost $100+, while single cereal containers run $5–$6 per spool. If you have 6 to 12 active spools, a weather-tight gasket tote (such as a 44-quart or 54-quart Sterilite Gasket Box or Ezy Storage IP67 bin) paired with Schedule 40 PVC pipe delivers airtight <20% RH storage for roughly $5.58 per spool."
+    },
+    {
+      "type": "table",
+      "caption": "Under-$35 DIY 6-Spool Gasket Tote Bill of Materials (2026 US Prices)",
+      "headers": ["Component", "Source", "Qty", "Approx. Cost"],
+      "rows": [
+        ["44qt–54qt Gasket-Seal Clear Tote", "Target / Walmart / Home Depot", "1", "$16.00"],
+        ["3/4-inch Schedule 40 PVC Pipe (24\" cut)", "Home Depot / Lowe's", "1", "$4.50"],
+        ["3D-Printed PVC Rod End Brackets (PETG)", "Printed in-house (~60g)", "2", "$1.30"],
+        ["Orange Indicating Silica Gel (250g)", "Amazon (bulk jug portion)", "250g", "$3.50"],
+        ["Mini Digital Hygrometer", "Amazon multi-pack", "1", "$2.20"],
+        ["PC4-M10 Bulkhead Fittings + PTFE Stubs (Optional Feed)", "Amazon", "6", "$6.00"],
+        ["Total Build Cost", "—", "6 Spools", "$33.50 ($5.58/spool)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Build Instructions"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure internal width at spool-center height",
+          "text": "Tote walls taper inward toward the bottom. Measure at 5.5 inches up from the floor so 200mm spools clear the lid and floor by at least 1 inch."
+        },
+        {
+          "name": "Mount the PVC rod sockets without drilling leaks",
+          "text": "Use 3M VHB double-sided foam tape or M4 bolts with rubber washers to secure your printed U-brackets. Avoid loose unsealed holes that let humid air leak in."
+        },
+        {
+          "name": "Add a wide-surface desiccant tray on the tote floor",
+          "text": "Pour 250g of orange silica gel into a shallow mesh tray or perforated takeout lid—wide surface area drops box RH from 55% to 16% in under 3 hours."
+        },
+        {
+          "name": "Install PC4-M10 pass-throughs if feeding directly",
+          "text": "Drill 9.5mm holes along the upper front wall, thread in PC4-M10 fittings, and cap unused PTFE stubs with printed plugs when not printing."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Skip the PVC Rod for Pure Storage Bins",
+      "text": "If you only need bulk storage and don't feed directly from the bin, skip the PVC pipe and fittings. A 60qt gasket tote holds 10 to 12 upright spools for ~$20 total ($1.80 per spool).",
+      "tone": "tip"
+    },
+    {
+      "type": "h3",
+      "text": "Why Gasket Latches Matter"
+    },
+    {
+      "type": "p",
+      "text": "Standard snap-lid totes without a foam or silicone perimeter gasket exchange air every time your HVAC cycles, saturating 250g of silica gel in 2 weeks. A true gasketed lid keeps 250g of beads active for 3 to 5 months."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What size PVC pipe works best for 1kg filament spools?",
+      "a": "3/4-inch Schedule 40 PVC pipe has an outer diameter of 1.05 inches (26.7mm), which is stiff enough to hold six 1kg spools (13.2 lbs) without sagging and fits every standard 52mm–55mm spool hub."
+    },
+    {
+      "q": "How do I seal the tote if I drill holes for PTFE feed tubes?",
+      "a": "Use PC4-M10 bulkhead fittings with rubber O-rings on the outside, and push short 3-inch PTFE tubes through them. Cap the tube ends with printable silicone or TPU plugs when idle."
+    },
+    {
+      "q": "Can I stack two 6-spool PVC dry boxes on top of each other?",
+      "a": "Yes, as long as the totes have recessed stacking lids and you support the PVC rod on the side walls rather than hanging weight from the lid."
+    }
+  ]
+}

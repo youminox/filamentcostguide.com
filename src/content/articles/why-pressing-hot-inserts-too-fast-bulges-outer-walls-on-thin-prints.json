@@ -1,0 +1,97 @@
+{
+  "id": 329,
+  "slug": "why-pressing-hot-inserts-too-fast-bulges-outer-walls-on-thin-prints",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Why Pressing Hot Inserts Too Fast Bulges Outer Walls on Thin Prints",
+  "metaTitle": "Why Heat-Set Inserts Bulge Thin 3D Print Walls (Fix & Math)",
+  "metaDescription": "Pushing brass heat-set inserts too fast displaces molten plastic outward, bulging thin walls. Learn minimum wall thickness, dwell time, and scrap cost math.",
+  "primaryKeyword": "heat set insert wall thickness minimum",
+  "excerpt": "Shoving a 220C brass insert into a cold boss forces unmelted plastic sideways instead of letting it flow into the knurls—ruining thin enclosures in 2 seconds.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-pressing-hot-inserts-too-fast-bulges-outer-walls-on-thin-prints.webp",
+  "imageAlt": "Close-up of a brass M3 heat-set threaded insert being pressed vertically into a 3D printed PETG boss with a soldering iron tip",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-heat-set-threaded-insert-kits-and-soldering-tips",
+  "relatedSlugs": [
+    "best-heat-set-threaded-insert-kits-and-soldering-tips",
+    "how-to-install-brass-heat-set-inserts-without-crooked-threads",
+    "soldering-iron-temperature-for-installing-brass-inserts-in-pla-vs-petg"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Physics of Thermal Displacement in Thin Bosses"
+    },
+    {
+      "type": "p",
+      "text": "A knurled brass heat-set insert works by melting a thin ~0.3mm skin of plastic around the pilot hole so molten polymer flows into the undercut grooves. When you push down too hard or too fast, the brass tip outruns heat conduction: the insert acts like a blunt wedge against semi-solid plastic, shoving the entire boss wall outward and leaving an ugly ring or split seam on the exterior face."
+    },
+    {
+      "type": "table",
+      "caption": "Minimum Boss Wall Thickness & Slicer Perimeters for Common Brass Inserts",
+      "headers": ["Insert Size", "Typical OD", "Recommended Pilot Hole", "Min Radial Wall Around Hole", "Min Slicer Perimeters (0.4mm Nozzle)"],
+      "rows": [
+        ["M2.5 (Short)", "3.5mm", "3.2mm", "1.6mm", "4 walls (1.6mm solid)"],
+        ["M3 (Standard 5.7mm)", "4.6mm–5.0mm", "4.0mm", "2.0mm", "5 walls (2.0mm solid)"],
+        ["M4 (Standard 8.1mm)", "6.3mm", "5.6mm", "2.4mm", "6 walls (2.4mm solid)"],
+        ["M5 (Standard 9.5mm)", "7.1mm", "6.4mm", "2.8mm", "7 walls (2.8mm solid)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why a Single Bulged Insert Costs More Than You Think"
+    },
+    {
+      "type": "p",
+      "text": "Brass inserts are usually the final step after a 6-hour print and 15 minutes of support cleanup. If the 4th insert on an electronics enclosure bulges the outer wall, you cannot sand away a structural split—the entire part goes in the scrap bin. On a 140g PETG enclosure ($3.10 filament + $0.28 power + 6 hours machine opportunity cost + $10 cleanup), one rushed 3-second press wastes $15–$25 of shop value."
+    },
+    {
+      "type": "callout",
+      "title": "Let Gravity and Gentle Weight Do the Work",
+      "text": "Set your soldering iron 10C–15C above the filament's printing temp (225C for PLA, 250C for PETG) and use only the weight of the iron handle—about 100–150g of downward force. An M3 insert should sink smoothly in 3 to 4 seconds, never 0.5 seconds.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "4 Fixes for Thin-Walled Enclosures"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Add a local modifier cylinder in your slicer",
+          "text": "Instead of printing the whole enclosure at 5 walls, drop a 12mm modifier cylinder around each screw boss set to 6 perimeters and 100% infill."
+        },
+        {
+          "name": "Use a 0.3mm–0.5mm lead-in chamfer at the top of the pilot hole",
+          "text": "A 45-degree chamfer centers the insert vertically and gives displaced top-surface plastic somewhere to go without mushrooming."
+        },
+        {
+          "name": "Stop pressing 0.3mm shy of flush and finish with a flat aluminum block",
+          "text": "Press a cold, flat metal ruler or aluminum block onto the hot insert for 2 seconds to seat it dead-flush and push any minor lip back down."
+        },
+        {
+          "name": "Switch to a vertical arbor press jig for batch orders",
+          "text": "For 20+ inserts per order, a $25 vertical soldering stand eliminates lateral wrist wobble that thins one side of the boss."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the absolute minimum wall thickness around an M3 heat-set insert?",
+      "a": "Keep at least 2.0mm of solid plastic (five 0.4mm perimeters) around the outer diameter of an M3 insert. At 1.2mm or less, the outer wall will almost always bulge or show knurl witness marks."
+    },
+    {
+      "q": "Should I lower the soldering iron temperature if my walls are bulging?",
+      "a": "Lowering temp too much actually worsens bulging because you have to push harder against stiff plastic. Keep temp at 225C (PLA) or 250C (PETG) and reduce downward hand pressure instead."
+    },
+    {
+      "q": "Can I use a drill to widen a tight pilot hole before inserting?",
+      "a": "Yes—if a printed hole shrunk slightly, run a 4.0mm (for M3) drill bit by hand to true the bore before heating. Never force an insert into an undersized hole."
+    }
+  ]
+}

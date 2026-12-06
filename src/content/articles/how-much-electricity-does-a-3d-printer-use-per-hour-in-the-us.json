@@ -1,0 +1,93 @@
+{
+  "id": 186,
+  "slug": "how-much-electricity-does-a-3d-printer-use-per-hour-in-the-us",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How Much Electricity Does a 3D Printer Use Per Hour in the US?",
+  "metaTitle": "How Much Electricity Does a 3D Printer Use Per Hour? (2026 US)",
+  "metaDescription": "Most 3D printers only draw 80W–140W average while printing PLA. See real US kWh math ($0.015–$0.03/hr) and how to measure your own printer.",
+  "primaryKeyword": "how much electricity does a 3d printer use",
+  "excerpt": "A 350W power supply label does not mean your printer burns 350 watts nonstop. Most desktop FDM printers cost under 3 cents per hour in US electricity.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-much-electricity-does-a-3d-printer-use-per-hour-in-the-us.webp",
+  "imageAlt": "Smart energy monitoring plug displaying 112W live draw connected to a desktop 3D printer in a US workshop",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+  "relatedSlugs": [
+    "best-smart-plugs-with-energy-monitoring-for-3d-printers",
+    "3d-printer-psu-rating-350w-vs-actual-average-wattage-110w-explained",
+    "how-much-does-it-cost-in-electricity-to-run-a-24-hour-print"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Average Hourly Wattage & US Dollar Cost"
+    },
+    {
+      "type": "p",
+      "text": "At the 2026 US national average residential electricity rate of ~$0.165/kWh, a typical desktop 3D printer running PLA (210C nozzle, 60C bed) averages 90W to 130W after the initial 4-minute warm-up. That works out to 0.09–0.13 kWh per hour, or roughly $0.015 to $0.021 per hour."
+    },
+    {
+      "type": "table",
+      "caption": "Hourly Electricity Usage & Cost by Printer Class (at $0.165/kWh US Avg)",
+      "headers": ["Printer & Material", "Avg Steady Wattage", "kWh / Hour", "Cost / Hour", "Cost / 100 Print Hours"],
+      "rows": [
+        ["Mini Bedslinger (PLA, 60C Bed)", "65W–85W", "0.075 kWh", "$0.012", "$1.24"],
+        ["Standard 250mm CoreXY (PLA, 60C Bed)", "100W–130W", "0.115 kWh", "$0.019", "$1.90"],
+        ["Standard 250mm CoreXY (PETG, 80C Bed)", "135W–175W", "0.155 kWh", "$0.026", "$2.56"],
+        ["Large 350mm Format (ABS, 100C Bed)", "260W–360W", "0.310 kWh", "$0.051", "$5.12"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Electricity Is Small—Unless You Run High-Temp Beds or Live in High-Rate States"
+    },
+    {
+      "type": "p",
+      "text": "For a single hobbyist printing PLA in Texas ($0.14/kWh), power is barely noticeable on the monthly utility bill (~$1.50/month for 100 hours). However, if you run a 6-printer farm in California or Massachusetts ($0.32–$0.38/kWh) printing PETG and ABS 18 hours a day, monthly power jumps past $110–$160—enough to matter on tight B2B quotes."
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Your Exact Printer kWh in 3 Steps"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Plug into an energy-monitoring smart plug",
+          "text": "Reset the kWh counter right before starting a typical 6-hour print."
+        },
+        {
+          "name": "Divide total kWh by total print hours",
+          "text": "For example, 0.72 kWh over 6.0 hours = 0.12 kW (120W average including warm-up)."
+        },
+        {
+          "name": "Multiply by your local utility $/kWh",
+          "text": "Check your latest electric bill for the all-in rate (supply + delivery charges) and plug it into our 3D Print Cost Calculator."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include Delivery Fees in Your $/kWh Rate",
+      "text": "Many US utilities advertise a low $0.09/kWh generation rate, then add $0.08/kWh in transmission and distribution fees. Always divide your total electric bill dollars by total kWh used.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a 3D printer use more electricity at 500mm/s print speeds?",
+      "a": "Instantaneous wattage is slightly higher (~10%–15% more for faster motors and higher nozzle heat), but because the job finishes 2x–3x faster, total kWh per part actually drops by 40%–55%."
+    },
+    {
+      "q": "What uses the most electricity on a 3D printer?",
+      "a": "The heated build plate accounts for 70%–85% of total energy consumption. Stepper motors, fans, and the hotend cartridge use relatively little power by comparison."
+    },
+    {
+      "q": "How much power does a 3D printer use on standby?",
+      "a": "Most modern printers draw 4W to 12W while idle with fans and screens on—about $0.50–$1.50 per month if left powered on 24/7."
+    }
+  ]
+}

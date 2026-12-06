@@ -1,0 +1,89 @@
+{
+  "id": 347,
+  "slug": "daily-bench-cleanup-routine-to-keep-belt-pulleys-free-of-filament-bits",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Daily Bench Cleanup Routine to Keep Belt Pulleys Free of Filament Bits",
+  "metaTitle": "Daily 3D Printer Bench Cleanup Routine (Protect Belt Pulleys)",
+  "metaDescription": "A single stray purge line or brim sliver wedged in a GT2 belt pulley causes instant layer shifts. Follow this 3-minute daily US workshop cleanup routine.",
+  "primaryKeyword": "3d printer bench cleanup routine",
+  "excerpt": "Brushing filament scraps off a printer bed onto the floor sends springy PLA slivers straight into Y-axis pulleys and leadscrew nuts. A 3-minute vacuum habit prevents layer shifts.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/daily-bench-cleanup-routine-to-keep-belt-pulleys-free-of-filament-bits.webp",
+  "imageAlt": "Cordless handheld bench vacuum with crevice nozzle cleaning stray PLA purge strips and filament wisps from a 3D printer Y-axis extrusion slot",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-handheld-cordless-vacuums-for-cleaning-filament-scraps",
+  "relatedSlugs": [
+    "best-handheld-cordless-vacuums-for-cleaning-filament-scraps",
+    "preventing-static-dust-on-petg-prints-before-packaging-with-desk-vacuums",
+    "why-automated-bed-mesh-probes-still-need-clean-nozzle-tips"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How One 2mm Filament Sliver Causes a $40 Layer Shift"
+    },
+    {
+      "type": "p",
+      "text": "Every time you snap off a purge line, peel a skirt, or clip supports next to an open-frame printer, tiny rigid slivers of PLA and PETG bounce into V-slot aluminum extrusions and under the heated bed. When a 2mm shard lands inside a 20-tooth GT2 pulley or sticks to a lubricated Z-axis leadscrew, the belt skips a tooth mid-print—ruining a 10-hour overnight client order for the sake of 30 seconds of housekeeping."
+    },
+    {
+      "type": "callout",
+      "title": "Never Use Compressed Air Inside a Printer Frame",
+      "text": "Blasting canned air or a shop compressor at your print bed blows sharp plastic shards and abrasive carbon-fiber dust directly into linear rail bearings, cooling fan hubs, and optical endstops. Always vacuum scraps up—never blow them deeper.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "The 3-Minute End-of-Day Farm Cleanup Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Vacuum the bottom deck, V-slots, and Y-belt channel",
+          "text": "Run a cordless handheld vacuum with a narrow crevice brush along the bottom frame channels and around idler pulleys after removing the last print."
+        },
+        {
+          "name": "Empty the poop chute and purge bin before it backs up",
+          "text": "An overflowing AMS poop chute can push purged pellets back onto the build plate or into the rear Z-screw."
+        },
+        {
+          "name": "Check the nozzle tip and silicone sock",
+          "text": "Wipe stray PETG fuzz off the nozzle while warm with a brass brush so bed-probing stays accurate."
+        },
+        {
+          "name": "Sweep sanding dust off the workbench before packing orders",
+          "text": "Keep a separate HEPA-filtered desk vacuum for fine PLA sanding dust so static-charged PETG parts arrive spotless."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Annual Preventive Cleanup ROI (Per 4-Printer US Garage Farm)",
+      "headers": ["Expense / Risk", "Without Daily Vacuum Routine", "With 3-Min Daily Routine"],
+      "rows": [
+        ["Handheld Cordless HEPA Vacuum", "$0", "$45–$65 (once)"],
+        ["Layer-Shift / Jammed-Pulley Scrapped Prints", "~8/yr ($140–$200 lost)", "~1/yr ($20 lost)"],
+        ["Premature Cooling Fan / Bearing Replacement", "~3 fans/yr ($45)", "~0–1 fan/yr ($15)"],
+        ["Annual Net Savings", "—", "+$110 to +$150/yr"]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it safe to vacuum around 3D printer mainboards with a cordless vacuum?",
+      "a": "Keep plastic crevice nozzles away from exposed powered circuit boards to avoid static discharge. Power off the printer before vacuuming near electronics bays."
+    },
+    {
+      "q": "How often should I wipe and re-grease Z-axis leadscrews if I keep the bench clean?",
+      "a": "In a clean vacuumed enclosure, wiping old grease and applying fresh PTFE/lithium grease every 300–500 print hours is plenty."
+    },
+    {
+      "q": "What vacuum filter type do I need if I sand PLA or print carbon-fiber filaments?",
+      "a": "Choose a handheld vacuum with a washable HEPA filter so fine sanding dust and microscopic CF fibers don't blow back into your workshop air."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": 257,
+  "slug": "how-often-should-you-replace-a-brass-3d-printer-nozzle",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How Often Should You Replace a Brass 3D Printer Nozzle?",
+  "metaTitle": "When to Replace a Brass 3D Printer Nozzle (Spools & Hours)",
+  "metaDescription": "A standard brass 0.4mm nozzle lasts 250–400 hours on standard PLA, or just 0.5kg on glow/CF filament. Learn the exact lifespan and wear symptoms.",
+  "primaryKeyword": "when to replace brass 3d printer nozzle",
+  "excerpt": "Brass nozzles are cheap ($1–$3), but waiting too long to swap a worn tip causes $25 failed batches. Here is the exact spool-and-hour replacement schedule.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-often-should-you-replace-a-brass-3d-printer-nozzle.webp",
+  "imageAlt": "Close-up of a fresh 0.4mm brass nozzle beside a visibly worn, flattened brass nozzle on a workshop caliper",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments",
+  "relatedSlugs": [
+    "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments",
+    "brass-vs-hardened-steel-vs-tungsten-carbide-nozzle-cost-per-1000-hours",
+    "how-a-worn-04mm-nozzle-causes-stringing-zits-and-failed-tolerances"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Brass Nozzle Lifespan by Filament Type"
+    },
+    {
+      "type": "p",
+      "text": "A standard 0.4mm brass nozzle is soft (Mohs hardness ~3–4), which makes it cheap to machine and great at conducting heat—but terrible at resisting abrasion. On plain, unpigmented or glossy PLA and PETG, expect 250 to 400 print hours (roughly 4 to 8 kg of filament). On abrasive matte, white, glow-in-the-dark, or carbon-fiber filaments, a brass tip can widen from 0.40mm to 0.55mm+ in under a single 1kg spool."
+    },
+    {
+      "type": "table",
+      "caption": "Expected 0.4mm Brass Nozzle Lifespan & Wear Cost",
+      "headers": ["Filament Category", "Typical Brass Lifespan", "Filament Volume", "Nozzle Cost / 1kg Spool"],
+      "rows": [
+        ["Standard Glossy PLA / PETG", "300–450 hours", "6–9 kg", "$0.25–$0.40/kg"],
+        ["Matte / Titanium-White PLA", "120–180 hours", "2.5–3.5 kg", "$0.60–$0.90/kg"],
+        ["Wood-Fill / Marble PLA", "40–80 hours", "1–1.5 kg", "$1.50–$2.50/kg"],
+        ["Glow-in-the-Dark / Carbon Fiber", "8–20 hours", "0.2–0.5 kg", "$5.00–$10.00/kg + high scrap risk"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Visual & Print Clues Your Brass Nozzle Is Done"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Rounded, shiny flat spot at the tip: Instead of a crisp 0.4mm land around the hole, the cone looks ground down like a dull pencil.",
+        "Sudden Z-offset drift: Even with auto-bed leveling, you keep having to lower Z-offset by -0.05mm to -0.10mm to get first-layer squish.",
+        "Stringing and blobs on a known-dry spool: An enlarged, ovalized orifice prevents clean retraction vacuum.",
+        "Loose press-fit tolerances: Parts that used to slide together cleanly suddenly come out 0.15mm oversized."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "The $2 Preventative Swap Rule",
+      "text": "If you run a commercial print farm on standard PLA/PETG, swap $2 brass nozzles every 300 hours (or every 5 spools) as scheduled maintenance—before a $30 overnight batch fails.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "When to Abandon Brass Entirely"
+    },
+    {
+      "type": "p",
+      "text": "If more than 20% of your paid jobs use matte PLA, white PLA, PETG-CF, or glow filament, brass is a false economy. Upgrading once to a $15–$25 hardened steel nozzle eliminates mid-batch wear drift and pays for itself within 6 months."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a worn brass nozzle ruin an entire spool's worth of prints?",
+      "a": "Yes. Once the orifice widens from 0.40mm to 0.50mm, your slicer still calculates extrusion for 0.40mm, leading to gaps between walls, weak top surfaces, and out-of-spec holes."
+    },
+    {
+      "q": "Does printing at higher temperatures wear out brass nozzles faster?",
+      "a": "Slightly, because hotter brass softens slightly and PETG/ASA at 250°C+ can oxidize the tip faster, but abrasive pigments and fibers cause 95% of actual orifice wear."
+    },
+    {
+      "q": "Should I throw away a clogged brass nozzle instead of cleaning it?",
+      "a": "If a $1.50 brass nozzle already has 250+ hours on it, replacing it is faster and more reliable than spending 20 minutes torching or poking it."
+    }
+  ]
+}

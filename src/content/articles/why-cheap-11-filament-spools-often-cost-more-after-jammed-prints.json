@@ -1,0 +1,82 @@
+{
+  "id": 148,
+  "slug": "why-cheap-11-filament-spools-often-cost-more-after-jammed-prints",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "Why Cheap $11 Filament Spools Often Cost More After Jammed Prints",
+  "metaTitle": "Why Cheap $11 Filament Spools Cost More After Jams (2026)",
+  "metaDescription": "See the real workshop math on $11 bargain-bin PLA vs $19 brand-name spools: one overnight nozzle clog or tangled spool wipes out $40 in savings.",
+  "primaryKeyword": "hidden cost of cheap 3d filament",
+  "excerpt": "Saving $8 on a bargain-bin spool feels great until one mid-print tangle or nozzle clog ruins an 8-hour paid batch and forces a $25 remake.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-cheap-11-filament-spools-often-cost-more-after-jammed-prints.webp",
+  "imageAlt": "Tangled bargain filament spool and a failed spaghetti 3D print beside a clean branded PLA+ spool on a US workshop bench",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "esun-pla-vs-overture-pla-cost-per-gram-reliability-review",
+  "relatedSlugs": [
+    "esun-pla-vs-overture-pla-cost-per-gram-reliability-review",
+    "how-filament-diameter-tolerance-002mm-vs-005mm-impacts-scrap",
+    "best-budget-pla-filaments-under-18kg-for-high-volume-orders"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The $8 Spool Discount Illusion"
+    },
+    {
+      "type": "p",
+      "text": "When browsing flash deals, seeing a 1kg spool of unbranded PLA for $11.00 next to a proven $19.00 spool of eSUN, OVERTURE, or Polymaker looks like an instant 42% material savings. For hobby trinkets, go for it. For paid customer orders, cheap filament is one of the fastest ways to lose money."
+    },
+    {
+      "type": "p",
+      "text": "Bargain spools cut corners on laser diameter gauging, resin purity, moisture sealing, and neat spool winding. Just **one** mid-print heat-creep clog or tangled knot destroys more value than you saved across five cheap rolls."
+    },
+    {
+      "type": "table",
+      "caption": "5-Spool Production Run: $11 Bargain PLA vs. $19 Reliable PLA+",
+      "headers": ["Cost Category", "5x Bargain $11 Spools", "5x Reliable $19 Spools", "Net Difference"],
+      "rows": [
+        ["Upfront Spool Purchase", "$55.00", "$95.00", "-$40.00 upfront"],
+        ["Failed Prints (12% vs 2% scrap)", "600g wasted ($6.60 + 22 hrs lost)", "100g wasted ($1.90 + 3.5 hrs)", "+$50.95 lost machine time"],
+        ["Nozzle Clog Teardowns (@ $30/hr)", "2 clogs x 40 min ($40.00)", "0 clogs ($0.00)", "+$40.00 lost labor"],
+        ["Late-Order Rush Remakes / Refunds", "$28.00", "$0.00", "+$28.00 margin hit"],
+        ["True All-In Cost for 5kg Output", "$179.60", "$105.65", "$73.95 MORE expensive"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Warning Signs of Low-Grade Filament Before You Print"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Brittle Snap Test: If the tip of a brand-new spool snaps cleanly like dry spaghetti when bent 90 degrees, it was poorly dried or made from degraded regrind resin.",
+        "Loose Desiccant & Unsealed Bag: Puffy, non-vacuum bags mean the filament already absorbed shop humidity in an overseas warehouse.",
+        "Sloppy Crossover Winding: Uneven loops trapped under neighboring strands often bind during unattended overnight prints.",
+        "No Published Tolerance Spec: Reputable commercial spools print `±0.02mm` or `±0.03mm` right on the box."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "How to Buy Reliable Filament Under $15/kg Safely",
+      "text": "You don't have to pay $28/kg for reliability. Buy proven brands (ELEGOO, SUNLU, eSUN, OVERTURE) in 4-pack or 10-pack commercial bundles—bringing your cost down to $13–$16/kg without sacrificing quality control.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can cheap $11 filament damage my 3D printer?",
+      "a": "Occasionally yes—regrind filaments sometimes contain tiny metallic or carbon contaminants that clog 0.4mm nozzles, or oversized 1.95mm bulges that jam PTFE Bowden tubes and extruder gears."
+    },
+    {
+      "q": "What is the safest way to test a new budget filament brand?",
+      "a": "Buy a single spool first, measure its diameter at 5 points with digital calipers, dry it for 4 hours at 50°C, and run it on daytime internal shop parts before trusting it on overnight client batches."
+    },
+    {
+      "q": "Is recycled or 'eco' bargain filament good for paid orders?",
+      "a": "Color consistency and diameter tolerance vary more on recycled spools unless you buy from a premium audited brand. Keep budget recycled rolls for non-cosmetic jigs and prototypes."
+    }
+  ]
+}

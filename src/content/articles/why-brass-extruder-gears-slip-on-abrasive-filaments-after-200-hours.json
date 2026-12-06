@@ -1,0 +1,76 @@
+{
+  "id": 275,
+  "slug": "why-brass-extruder-gears-slip-on-abrasive-filaments-after-200-hours",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "Why Brass Extruder Gears Slip on Abrasive Filaments After 200 Hours",
+  "metaTitle": "Why Brass Extruder Gears Slip on Abrasive Filament (200 Hr)",
+  "metaDescription": "Replaced your nozzle with hardened steel but still getting random under-extrusion? Check your brass extruder drive gear for a worn groove and learn the fix.",
+  "primaryKeyword": "brass vs hardened steel extruder gears",
+  "excerpt": "Everyone upgrades their nozzle to hardened steel for CF-PETG or matte PLA—and forgets the soft brass drive gear pushing it. Here is how worn teeth cause silent slip.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-brass-extruder-gears-slip-on-abrasive-filaments-after-200-hours.webp",
+  "imageAlt": "Macro photo of a worn brass extruder drive gear with a shiny concave groove worn into its teeth beside a black hardened steel dual-gear set",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-hardened-extruder-gears-for-slip-free-high-speed-printing",
+  "relatedSlugs": [
+    "best-hardened-extruder-gears-for-slip-free-high-speed-printing",
+    "why-matte-and-white-pla-abrade-brass-nozzles-faster-than-glossy-black",
+    "brass-vs-hardened-steel-vs-tungsten-carbide-nozzle-cost-per-1000-hours"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Forgotten Abrasion Point in Your Toolhead"
+    },
+    {
+      "type": "p",
+      "text": "When makers upgrade to a hardened steel nozzle to print carbon-fiber PETG, glow PLA, or matte PLA, they protect the hotend tip—but leave a soft brass drive gear biting into that exact same abrasive filament thousands of times per print. After 150–250 hours, the sharp knurled teeth in the center of the brass gear grind down into a smooth, shiny concave U-groove that slips silently during high-flow infill."
+    },
+    {
+      "type": "table",
+      "caption": "Extruder Drive Gear Lifespan & Upgrade ROI",
+      "headers": ["Extruder Gear Material", "Part Cost", "Lifespan on Abrasive PLA/CF", "High-Speed Grip Consistency"],
+      "rows": [
+        ["Stock Brass Gear", "$3–$6", "150–250 hours", "Drops rapidly as groove forms"],
+        ["Stainless Steel Gear", "$10–$15", "600–900 hours", "Good for standard PLA/PETG"],
+        ["Hardened Tool Steel (HRC 55+)", "$15–$28", "3,000+ hours", "Zero tooth rounding; consistent e-steps"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Symptoms of a Worn Extruder Gear (Not a Clogged Nozzle)"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Under-extrusion only on fast infill or long lines, while slow outer walls look normal.",
+        "Fine brass/plastic dust collecting inside the extruder housing.",
+        "Tightening the extruder tension spring fixes the print for one day, then slipping returns.",
+        "Visible smooth shiny ring right in the middle of the gear teeth when inspected with a phone flashlight."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Quick Temporary Save While Waiting for Parts",
+      "text": "On a single-gear set-screw extruder (like older MK8/BMG clones), you can loosen the grub screw and shift the brass gear 1.5mm up or down the motor shaft to put fresh, unworn teeth onto the filament path until your hardened steel gear arrives.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to recalibrate e-steps / rotation distance after swapping to hardened steel gears?",
+      "a": "If it is a direct drop-in replacement with the same tooth diameter, e-steps stay nearly identical—though running a quick 100mm extrusion check takes 2 minutes and guarantees accuracy."
+    },
+    {
+      "q": "Can hardened steel extruder gears crush soft TPU?",
+      "a": "No, as long as you back off the extruder idler spring tension slightly so the sharp steel teeth grip TPU without chewing into it."
+    },
+    {
+      "q": "How much does a hardened steel extruder gear upgrade cost?",
+      "a": "Most drop-in hardened steel dual-gear kits cost $15–$28 in the US and prevent hundreds of dollars in mysterious mid-print under-extrusion scrap."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": 295,
+  "slug": "how-to-install-brass-heat-set-inserts-without-crooked-threads",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Install Brass Heat-Set Inserts Without Crooked Threads",
+  "metaTitle": "Install Brass Heat-Set Inserts Without Crooked Threads (Guide)",
+  "metaDescription": "Crooked M3 or M4 heat-set inserts ruin paid enclosures. Learn the exact soldering iron tip, temperature, and press technique for dead-straight threads.",
+  "primaryKeyword": "how to install heat set inserts 3d print",
+  "excerpt": "Pressing a brass insert with a pointy soldering tip tilts it sideways and bulges outer walls. Here is the clean, repeatable workshop method.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-install-brass-heat-set-inserts-without-crooked-threads.webp",
+  "imageAlt": "Soldering iron fitted with a brass heat-set insert tip pressing an M4 knurled insert squarely into a black PETG housing",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-heat-set-threaded-insert-kits-and-soldering-tips",
+  "relatedSlugs": [
+    "best-heat-set-threaded-insert-kits-and-soldering-tips",
+    "how-much-extra-to-charge-clients-for-heat-set-threaded-inserts",
+    "hole-sizing-for-m3-m4-and-m5-heat-set-inserts-in-cad"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Freehanding with a Standard Soldering Tip Fails"
+    },
+    {
+      "type": "p",
+      "text": "A conical soldering iron tip only touches the bottom of a brass insert's inner hole, letting the insert wobble like a spinning top as the plastic melts. Worse, if you press down hard at 350C, molten PLA floods up into the internal threads—seizing the customer's M3 bolt on first assembly."
+    },
+    {
+      "type": "p",
+      "text": "Switching to a dedicated shouldered heat-set tip (around $10–$15 for a multi-size set) centers the insert axially and heats the knurled outer wall evenly."
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Soldering Iron Temperatures & Hole Clearances",
+      "headers": ["Filament", "Iron Temp (F / C)", "Recommended Wall Loops", "Press Time Per Insert"],
+      "rows": [
+        ["PLA / PLA+", "390F – 430F (200C – 220C)", "4–5 walls (~1.6–2.0mm)", "3–4 seconds"],
+        ["PETG", "450F – 480F (230C – 250C)", "4–5 walls", "4–5 seconds"],
+        ["ABS / ASA", "480F – 520F (250C – 270C)", "4–5 walls", "4–5 seconds"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Dead-Straight Installation Technique"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Design a 0.5mm chamfer or lead-in pocket at the hole mouth",
+          "text": "A slight counterbore seats the bottom pilot ring of the insert so it starts vertical before any heat is applied."
+        },
+        {
+          "name": "Let gravity and light weight do the work",
+          "text": "Rest the heated brass tip inside the insert and apply gentle downward pressure. Stop pressing at ~90% depth."
+        },
+        {
+          "name": "Finish the final 0.5mm flush with a cold flat metal block",
+          "text": "Lift the hot iron out and immediately press a cold steel ruler or aluminum block flat across the part face. This squares the insert dead-perpendicular and flattens any tiny plastic volcano."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "For 20+ Inserts Per Order, Use a Vertical Press Jig",
+      "text": "A $35–$60 arbor-style soldering iron press guarantees 90.0-degree perpendicularity on every hole and cuts fatigue on large enclosure batches.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does plastic ooze out of the top around my insert?",
+      "a": "Your CAD hole is slightly too small or you are pressing too fast. Increase hole diameter by 0.15mm or add a small relief chamfer at the top."
+    },
+    {
+      "q": "Can I use a vertical drill-press style jig for heat-set inserts?",
+      "a": "Yes—dedicated linear-rail soldering presses are popular in US print farms because they eliminate human wrist tilt completely."
+    },
+    {
+      "q": "How do I clear plastic if a tiny bit gets into the threads?",
+      "a": "Wait for the part to cool completely, then chase the threads gently with an M3/M4 hand tap or a spare steel screw—never force an aluminum bolt."
+    }
+  ]
+}

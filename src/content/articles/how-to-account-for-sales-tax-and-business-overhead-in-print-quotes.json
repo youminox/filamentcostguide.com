@@ -1,0 +1,89 @@
+{
+  "id": 129,
+  "slug": "how-to-account-for-sales-tax-and-business-overhead-in-print-quotes",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Account for Sales Tax and Business Overhead in Print Quotes",
+  "metaTitle": "Sales Tax & Business Overhead in 3D Print Quotes (US Guide)",
+  "metaDescription": "Stop absorbing state sales tax, payment processing fees, and shop overhead out of your net profit. Use this exact US 3D print quoting checklist.",
+  "primaryKeyword": "sales tax overhead 3d printing quotes",
+  "excerpt": "Filament and electricity are only half the bill. Ignoring payment fees, shop rent, and sales tax rules quietly turns a 30% margin into break-even.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-account-for-sales-tax-and-business-overhead-in-print-quotes.webp",
+  "imageAlt": "US print shop owner using a calculator and tax ledger beside a 3D printer and filament rack",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-printing-business-books-and-pricing-guides-for-makers",
+  "relatedSlugs": [
+    "best-3d-printing-business-books-and-pricing-guides-for-makers",
+    "how-to-calculate-3d-print-cost-complete-formula-for-us-makers",
+    "how-to-price-custom-3d-prints-on-etsy-after-2026-seller-fees"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Sales Tax Is a Pass-Through—Not a Cost Inside Your Price"
+    },
+    {
+      "type": "p",
+      "text": "New US 3D printing businesses frequently confuse sales tax with business overhead. In states with sales tax, you collect sales tax on top of the quoted price (for example, $100.00 print + 7.5% state/local tax = $107.50 total) and remit that $7.50 to your state Department of Revenue. If you quote '$100 flat including tax' without separating it, you immediately lose 6%–10% of your revenue."
+    },
+    {
+      "type": "p",
+      "text": "If you sell through marketplaces like Etsy, eBay, or Amazon, the platform acts as a Marketplace Facilitator and collects/remits state sales tax automatically. For direct invoices (Square, Stripe, QuickBooks), configure automatic tax calculation based on the buyer's shipping ZIP code."
+    },
+    {
+      "type": "h2",
+      "text": "The Monthly Overhead Bucket You Must Bake Into Every Quote"
+    },
+    {
+      "type": "p",
+      "text": "Unlike sales tax, fixed business overhead—software subscriptions, spare nozzles, PEI plates, shop insurance, and payment processing fees—cannot be billed as a separate line item to most customers. Instead, you divide your monthly overhead by your monthly billable printer hours to get an hourly overhead adder."
+    },
+    {
+      "type": "table",
+      "caption": "Sample Monthly Overhead Breakdown for a 4-Printer US Home/Garage Shop",
+      "headers": ["Overhead Category", "Monthly Cost", "Annual Cost", "Hourly Adder (@ 400 hrs/mo)"],
+      "rows": [
+        ["CAD, Slicer & Accounting Software", "$45.00", "$540.00", "$0.11/hr"],
+        ["Consumables (Nozzles, IPA, Glue, PEI)", "$38.00", "$456.00", "$0.10/hr"],
+        ["General Liability Insurance / LLC", "$55.00", "$660.00", "$0.14/hr"],
+        ["Internet, Labels & Shop Utilities", "$42.00", "$504.00", "$0.11/hr"],
+        ["Total Fixed Shop Overhead", "$180.00", "$2,160.00", "$0.46/hr"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Don't Forget the 2.9% + $0.30 Card Fee",
+      "text": "If a client pays a $150 invoice by credit card, Stripe or Square deducts $4.65. Build a 3.5% payment-processing buffer into your base quote rather than eating it out of your profit.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Overhead & Tax Hygiene for Makers"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Save every filament, nozzle, and shipping supply receipt in a dedicated business checking account or bookkeeping app so you can deduct them on Schedule C.",
+        "Add your calculated hourly overhead ($0.40–$0.75/hr for small shops) directly into your machine hourly rate inside our 3D Print Cost Calculator.",
+        "Always display 'Plus applicable sales tax and shipping' on custom PDF quotes so B2B and local buyers expect the final tax line."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I have to pay sales tax on the filament I buy?",
+      "a": "If you have a state Resale Certificate, you can often buy raw filament tax-free from US suppliers since it becomes part of a finished good you resell. Otherwise, you pay sales tax at purchase and treat it as part of your spool cost."
+    },
+    {
+      "q": "How much overhead should I add per print hour?",
+      "a": "For a 1-to-4 printer home shop, $0.40 to $0.75 per printer hour typically covers software, spare parts, insurance, and shop supplies. Commercial spaces with rent and HVAC often need $1.50 to $3.00 per hour."
+    },
+    {
+      "q": "Are 3D printing services taxable in all US states?",
+      "a": "No—five US states (Alaska, Delaware, Montana, New Hampshire, and Oregon) have no statewide sales tax, and rules for custom fabrication vary by state. Check your state's Department of Revenue guidance or ask a local CPA."
+    }
+  ]
+}

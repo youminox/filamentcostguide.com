@@ -1,0 +1,76 @@
+{
+  "id": 218,
+  "slug": "why-cheap-extension-cords-are-a-fire-hazard-on-heated-bed-printers",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "Why Cheap Extension Cords Are a Fire Hazard on Heated-Bed Printers",
+  "metaTitle": "Extension Cord Fire Hazards on Heated-Bed 3D Printers (NEC)",
+  "metaDescription": "See the voltage-drop and wire-heating math showing why 16 AWG household extension cords melt when powering heated-bed 3D printers, and what gauge to use instead.",
+  "primaryKeyword": "extension cord hazard 3d printer",
+  "excerpt": "A thin 16 AWG lamp cord from the hardware store can run warm-to-hot during a 1,000W bed warm-up or when feeding two printers—creating a silent fire hazard.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-cheap-extension-cords-are-a-fire-hazard-on-heated-bed-printers.webp",
+  "imageAlt": "Overheated thin white extension cord plug next to a heavy-duty 12 AWG UL-listed surge protector powering 3D printers",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-surge-protectors-for-multi-printer-print-farm-racks",
+  "relatedSlugs": [
+    "3d-printer-fire-safety-checklist-for-overnight-commercial-runs",
+    "how-many-3d-printers-can-safely-run-on-one-15a-us-household-circuit",
+    "best-surge-protectors-for-multi-printer-print-farm-racks"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Resistance Math: Why Thin Cords Overheat Under Continuous Load"
+    },
+    {
+      "type": "p",
+      "text": "Household 16 AWG and 18 AWG extension cords are designed for short-term lamps, fans, or holiday lights—not continuous multi-hour resistive heating loads. On a 120V US circuit, pulling 10–12 amps through a 25-foot 16 AWG cord (0.0040 Ω/ft × 50 ft round trip = 0.20 Ω) wastes nearly 29 watts as heat inside the cord jacket itself—and far more if the plug prongs are loose or coiled."
+    },
+    {
+      "type": "table",
+      "caption": "US Extension Cord Gauge & Continuous Amp Safety for 3D Printers (120V)",
+      "headers": ["Cord Gauge (AWG)", "Max Safe Continuous Amps (80% Rule)", "Safe Wattage @ 120V", "Print Farm Verdict"],
+      "rows": [
+        ["18 AWG (Light Duty)", "5.6A–8A", "670W–960W", "UNSAFE: Never use for 3D printers"],
+        ["16 AWG (Standard Orange/White)", "10.4A (13A peak)", "1,248W (Drops fast over 25 ft)", "UNSAFE for multi-printer or AC-bed warm-up"],
+        ["14 AWG (Heavy Duty)", "12.0A (15A peak)", "1,440W", "Safe for 1–3 printers on short runs (<15 ft)"],
+        ["12 AWG (Contractor / Rack PDU)", "16.0A (20A peak)", "1,920W", "GOLD STANDARD for print farm racks"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3 Hidden Ways Extension Cords Fail in Print Rooms"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Coiled cord heat trapping: Leaving excess extension cord coiled behind a rack prevents heat dissipation and can melt PVC insulation even below rated amps.",
+        "High-resistance loose receptacles: Cheap power-strip outlets lose spring tension after a few plug swaps, creating localized arcing and scorching at the brass blades.",
+        "1,000W AC-bed warm-up surges: Modern high-speed CoreXY printers pull 8A–10A each for 90 seconds at startup; two starting together on a 16 AWG cord pulls 16A–20A—above the cord's rating, yet sometimes brief enough not to trip a slow thermal breaker immediately."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Follow NEC Permanent-Wiring Rules",
+      "text": "Under US National Electrical Code (NEC) and OSHA workplace guidelines, flexible extension cords are for temporary use only—never permanent rack power. Use a UL-1449 listed 12 AWG or 14 AWG surge protector with a built-in 15A circuit breaker plugged directly into the wall outlet.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I plug a 3D printer into a surge protector?",
+      "a": "Yes, as long as it is a UL-listed heavy-duty surge protector (14 AWG or 12 AWG cord, 15A breaker) plugged directly into a wall receptacle—never daisy-chained into another strip or extension cord."
+    },
+    {
+      "q": "Why does my 3D printer's power cord feel slightly warm during bed warm-up?",
+      "a": "A barely lukewarm cord during a 90-second AC bed warm-up can be normal, but a hot plug or soft cord jacket indicates high contact resistance or an undersized wire gauge. Replace it immediately."
+    },
+    {
+      "q": "What if my wall outlet is 15 feet away from my printer rack?",
+      "a": "Use a single short, heavy-duty 12 AWG appliance cord or mount a 12 AWG rack-mount PDU with a 15-foot cord directly to the wall outlet—never link two cords together."
+    }
+  ]
+}

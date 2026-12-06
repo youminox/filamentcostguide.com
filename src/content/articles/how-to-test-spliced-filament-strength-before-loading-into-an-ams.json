@@ -1,0 +1,96 @@
+{
+  "id": 360,
+  "slug": "how-to-test-spliced-filament-strength-before-loading-into-an-ams",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Test Spliced Filament Strength Before Loading Into an AMS",
+  "metaTitle": "How to Test Spliced Filament Strength Before Loading Into an AMS",
+  "metaDescription": "A weak filament splice snapping inside your AMS PTFE tubes costs 45 minutes of disassembly. Learn the 3-point bend, pull, and caliper test to save spool tails safely.",
+  "primaryKeyword": "testing spliced filament joint strength",
+  "excerpt": "Splicing 40g spool tails saves $15–$25 per month, but one brittle weld snapping inside a multi-color feeder tube will jam your printer overnight. Test every joint first.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-test-spliced-filament-strength-before-loading-into-an-ams.webp",
+  "imageAlt": "Hands flexing a welded 1.75mm filament splice joint beside digital calipers and a multi-color AMS feeder unit on a workbench",
+  "amazonProductFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-filament-runout-sensors-and-smart-splicers-for-saving-scraps",
+  "relatedSlugs": [
+    "best-filament-runout-sensors-and-smart-splicers-for-saving-scraps",
+    "how-to-splice-short-leftover-filament-ends-together-for-test-prints",
+    "setting-up-a-filament-runout-sensor-to-rescue-long-overnight-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why AMS Feeders Punish Weak Filament Splices"
+    },
+    {
+      "type": "p",
+      "text": "Automatic Material Systems (AMS, CFS, ACE Pro, MMU3) push and retract filament aggressively through tight-radius 2.0mm ID PTFE tubing dozens—or hundreds—of times per print. A splice that survives a straight direct-drive feed will often snap inside an AMS hub curve if the weld is brittle or over-diameter."
+    },
+    {
+      "type": "p",
+      "text": "Clearing a snapped 4-inch filament stub from an internal AMS manifold takes 20 to 45 minutes of teardown ($10–$22 in lost shop labor), wiping out the $0.80 you saved by splicing a 40g spool tail. A 15-second bench test eliminates that risk."
+    },
+    {
+      "type": "h2",
+      "text": "The 3-Point Pre-Load Splice Inspection Standard"
+    },
+    {
+      "type": "table",
+      "caption": "Pass/Fail Benchmarks for 1.75mm Spliced Filament Joints",
+      "headers": ["Test Check", "Target Spec (Pass)", "Fail Condition", "Why It Matters in an AMS"],
+      "rows": [
+        ["1. Caliper Diameter Check", "1.70mm – 1.82mm max", ">1.85mm bulge or flat spot", "Bulges jam inside 2.0mm ID PTFE curves and extruder gears"],
+        ["2. 90-Degree Radius Bend", "Survives 30mm bend radius cleanly", "Snaps or turns chalky white", "AMS rear PTFE tubes bend at 35–45mm radius"],
+        ["3. Steady Tensile Pull", "Holds 3–4 lbs (1.5+ kg) straight pull", "Separates at weld seam", "Retraction motors exert sharp tug forces"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Splice Wet or Brittle PLA Into an AMS",
+      "text": "Old PLA spool tails that have sat in humid air for 6+ months are already brittle before welding. Dry both ends at 50°C for 3 hours before splicing, or the heat-affected zone right beside your weld will snap like dry spaghetti.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Bench Test Before Spooling Up"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cool and trim the weld flash",
+          "text": "Let the splice cool for 10 seconds in the PTFE sleeve, then lightly shave any raised collar with a flush cutter or deburring blade."
+        },
+        {
+          "name": "Measure two axes with digital calipers",
+          "text": "Rotate the filament 90 degrees and verify the joint measures under 1.82mm in both directions."
+        },
+        {
+          "name": "Run a 6-inch scrap PTFE pass-through",
+          "text": "Slide the splice back and forth through a curved 6-inch piece of spare 4x2mm PTFE tube—if you feel any catch, re-trim or re-weld."
+        },
+        {
+          "name": "Perform the U-bend and tug test",
+          "text": "Flex the joint into a gentle U-shape (about the size of a soda can) and give a firm 3-pound tug. Only load joints that pass without cracking."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I splice PLA and PETG together for support interfaces?",
+      "a": "No—PLA and PETG do not fuse strongly together when melted end-to-end. Only splice matching polymer families (PLA to PLA, PETG to PETG)."
+    },
+    {
+      "q": "Is it better to splice scraps or use AMS auto-refill?",
+      "a": "If you have two spools of the exact same material and color, AMS auto-refill (backup spool) is 100% safer than splicing because there is no weld joint to jam."
+    },
+    {
+      "q": "How short is too short to bother splicing?",
+      "a": "Anything under 15g (about 5 meters) is usually not worth the 2 minutes of splicing labor ($0.30 value vs. $0.60–$1.00 labor); save those for cold pulls or small test clips."
+    }
+  ]
+}

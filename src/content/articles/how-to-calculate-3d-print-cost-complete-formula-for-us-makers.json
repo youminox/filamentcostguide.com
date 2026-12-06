@@ -1,0 +1,112 @@
+{
+  "id": 101,
+  "slug": "how-to-calculate-3d-print-cost-complete-formula-for-us-makers",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Calculate 3D Print Cost: Complete Formula for US Makers",
+  "metaTitle": "How to Calculate 3D Print Cost: Complete 2026 US Formula",
+  "metaDescription": "Use the complete US 3D print cost formula covering filament, electricity ($0.16/kWh), machine depreciation, failure buffer, labor, and target margin.",
+  "primaryKeyword": "how to calculate 3d print cost",
+  "excerpt": "Filament is rarely more than 25% of your real cost. Here is the complete 6-part formula US makers use to price prints without losing money.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-3d-print-cost-complete-formula-for-us-makers.webp",
+  "imageAlt": "US maker workshop desk with a digital gram scale weighing a PETG bracket beside a laptop showing a 3D print cost breakdown",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-3d-print-quoting-software-for-small-us-print-farms",
+  "relatedSlugs": [
+    "best-3d-print-quoting-software-for-small-us-print-farms",
+    "how-to-calculate-machine-hourly-rate-for-your-3d-printer",
+    "profit-margin-vs-markup-in-3d-printing-why-makers-undercharge"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Complete 6-Part 3D Print Cost Formula"
+    },
+    {
+      "type": "p",
+      "text": "If you only multiply filament grams by $0.02, you are subsidizing your customer's order with free machine wear, electricity, and shop labor. A sustainable US print shop calculates true landed production cost before adding profit margin:"
+    },
+    {
+      "type": "callout",
+      "title": "Master Workshop Cost Equation",
+      "text": "Total Production Cost = (Filament Cost × 1.10 Waste Factor) + Electricity Cost + Machine Depreciation + Consumables/Wear + Failure Buffer (5%–10%) + Shop Labor. Selling Price = Total Production Cost / (1 − Target Margin).",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Worked US Workshop Example: 140g Functional Bracket (4.5 Hours)"
+    },
+    {
+      "type": "p",
+      "text": "Suppose a local customer orders a custom PETG mounting bracket. Your slicer reports 140g of filament (including tree supports) and 4 hours 30 minutes on a mid-range CoreXY printer drawing 140W average at the US average residential rate of $0.16/kWh."
+    },
+    {
+      "type": "table",
+      "caption": "Line-by-Line Cost Breakdown for a 140g, 4.5-Hour PETG Print",
+      "headers": ["Cost Component", "Workshop Math", "Line Cost", "Share of Total"],
+      "rows": [
+        ["Filament + 10% Waste", "140g × $0.022/g × 1.10", "$3.39", "24.8%"],
+        ["Electricity (0.14 kW × 4.5h)", "0.63 kWh × $0.16/kWh", "$0.10", "0.7%"],
+        ["Machine Depreciation", "4.5h × $0.45/hr", "$2.03", "14.8%"],
+        ["Nozzle & Bed Wear", "4.5h × $0.15/hr", "$0.68", "5.0%"],
+        ["Failure Buffer (8%)", "8% of ($3.39 + $0.10 + $2.71)", "$0.50", "3.7%"],
+        ["Shop Labor (15 min @ $28/hr)", "Prep, support removal, QC", "$7.00", "51.0%"],
+        ["Total Production Cost", "All 6 components summed", "$13.70", "100%"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Turning Production Cost Into a Final Quote"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Slice with your real production profile",
+          "text": "Never quote from a draft profile. Slice at your actual wall count, infill, and support settings so gram weight and print hours reflect reality."
+        },
+        {
+          "name": "Apply a 1.08–1.15 filament waste multiplier",
+          "text": "Purge lines, skirt loops, and unusable spool tails eat roughly 8%–15% of every 1kg spool."
+        },
+        {
+          "name": "Price your hands-on labor honestly",
+          "text": "Even a 'hands-off' print needs bed cleaning, slicing, support removal, caliper checks, and bagging. Time yourself with a stopwatch for a week."
+        },
+        {
+          "name": "Divide by (1 − Target Margin) to set the price",
+          "text": "For a 50% gross margin on our $13.70 cost, divide $13.70 by 0.50 to quote $27.40 (plus shipping or marketplace fees)."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Common Costing Traps to Avoid"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Ignoring filament drying energy: Running a 60W dryer for 6 hours adds $0.06–$0.10 per spool cycle.",
+        "Forgetting failed-print recovery: One failed 8-hour print wipes out the profit on four small orders if you skip a failure buffer.",
+        "Leaving out payment processing fees: Stripe, PayPal, and Square take roughly 2.9% + $0.30 on every US invoice."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a good profit margin for custom 3D printing in the US?",
+      "a": "Most profitable US print shops target a 45% to 65% gross margin on custom one-off jobs and 35% to 50% on repeatable batch runs after covering materials, machine wear, and labor."
+    },
+    {
+      "q": "How much does electricity really add to a 3D print?",
+      "a": "At the US average of $0.15–$0.18 per kWh, a typical 120W–180W FDM printer costs only $0.02 to $0.03 per hour to run, though enclosed high-temp ABS/ASA printing can reach $0.06–$0.09 per hour."
+    },
+    {
+      "q": "Should I include packaging in my 3D print cost formula?",
+      "a": "Yes. Unless you bill a separate shipping and handling fee that covers boxes, bubble wrap, and thermal labels, add $1.25–$2.75 per order directly into your production cost."
+    }
+  ]
+}

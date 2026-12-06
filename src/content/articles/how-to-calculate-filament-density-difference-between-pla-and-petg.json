@@ -1,0 +1,98 @@
+{
+  "id": 150,
+  "slug": "how-to-calculate-filament-density-difference-between-pla-and-petg",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How to Calculate Filament Density Difference Between PLA and PETG",
+  "metaTitle": "PLA vs PETG Density & Weight Calculation Formula (2026)",
+  "metaDescription": "Use exact PLA (1.24 g/cm³) and PETG (1.27 g/cm³) density formulas to convert STL volume into accurate grams and material quotes before slicing.",
+  "primaryKeyword": "pla vs petg density weight calculation",
+  "excerpt": "Switching a 500-part quote from PLA to PETG adds ~2.4% more weight for the exact same STL volume—plus higher spool cost. Here is the density math.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-filament-density-difference-between-pla-and-petg.webp",
+  "imageAlt": "Two identical 3D printed gear prototypes in PLA and PETG sitting on separate digital gram scales showing slightly different weights",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison",
+  "relatedSlugs": [
+    "polymaker-polylite-petg-vs-overture-petg-print-farm-comparison",
+    "pla-vs-petg-cost-per-part-material-speed-and-failure-comparison",
+    "how-many-meters-of-filament-are-on-a-standard-1kg-175mm-spool"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Identical Volume Weighs More in PETG Than PLA"
+    },
+    {
+      "type": "p",
+      "text": "Your 3D printer extrudes **volume** (cubic millimeters of plastic), not grams. When your slicer estimates part weight, it multiplies the extruded plastic volume by the filament profile's **density** (`g/cm³`). Standard PLA has a density of **1.24 g/cm³**, while PETG sits at **1.27 g/cm³**—roughly 2.4% denser."
+    },
+    {
+      "type": "p",
+      "text": "On a single 30g keychain, 2.4% is less than a gram. On a 250-unit B2B batch of 120g housings, that density difference adds an extra **720 grams**—nearly a full extra 1kg spool you didn't budget for if you quoted using your PLA weight."
+    },
+    {
+      "type": "table",
+      "caption": "Density & Material Weight Comparison Across Common Filaments",
+      "headers": ["Material", "Density (g/cm³)", "Weight of 100 cm³ Extruded Plastic", "Weight vs. PLA", "Spool Yield (1kg) in cm³"],
+      "rows": [
+        ["PLA / PLA+", "1.24 g/cm³", "124.0g", "Baseline (1.00x)", "806 cm³"],
+        ["PETG", "1.27 g/cm³", "127.0g", "+2.4% heavier", "787 cm³"],
+        ["Carbon-Fiber PETG (PETG-CF)", "1.29 g/cm³", "129.0g", "+4.0% heavier", "775 cm³"],
+        ["ABS", "1.04 g/cm³", "104.0g", "-16.1% lighter", "962 cm³"],
+        ["Matte / Mineral-Fill PLA", "1.30 – 1.38 g/cm³", "130g – 138g", "+4.8% to +11.3%", "725 – 769 cm³"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Watch Out for Heavy Mineral-Fill & Matte PLA Formulas"
+    },
+    {
+      "type": "p",
+      "text": "Many makers assume all PLAs weigh 1.24 g/cm³. In reality, matte PLAs, marble PLAs, and glow-in-the-dark blends add calcium carbonate or phosphorescent powders that push density up to **1.32–1.38 g/cm³**. If your slicer still has `1.24 g/cm³` entered in the filament tab, your physical part will weigh 8%–11% heavier on the scale than the slicer predicted."
+    },
+    {
+      "type": "callout",
+      "title": "Always Update Slicer Density Before Big Batch Quotes",
+      "text": "Check the manufacturer's TDS (Technical Data Sheet) for exact density and enter it in PrusaSlicer, OrcaSlicer, or Bambu Studio so your weight-based quotes match your digital gram scale.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Density Check for Accurate B2B Quoting"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Slice the part with the target material profile selected",
+          "text": "Never quote a PETG order from a PLA slice—switch the filament preset first so both density and volumetric flow speed update."
+        },
+        {
+          "name": "Weigh your first-article print on a 0.1g scale",
+          "text": "Compare actual scale weight against the slicer's gram estimate; if it's consistently 5% higher, adjust the density value in your custom filament preset."
+        },
+        {
+          "name": "Factor density into shipping weight tiers",
+          "text": "A 15-part box near the 16 oz USPS Ground Advantage cutoff can tip into the 2 lb rate just by switching from ABS or PLA to mineral-filled PETG."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does switching from PLA to PETG change how much filament volume is used?",
+      "a": "No—the physical dimensions and extruded cubic centimeters stay identical (assuming the same walls and infill), but the denser PETG resin weighs ~2.4% more per cubic centimeter."
+    },
+    {
+      "q": "Why does my marble or matte PLA spool seem to run out faster?",
+      "a": "Mineral fillers increase density to ~1.32–1.36 g/cm³, meaning a 1kg spool holds fewer total meters (~305m instead of 335m) than pure unfilled PLA."
+    },
+    {
+      "q": "How do I convert slicer cubic centimeters (cm³) to grams?",
+      "a": "Multiply extruded plastic volume in cm³ by the filament's density (1.24 for PLA, 1.27 for PETG). For example, 65 cm³ of PETG x 1.27 = 82.55 grams."
+    }
+  ]
+}

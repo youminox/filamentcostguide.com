@@ -1,0 +1,136 @@
+{
+  "id": 87,
+  "slug": "best-filament-runout-sensors-and-smart-splicers-for-saving-scraps",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "transactional",
+  "title": "Best Filament Runout Sensors and Smart Splicers for Saving Scraps",
+  "metaTitle": "Best Filament Runout Sensors & Smart Splicers for 3D Printing (2026)",
+  "metaDescription": "Compare SUNLU filament splicers, optical runout sensors, and multi-spool auto-refill setups to eliminate 80g leftover spool waste.",
+  "primaryKeyword": "best filament splicer for leftover spools",
+  "excerpt": "Stop tossing 60g–120g spool tails in the trash—fuse matching remnants cleanly or automate mid-print rollovers.",
+  "readTime": "8 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/best-filament-runout-sensors-and-smart-splicers-for-saving-scraps.webp",
+  "imageAlt": "Compact filament connector splicer tool joining two leftover gray and black 1.75mm PLA filament ends on a workbench",
+  "amazonProductFocus": "Sunlu filament connector / splicer",
+  "targetTransactionalSlug": "best-filament-runout-sensors-and-smart-splicers-for-saving-scraps",
+  "relatedSlugs": [
+    "best-filament-recycling-grinders-and-spool-winders-for-print-farms",
+    "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+    "how-to-weigh-remaining-filament-on-a-partial-spool-accurately"
+  ],
+  "transactionalPicks": [
+    {
+      "name": "SUNLU FC01 Filament Connector / Thermal Splicer",
+      "badge": "Best Dedicated Splicer",
+      "bestFor": "Fusing 50g–150g leftover PLA and PETG tails into full usable spools",
+      "priceTier": "$$ (~$35–$48)",
+      "specs": "1.75mm PLA/PETG/ABS/PA · Up to 240C · PTFE sleeve mold",
+      "pros": [
+        "Heats and fuses two filament ends inside a 1.75mm PTFE guide for a flush joint",
+        "Eliminates bulky blobs that jam inside Bowden tubes or AMS gears",
+        "Turns 10 leftover 100g tails into a full 1kg prototyping or hidden-infill spool"
+      ],
+      "cons": [
+        "Requires 2–3 minutes per splice and careful trimming of the PTFE sleeve",
+        "Brittle, wet old PLA can still snap at the weld if not dried first"
+      ],
+      "costImpactNote": "Recovering just two 1kg spools worth of scraps per year pays for the splicer—and saves $40+ annually in commercial shops.",
+      "amazonKey": "ESUN_PLA_PLUS"
+    },
+    {
+      "name": "Smart Optical Filament Motion & Runout Sensor",
+      "badge": "Best Jam & Runout Catcher",
+      "bestFor": "Unattended overnight prints using partial spools without splicing",
+      "priceTier": "$ (~$12–$22)",
+      "specs": "Optical encoder wheel · Detects both runout & nozzle clogs · 1.75mm",
+      "pros": [
+        "Detects both empty spools AND tangled/jammed extruders unlike basic microswitches",
+        "Pauses the print cleanly so you can swap in a fresh spool in 30 seconds",
+        "Zero thermal splice weak points in your filament path"
+      ],
+      "cons": [
+        "Requires Klipper or Marlin firmware configuration on older printers",
+        "Leaves a slight layer seam if the bed cools during a long pause"
+      ],
+      "costImpactNote": "Saving one 14-hour overnight print from an air-printing clog saves $10–$30 in lost time and material.",
+      "amazonKey": "DIGITAL_CALIPER"
+    },
+    {
+      "name": "4-Spool Heated Dryer with Multi-Port Feed (Pair w/ Auto-Refill)",
+      "badge": "Best Print Farm Scrap Strategy",
+      "bestFor": "Drying brittle leftover tails before splicing or AMS auto-refill",
+      "priceTier": "$$$ (~$120–$140)",
+      "specs": "4x 1kg capacity · 70C dual PTC · 8 PTFE exit ports",
+      "pros": [
+        "Restores flexibility to old partial spools so spliced joints don't snap",
+        "Feeds directly into multi-spool printers with automatic backup rollover",
+        "Organizes active partial spools off your dusty floor"
+      ],
+      "cons": [
+        "Higher upfront investment for single-printer hobbyists",
+        "Takes up dedicated shelf space next to the printer"
+      ],
+      "costImpactNote": "Multi-spool auto-refill lets you burn every last gram of partial black/white spools automatically with zero babysitting.",
+      "amazonKey": "SUNLU_S4_DRYER"
+    }
+  ],
+  "buyersGuidePoints": [
+    "Always dry old leftover filament for 4 hours before thermal splicing—moisture boils inside the weld and creates weak, bubbly joints.",
+    "Use spliced 'Frankenstein' multi-color spools for internal supports, prototyping, or parts that will be primed and painted.",
+    "Cut both filament ends at a clean 45-degree angle or flush flat with sharp cutters before inserting into a thermal splicer."
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Cost of Leftover Spool Tails in a Print Shop"
+    },
+    {
+      "type": "p",
+      "text": "If you run 20 spools of PLA and PETG a month and toss every reel with 70 grams left because it won't finish a 120g order, you are throwing away 1.4 kg of usable plastic every month—roughly $300+ per year in pure margin."
+    },
+    {
+      "type": "table",
+      "caption": "3 Ways to Burn Leftover 1.75mm Spool Tails Profitably",
+      "headers": ["Method", "Best Spool Tail Size", "Labor Time", "AMS / Bowden Safe?", "Best Use Case"],
+      "rows": [
+        ["Thermal Splicer (SUNLU FC01)", "30g–200g", "3 min / splice", "Yes (if trimmed flush)", "Prototypes, painted props, Gridfinity"],
+        ["Runout Sensor Mid-Print Swap", "100g–300g", "1 min pause swap", "Yes", "Hidden inner parts & jigs"],
+        ["AMS Auto-Refill Rollover", "50g–400g", "0 min (Automatic)", "Yes (Same color/type)", "High-volume black/white SKUs"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Don't Splice Dissimilar Plastics",
+      "text": "Never weld PLA to PETG or ABS. They melt at different temperatures and do not chemically bond—the joint will snap inside your extruder gears mid-print. Only splice PLA-to-PLA or PETG-to-PETG.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Checklist for Jam-Free Filament Splices"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Verify the joint diameter with digital calipers—keep it between 1.70mm and 1.80mm so it slides smoothly through PTFE tubes.",
+        "Flex the cooled splice gently to a 90-degree curve by hand; if it snaps, re-weld it rather than risking a mid-print break.",
+        "Pair spliced multi-color spools with matte spray primer if you plan to sell them as finished painted props."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a spliced filament joint pass through a Bambu Lab AMS?",
+      "a": "Yes, if you use a PTFE-sleeve thermal splicer like the SUNLU FC01 and trim any tiny flash with flush cutters so the outer diameter stays under 1.80mm."
+    },
+    {
+      "q": "What temperature should I set a filament splicer for PLA vs PETG?",
+      "a": "Set 190–205C for standard PLA/PLA+ and 230–240C for PETG. Let the joint cool completely inside the guide before sliding off the sleeve."
+    },
+    {
+      "q": "Is a runout sensor better than a filament splicer?",
+      "a": "They solve different problems: a runout sensor protects unattended prints from running dry, while a splicer lets you combine dozens of small 30g–80g tails into one continuous roll."
+    }
+  ]
+}

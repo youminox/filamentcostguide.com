@@ -1,0 +1,84 @@
+{
+  "id": 336,
+  "slug": "why-heated-bed-thermistors-read-5c8c-higher-than-the-top-print-surface",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Why Heated Bed Thermistors Read 5C–8C Higher Than the Top Print Surface",
+  "metaTitle": "Why Heated Bed Thermistors Read 5C–8C Higher Than Surface Temp",
+  "metaDescription": "Your screen says 60C, but your PEI sheet is only 53C. Learn why bottom-mounted bed thermistors read 5C–8C high and how to verify true surface temp.",
+  "primaryKeyword": "heated bed actual surface temp vs sensor",
+  "excerpt": "Bed thermistors sit glued to the underside heater pad—not the top PEI sheet where plastic sticks. That 5C–8C thermal drop explains mysterious corner warping.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-heated-bed-thermistors-read-5c8c-higher-than-the-top-print-surface.webp",
+  "imageAlt": "Infrared thermometer gun aimed at a matte PEI 3D printer build plate showing 54C while the printer LCD displays 60C",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-infrared-thermometer-guns-for-checking-bed-and-hotend-temps",
+  "relatedSlugs": [
+    "best-infrared-thermometer-guns-for-checking-bed-and-hotend-temps",
+    "how-to-spot-cold-corners-on-large-300mm-heated-beds-with-an-ir-gun",
+    "why-shiny-aluminum-beds-fool-ir-thermometers-use-painters-tape"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Thermal Stack Between Heater and Filament"
+    },
+    {
+      "type": "p",
+      "text": "On almost every consumer and prosumer 3D printer, the bed thermistor is taped or embedded right against the underside silicone heater or PCB trace. Before that heat reaches your first layer of PLA or ABS, it has to travel through 3mm–8mm of aluminum plate, a magnetic rubber sheet (with relatively poor thermal conductivity), a spring steel flex plate, and finally a textured PEI or glass coating—all while losing heat to room air."
+    },
+    {
+      "type": "table",
+      "caption": "Typical Thermistor Setpoint vs. Measured Top Surface Temp (21C US Garage)",
+      "headers": ["Bed Setpoint (LCD)", "Build Surface Stack", "Measured Top Surface (After 10 Min)", "Effective Thermal Drop"],
+      "rows": [
+        ["60C (PLA)", "Thin PCB + Magnetic PEI", "53C–55C", "-5C to -7C"],
+        ["80C (PETG)", "3mm Aluminum + Magnetic PEI", "72C–74C", "-6C to -8C"],
+        ["100C (ABS)", "4mm Glass Plate on Aluminum", "89C–92C", "-8C to -11C"],
+        ["105C (ASA)", "6mm Cast Aluminum + PEI (Enclosed)", "98C–100C", "-5C to -7C"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Heat-Soaking Saves Overnight Prints"
+    },
+    {
+      "type": "p",
+      "text": "The thermistor hits 60C or 100C in 3 minutes, triggering the printer to start printing immediately—even though the top PEI surface is still only 44C or 75C. Starting a large PETG or ABS print on a half-warmed plate guarantees lifted corners 2 hours later, turning a $4.00 print into scrap."
+    },
+    {
+      "type": "callout",
+      "title": "10-Minute Heat Soak & +5C Offset Rule",
+      "text": "For large-footprint PETG (80C) or ABS (100C) jobs, preheat the bed for 8–10 minutes before starting the print, and bump your bed setpoint by +5C if an IR thermometer confirms your top PEI surface is running below material spec.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure True Surface Temp in 10 Seconds"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Set the bed to 80C and wait 10 minutes for thermal equilibrium.",
+        "Aim a $20 infrared thermometer gun perpendicular to the matte PEI sheet from 4–6 inches away (keep spot-to-target ratio tight).",
+        "Check both the dead center and all four corners—if corners drop more than 10C below center, add a simple draft shield or brim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a 6C difference between my LCD and IR gun a sign of a broken thermistor?",
+      "a": "No, a 5C–8C gradient is completely normal physics caused by the magnetic sticker, steel sheet, and air cooling on the top surface."
+    },
+    {
+      "q": "Does adding a thicker magnetic sheet increase the temperature drop?",
+      "a": "Yes. Thick 1.5mm rubber magnetic stickers act as mild insulators, increasing the top-to-bottom drop by an extra 2C–3C compared to bare glass or direct PEI."
+    },
+    {
+      "q": "Can I calibrate the bed thermistor offset in firmware?",
+      "a": "Usually it's safer to leave the thermistor accurate to protect the silicone heater pad from overheating, and simply raise your slicer bed temperature by +5C."
+    }
+  ]
+}

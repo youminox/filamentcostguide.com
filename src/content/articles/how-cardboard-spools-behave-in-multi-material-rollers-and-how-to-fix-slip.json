@@ -1,0 +1,97 @@
+{
+  "id": 158,
+  "slug": "how-cardboard-spools-behave-in-multi-material-rollers-and-how-to-fix-slip",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Cardboard Spools Behave in Multi-Material Rollers and How to Fix Slip",
+  "metaTitle": "How Cardboard Spools Behave in Multi-Material Rollers & Fix Slip",
+  "metaDescription": "Stop AMS retraction errors and cardboard dust buildup. Compare rim rings, electrical tape, and respooling time vs. cost for US print farms.",
+  "primaryKeyword": "cardboard filament spool ams issues",
+  "excerpt": "Cardboard spools save brands $0.40 per reel, but frayed edges cause multi-material roller slip and aborted overnight prints. Here is the fastest shop fix.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-cardboard-spools-behave-in-multi-material-rollers-and-how-to-fix-slip.webp",
+  "imageAlt": "Cardboard filament spool fitted with snapped-on plastic rim rings sitting inside a multi-material feeder box beside a roll of electrical tape",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-cardboard-spool-pla-brands-compatible-with-ams-feeders",
+  "relatedSlugs": [
+    "best-cardboard-spool-pla-brands-compatible-with-ams-feeders",
+    "how-spool-tare-weight-varies-by-brand-plastic-vs-cardboard-spools",
+    "how-to-use-leftover-50g150g-spool-ends-without-wasting-material"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Cardboard Spools Jam Multi-Material Feeders"
+    },
+    {
+      "type": "p",
+      "text": "Multi-material units like the Bambu Lab AMS drive the spool by spinning rubber rollers against the outer rim—not through the center hub. Raw cardboard rims create three expensive headaches: dented edges from shipping cause rhythmic hopping, bare paper loses traction on rubber rollers during fast retractions, and paper fibers shed directly into planetary gearboxes."
+    },
+    {
+      "type": "p",
+      "text": "When a spool slips during a color change at 2:00 AM, the printer pauses for hours—or worse, tangles filament inside the buffer—costing you a missed morning ship deadline and $3–$8 in wasted purge towers."
+    },
+    {
+      "type": "table",
+      "caption": "Cardboard Spool Fix Comparison: Time, Cost & Reliability",
+      "headers": ["Fix Method", "Setup Time / Spool", "Material Cost / Spool", "Roller Grip", "Best For"],
+      "rows": [
+        ["Sealed-edge brand (factory glue/plastic)", "0 sec", "$0.00", "High", "Production farms"],
+        ["Printed snap-on rim rings (~28g pair)", "30 sec (reusable)", "$0.55 once (reused)", "High (check lid clearance)", "Standard 200mm spools"],
+        ["Black vinyl electrical tape wrap", "45 sec", "$0.08", "Very High", "Dented or odd-width rims"],
+        ["Full respooling onto plastic reel", "6–10 min", "$0.00 (uses spare reel)", "Perfect", "Crushed spools only"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Respooling Every Cardboard Reel Destroys Labor Margin"
+    },
+    {
+      "type": "p",
+      "text": "Even with a drill-powered respooler, transferring 1kg of filament takes 6 to 10 minutes of hands-on time (plus tension risk if you wind too loosely). At $24/hour shop labor, respooling adds $2.40–$4.00 per kg—wiping out the savings of a $16/kg budget cardboard spool. Save respooling strictly for badly crushed flanges."
+    },
+    {
+      "type": "callout",
+      "title": "Watch Lid Clearance on Snap-On Rings",
+      "text": "Some printed rim rings add 3mm–4mm to total spool diameter, causing the spool to rub against the closed AMS lid when full. Vinyl electrical tape adds less than 0.4mm and never rubs.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "30-Second Workshop Fix Before Loading"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Inspect both flanges on a flat bench",
+          "text": "Roll the spool across your desk; if one corner is visibly bent, straighten it by hand or respool immediately."
+        },
+        {
+          "name": "Wrap a single taut layer of vinyl electrical tape",
+          "text": "Run 3/4-inch vinyl tape around the outer rim with 3mm folded inward so the rubber roller grips smooth PVC instead of raw paper."
+        },
+        {
+          "name": "Add a center-hub weight for the last 200g",
+          "text": "When a cardboard spool drops below 250g remaining, drop a printed 120g desiccant pod inside the center hub so retractions do not lift the light reel off the rollers."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do all cardboard spools shed dust in an AMS?",
+      "a": "No. Brands like Polymaker and newer Overture batches coat or seal their cardboard edges, which cuts dust dramatically. Uncoated budget cardboard rims still benefit from vinyl tape."
+    },
+    {
+      "q": "Can cardboard spools absorb moisture and throw off my scale?",
+      "a": "Yes—cardboard absorbs 5g–12g of ambient moisture in humid garages, which can fool you into thinking you have 10g more filament left than you actually do."
+    },
+    {
+      "q": "Is masking tape okay instead of vinyl electrical tape?",
+      "a": "No. Paper masking tape still frays and lacks tack on rubber drive rollers. Use smooth PVC electrical tape or reusable PETG rim adapters."
+    }
+  ]
+}

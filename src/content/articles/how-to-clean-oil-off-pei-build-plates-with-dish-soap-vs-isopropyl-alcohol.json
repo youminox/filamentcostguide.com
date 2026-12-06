@@ -1,0 +1,84 @@
+{
+  "id": 274,
+  "slug": "how-to-clean-oil-off-pei-build-plates-with-dish-soap-vs-isopropyl-alcohol",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How to Clean Oil Off PEI Build Plates with Dish Soap vs Isopropyl Alcohol",
+  "metaTitle": "Cleaning PEI Build Plates: Dish Soap vs Isopropyl Alcohol",
+  "metaDescription": "Why 99% IPA only smears finger oils around on PEI plates—and when warm water and Dawn dish soap are required to stop PLA corner warping.",
+  "primaryKeyword": "cleaning pei bed dish soap vs ipa",
+  "excerpt": "Wiping with isopropyl alcohol between prints seems convenient, until invisible skin oils build up and pop a $25 PLA batch off the bed. Here is the right cleaning split.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-clean-oil-off-pei-build-plates-with-dish-soap-vs-isopropyl-alcohol.webp",
+  "imageAlt": "Textured gold PEI spring steel plate being washed under warm sink water with blue dish soap next to a bottle of 99% isopropyl alcohol",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-textured-smooth-pei-build-plates-for-zero-scrap-first-layers",
+  "relatedSlugs": [
+    "best-textured-smooth-pei-build-plates-for-zero-scrap-first-layers",
+    "how-textured-pei-plates-eliminate-first-layer-failures-on-batch-runs",
+    "using-pva-glue-stick-as-a-release-agent-for-petg-on-smooth-pei"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Isopropyl Alcohol Fails Against Fingerprints"
+    },
+    {
+      "type": "p",
+      "text": "Isopropyl alcohol (IPA) is great for wiping away light dust or PLA sugar residue between runs, but it is a poor surfactant for human skin oils (sebum). When you spray IPA on a PEI plate and wipe with a paper towel, you mostly dissolve and spread a microscopic film of grease evenly across the entire build surface. Over 10–15 prints, that invisible film causes sudden first-layer curling on a plate that 'looked clean.'"
+    },
+    {
+      "type": "table",
+      "caption": "Dish Soap vs. 99% IPA for PEI Build Plate Maintenance",
+      "headers": ["Cleaner", "Removes Skin Oil?", "Removes PVA Glue?", "Workshop Frequency", "Cost Per Wash"],
+      "rows": [
+        ["Warm Water + Plain Dish Soap (Dawn)", "Yes (surfactant emulsifies grease)", "Yes (dissolves instantly)", "Every 10–15 prints (or after touching bed)", "~$0.02"],
+        ["91%–99% Isopropyl Alcohol", "Poor (mostly smears oil)", "No (turns gummy)", "Quick dust wipe between clean runs", "~$0.08"],
+        ["Acetone (Smooth PEI ONLY)", "Yes + strips oxidation", "Yes", "Once every 6 months on smooth PEI only", "~$0.12 (Ruins textured PEI!)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 90-Second Sink Wash That Restores Factory Grip"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Use warm water and unscented blue dish soap",
+          "text": "Avoid moisturizing hand soaps or 'lotions'—they leave behind glycerin and silicone conditioners that kill adhesion."
+        },
+        {
+          "name": "Scrub gently with a clean non-scratch sponge",
+          "text": "Work soapy lather across both sides of the spring steel plate for 20 seconds, then rinse thoroughly under hot running water."
+        },
+        {
+          "name": "Dry with a lint-free microfiber towel holding ONLY the edges",
+          "text": "Never touch the print zone with bare fingers after drying—handle the plate strictly by the front tabs."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Use Acetone on Powder-Coated Textured PEI",
+      "text": "Acetone dissolves and crazes the powder-coated PEI binder, causing the textured finish to flake off within weeks. Stick strictly to dish soap and water for textured plates.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use 70% isopropyl alcohol instead of 99%?",
+      "a": "70% IPA works for light dust wipes, though it evaporates slower. Neither 70% nor 99% replaces a proper dish soap wash when oil is present."
+    },
+    {
+      "q": "Why did my PLA stop sticking right after I printed PETG on the same PEI plate?",
+      "a": "PETG leaves behind tiny invisible glycol/polymer residues that repel PLA. Always wash the plate with hot dish soap and water when switching from PETG back to PLA."
+    },
+    {
+      "q": "Should I wear nitrile gloves when handling build plates in a print farm?",
+      "a": "For high-volume shops, keeping a box of $0.08 nitrile gloves—or simply grabbing plates only by the front corner tabs—prevents 90% of oil-related first-layer failures."
+    }
+  ]
+}

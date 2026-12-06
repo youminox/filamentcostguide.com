@@ -1,0 +1,97 @@
+{
+  "id": 293,
+  "slug": "step-by-step-guide-to-sanding-priming-and-painting-pla-cosplay-props",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "Step-by-Step Guide to Sanding, Priming, and Painting PLA Cosplay Props",
+  "metaTitle": "Sanding, Priming & Painting PLA Cosplay Props (Pro Workflow)",
+  "metaDescription": "Turn raw layer-lined PLA armor and helmets into automotive-grade painted props. Follow our 6-step wet-sanding, filler-primer, and clear-coat guide.",
+  "primaryKeyword": "how to sand prime paint pla cosplay",
+  "excerpt": "Raw PLA layer lines show right through regular spray paint. Here is the exact 6-step cosplay finishing sequence—plus supply costs per helmet.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/step-by-step-guide-to-sanding-priming-and-painting-pla-cosplay-props.webp",
+  "imageAlt": "3D printed PLA cosplay helmet half-coated in gray automotive filler primer beside wet-dry sandpaper and spray cans",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+  "relatedSlugs": [
+    "best-wetdry-sandpaper-and-foam-sponges-for-smoothing-pla",
+    "why-dry-sanding-pla-melts-layer-lines-and-clogs-sandpaper",
+    "filler-primer-vs-uv-resin-coating-which-smooths-large-prints-faster"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 6-Step Automotive-Grade Finishing Pipeline"
+    },
+    {
+      "type": "p",
+      "text": "Skipping straight from a raw 0.20mm PLA print to metallic spray paint is the fastest way to highlight every layer line and seam. Achieving a smooth, screen-accurate cosplay prop requires building up high-build primer and sanding down the peaks—not trying to sand bare PLA completely flat."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Knock down rough ridges with 120–180 grit wet/dry paper",
+          "text": "Wet-sand only the worst stair-stepping on dome tops and seam welds. Keep water flowing so friction never softens the PLA."
+        },
+        {
+          "name": "Fill seams and support scars with glazing spot putty",
+          "text": "Press a thin layer of Bondo Glazing & Spot Putty into glue joints, wait 30 minutes, and wet-sand flush with 220 grit."
+        },
+        {
+          "name": "Spray 2–3 medium coats of high-build filler primer",
+          "text": "Use automotive sandable filler primer (like Rust-Oleum 2-in-1 Filler & Sandable) in a well-ventilated space with an organic-vapor respirator."
+        },
+        {
+          "name": "Wet-sand the primer with 320 then 400 grit",
+          "text": "Sand until low spots stay gray and high spots barely peek through. Repeat a light primer coat if any layer lines remain."
+        },
+        {
+          "name": "Apply base color coats (plus weathering if desired)",
+          "text": "Lay 2–3 light mist coats 10 minutes apart rather than one heavy wet coat that runs."
+        },
+        {
+          "name": "Lock it in with 2 coats of matte, satin, or 2K gloss clear coat",
+          "text": "Clear coat protects paint from convention handling and unifies the sheen across different paint brands."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Supply & Labor Cost Breakdown Per Helmet"
+    },
+    {
+      "type": "table",
+      "caption": "Typical US Supply & Labor Breakdown for One Full-Size PLA Helmet",
+      "headers": ["Cost Category", "Consumables Used", "Estimated US Cost"],
+      "rows": [
+        ["Wet/Dry Sandpaper & Foam Sponges", "120, 220, 400, 600 grit sheets", "$6.00 – $9.00"],
+        ["Putty & High-Build Filler Primer", "Spot putty + 1.5 cans primer", "$14.00 – $18.00"],
+        ["Color Base + Clear Coat", "1 can base + 1 can clear", "$16.00 – $22.00"],
+        ["Hands-On Finishing Labor", "3.5 – 5.5 hours @ $35/hr", "$122.50 – $192.50"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Watch Out for Hot Cars and Summer Cons",
+      "text": "Dark-painted PLA helmets absorb sunlight quickly and warp above 55C (131F). For outdoor props or commissions shipped to southern US states, print in PETG or ASA—or warn customers never to leave PLA props in a parked car.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What grit should I stop at before spraying color paint?",
+      "a": "For solid matte or satin finishes, stopping at 400-grit wet sanding on primer is ideal. For mirror-chrome or high-gloss metallic paints, wet-sand primer up to 800–1000 grit."
+    },
+    {
+      "q": "Can I skip filler primer if I print at 0.12mm layer height?",
+      "a": "Printing at 0.12mm cuts sanding time in half, but you still need at least one coat of primer so acrylic or enamel spray paint bonds evenly and hides faint Z-seams."
+    },
+    {
+      "q": "How long should filler primer dry before wet sanding?",
+      "a": "Wait at least 60–90 minutes in dry 70F shop air (longer in humid weather). If the primer gums up your sandpaper into little balls, let it cure another hour."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": 122,
+  "slug": "how-to-price-functional-replacement-parts-vs-decorative-gifts",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Price Functional Replacement Parts vs Decorative Gifts",
+  "metaTitle": "Pricing Functional Replacement Parts vs Decorative 3D Prints",
+  "metaDescription": "Value-based pricing for 3D printing: why a 20g discontinued appliance gear sells for $24 while a 120g decorative vase struggles at $22.",
+  "primaryKeyword": "pricing functional vs decorative 3d prints",
+  "excerpt": "A 20g discontinued dishwasher clip saves a homeowner $250, while a 120g desk planter competes with Target. Here is how to price by value, not just grams.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-functional-replacement-parts-vs-decorative-gifts.webp",
+  "imageAlt": "White lightbox studio showing a functional PETG replacement gear next to a matte PLA decorative planter",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-lightboxes-and-studio-kits-for-photographing-paid-3d-prints",
+  "relatedSlugs": [
+    "best-lightboxes-and-studio-kits-for-photographing-paid-3d-prints",
+    "how-to-price-b2b-prototype-runs-for-local-us-machine-shops",
+    "how-to-charge-for-cad-design-and-stl-modification-time"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Cost-Plus Floor vs Value-Based Ceiling"
+    },
+    {
+      "type": "p",
+      "text": "Cost-plus math (filament + power + machine + labor + margin) tells you the lowest price you can afford to accept. It should never cap what you charge when your part solves an expensive problem. Functional replacement parts and decorative gifts sit in completely different buyer mindsets."
+    },
+    {
+      "type": "table",
+      "caption": "Value-Based Pricing Comparison: Functional Part vs Decorative Gift",
+      "headers": ["Attribute", "Functional Replacement Part (e.g., RV Latch / Tool Mount)", "Decorative Gift (e.g., Geometric Planter / Figurine)"],
+      "rows": [
+        ["Typical Weight & Cost", "25g PETG/ASA (~$3.50 landed)", "120g Matte/Silk PLA (~$6.50 landed)"],
+        ["What Buyer Compares Against", "$90 OEM assembly or $250 repair tech", "$15–$25 Amazon / Target decor"],
+        ["Price Sensitivity", "Low (needs exact fit & durability)", "High (aesthetic impulse buy)"],
+        ["Realistic US Selling Price", "$18–$34 per part (75%–85% margin)", "$18–$28 per item (45%–55% margin)"],
+        ["Key Selling Asset", "Dimensional fit, heat resistance, strength", "Studio lightbox photos, clean layer finish"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Capture Higher Margins on Both Categories"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "For Functional Parts: Highlight material specs ('Printed in UV-stable ASA with 5 perimeters & 40% gyroid infill—won't soften in a hot car like PLA'), include stainless hardware if needed, and price by problem solved.",
+        "For Decorative Gifts: Invest in a clean tabletop lightbox so matte/silk textures pop, sell multi-piece sets to raise average order value ($32–$48), and use 0.6mm nozzles on larger planters to slash machine hours."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Underprice Niche Replacement Parts",
+      "text": "If you are the only shop selling a discontinued 1998 camper awning bracket or coffee-grinder collar, pricing it at $9.99 instead of $24.99 doesn't double your sales—it just cuts your profit per buyer in half.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why can I charge more for a small functional 3D print than a large vase?",
+      "a": "Because a functional replacement part saves the buyer from replacing an expensive appliance, tool, or vehicle assembly, whereas decorative prints compete directly with mass-produced retail decor."
+    },
+    {
+      "q": "What infill and wall count should I use for paid functional parts?",
+      "a": "Use 4 to 6 perimeters (walls) and 25%–45% gyroid or cubic infill in PETG, ASA, or Tough PLA+—wall count adds far more strength than 100% infill."
+    },
+    {
+      "q": "Do better product photos really let me charge more for decorative 3D prints?",
+      "a": "Yes. Clean, evenly lit lightbox photos showing zero stringing and crisp layer lines consistently support 20%–35% higher Etsy prices than cluttered workbench snapshots."
+    }
+  ]
+}

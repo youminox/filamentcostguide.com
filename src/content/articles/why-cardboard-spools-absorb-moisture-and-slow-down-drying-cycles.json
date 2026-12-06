@@ -1,0 +1,82 @@
+{
+  "id": 235,
+  "slug": "why-cardboard-spools-absorb-moisture-and-slow-down-drying-cycles",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Why Cardboard Spools Absorb Moisture and Slow Down Drying Cycles",
+  "metaTitle": "Why Cardboard Spools Slow Down Filament Drying Cycles (2026)",
+  "metaDescription": "Cardboard filament spools hold 8%–12% moisture by weight and off-gas into your dryer and dry box. See the drying-time math and AMS workarounds.",
+  "primaryKeyword": "cardboard spool moisture absorption",
+  "excerpt": "A 200g cardboard spool can hold 15g–22g of hidden water—more than the filament itself—doubling your dryer runtime and saturating desiccant.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-cardboard-spools-absorb-moisture-and-slow-down-drying-cycles.webp",
+  "imageAlt": "Cardboard filament spool next to a plastic spool on a digital scale inside a 3D printing workshop with silica gel packets",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-4-spool-filament-dryers-for-small-print-farms",
+  "relatedSlugs": [
+    "best-4-spool-filament-dryers-for-small-print-farms",
+    "how-to-weigh-a-spool-before-and-after-drying-to-measure-water-loss",
+    "preventing-vacuum-bag-pinholes-when-storing-sharp-cardboard-spool-edges"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Sponge Holding Your Filament"
+    },
+    {
+      "type": "p",
+      "text": "Eco-friendly cardboard spools from brands like OVERTURE, Polymaker, and ELEGOO cut plastic waste, but uncoated kraft paperboard is far more hygroscopic than PLA or PETG. In a 60% RH workshop, a 200g cardboard spool core and flanges absorb 12g to 20g of water—more than double the moisture held by a 1kg roll of wet PETG."
+    },
+    {
+      "type": "table",
+      "caption": "Moisture Load & Drying Impact: Plastic vs. Cardboard Spools",
+      "headers": ["Spool Material", "Empty Spool Weight", "Water Held at 60% RH", "Extra Drying Time Needed", "Desiccant Drain in Dry Box"],
+      "rows": [
+        ["Injection-Molded Plastic (ABS/PC)", "180g–230g", "<0.5g", "0 hours (baseline)", "Minimal"],
+        ["Uncoated Cardboard Spool", "150g–210g", "12g–20g", "+2 to 4 hours per cycle", "High (saturates beads 2x faster)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Your Dryer Takes Longer With Cardboard"
+    },
+    {
+      "type": "p",
+      "text": "When you place a cardboard-spooled PETG roll into a dryer at 65°C, the heater has to evaporate water out of both the plastic filament and the porous cardboard flanges. Worse, if you pull the spool out after a short 3-hour cycle while the cardboard core is still damp, that trapped cardboard moisture migrates back into the inner filament wraps inside your storage bin."
+    },
+    {
+      "type": "callout",
+      "title": "Don't Trust Scale Weight Alone on Cardboard Spools",
+      "text": "When weighing a cardboard spool before and after drying, 70%–80% of the gram loss you measure comes from the cardboard drying out, not the filament. Always run the full 6-hour vented cycle for PETG or TPU on cardboard.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "3 Ways Print Farms Manage Cardboard Spools"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Add +2 hours to standard drying presets whenever drying PETG, TPU, or Nylon wound on cardboard.",
+        "Use 4-spool dryers with active exhaust fans so steam from the cardboard leaves the chamber immediately.",
+        "Snap printed plastic edge rings onto cardboard rims if feeding in a Bambu AMS—this also prevents cardboard dust from clogging rollers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I respool filament off cardboard onto plastic spools?",
+      "a": "Only if you print high-temp Nylon or run a multi-material unit that jams on worn cardboard edges. For PLA and PETG, adding 2 extra hours in a vented dryer is faster than respooling."
+    },
+    {
+      "q": "Is it safe to dry cardboard spools at 70°C or 80°C?",
+      "a": "Yes. Cardboard does not ignite until well above 200°C, and 70°C–80°C filament dryers are completely safe for paperboard cores and glue."
+    },
+    {
+      "q": "Why do my silica gel beads turn green faster with cardboard spools?",
+      "a": "If the cardboard wasn't fully dried alongside the filament, the damp paperboard acts like a wet sponge inside your airtight bin, forcing your silica gel to absorb that water."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": 259,
+  "slug": "why-hardened-steel-nozzles-need-5c-to-10c-higher-temperature",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "Why Hardened Steel Nozzles Need +5C to +10C Higher Temperature",
+  "metaTitle": "Why Hardened Steel Nozzles Need +5°C to +10°C Higher Temps",
+  "metaDescription": "Hardened steel conducts heat 4x slower than brass. Learn why your thermistor reads 210°C while the tip is cooler—and how to tune your temperature offset.",
+  "primaryKeyword": "hardened steel nozzle temperature offset",
+  "excerpt": "Swapped to a hardened steel nozzle and suddenly got weak layers or matte streaks? Your thermistor is reading the heater block, not the cooler steel tip.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/why-hardened-steel-nozzles-need-5c-to-10c-higher-temperature.webp",
+  "imageAlt": "Hotend assembly with a black hardened steel nozzle and silicone sock next to an infrared thermometer on a 3D printer workbench",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments",
+  "relatedSlugs": [
+    "best-hardened-steel-nozzles-for-matte-glow-and-carbon-filaments",
+    "brass-vs-hardened-steel-vs-tungsten-carbide-nozzle-cost-per-1000-hours",
+    "why-printing-too-fast-creates-weak-matte-layer-bonds-on-functional-parts"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Thermal Conductivity Gap Between Brass and Steel"
+    },
+    {
+      "type": "p",
+      "text": "Your printer's thermistor sits inside the aluminum or copper heater block—not at the tip of the nozzle. Brass transfers heat from the block to the filament at roughly 109 W/m·K, keeping the melt zone close to the set temperature. Hardened steel conducts heat at only 20–26 W/m·K (roughly four to five times slower). As cool 1.75mm filament rushes through at 12–18 mm3/s, it pulls heat out of the steel tip faster than the block can replenish it."
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Temperature Offsets When Switching from Brass to Hardened Steel",
+      "headers": ["Filament", "Standard Brass Temp", "Hardened Steel Starting Temp", "Max Flow Adjustment"],
+      "rows": [
+        ["PLA / PLA+", "205°C–210°C", "215°C–220°C (+10°C)", "Reduce max flow by ~15%"],
+        ["PETG", "235°C–240°C", "245°C–250°C (+8°C to +10°C)", "Reduce max flow by ~15%"],
+        ["ABS / ASA", "250°C–260°C", "258°C–268°C (+8°C)", "Keep fan low; verify gloss"],
+        ["PA6-CF (Nylon)", "280°C–290°C", "285°C–295°C (+5°C to +8°C)", "Cap at 10–12 mm3/s"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Dial In Your Exact Steel Nozzle Offset in 15 Minutes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Run a PID autotune with the silicone sock installed",
+          "text": "Steel cools differently under part-cooling airflow; always keep a silicone sock on the heater block and run a 220°C–250°C PID tune."
+        },
+        {
+          "name": "Print a quick temperature tower from +0°C to +15°C",
+          "text": "Look for the lowest step where glossy filaments regain their uniform sheen and snap-test layers do not delaminate cleanly."
+        },
+        {
+          "name": "Save a dedicated slicer filament profile",
+          "text": "Name it 'PETG - Hardened 0.4mm' so your team never accidentally prints a steel-equipped machine on a brass profile."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Do Not Forget the Silicone Sock",
+      "text": "Printing with a bare heater block and a hardened steel nozzle lets the part-cooling fan chill the tip by another 5°C–8°C, causing sudden clogs on high-speed overhangs.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will raising my PLA temperature to 220°C for hardened steel cause stringing?",
+      "a": "Usually no, because the actual molten plastic leaving the steel tip is still around 208°C–212°C. If you see slight oozing on slow travel moves, increase retraction by 0.2mm."
+    },
+    {
+      "q": "Do copper-plated or bi-metal hardened nozzles need the same +10°C bump?",
+      "a": "Bi-metal nozzles (copper body with a hardened steel insert tip) transfer heat much better than solid steel and typically only need +3°C to +5°C."
+    },
+    {
+      "q": "Can I use a hardened steel nozzle without changing temperature if I print slowly?",
+      "a": "At very low speeds (under 40 mm/s or 4 mm3/s), the filament spends longer in the melt zone, so a +5°C bump is often enough."
+    }
+  ]
+}

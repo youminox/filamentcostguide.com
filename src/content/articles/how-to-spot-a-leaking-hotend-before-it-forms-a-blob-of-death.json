@@ -1,0 +1,88 @@
+{
+  "id": 284,
+  "slug": "how-to-spot-a-leaking-hotend-before-it-forms-a-blob-of-death",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How to Spot a Leaking Hotend Before It Forms a Blob of Death",
+  "metaTitle": "Spot a Leaking 3D Printer Hotend Before a Blob of Death",
+  "metaDescription": "A $0.50 nozzle gap can destroy a $65 hotend overnight. Learn the 4 early warning signs of a hotend leak and the hot-tighten torque fix.",
+  "primaryKeyword": "prevent hotend blob of death",
+  "excerpt": "Hotend blobs rarely happen out of nowhere—they start as tiny amber drips above the heater block. Catching them early saves $65+ in parts and downtime.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-spot-a-leaking-hotend-before-it-forms-a-blob-of-death.webp",
+  "imageAlt": "Technician inspecting a 3D printer heater block and silicone sock with a flashlight for early filament seepage",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-torque-wrenches-for-safe-hotend-nozzle-swaps",
+  "relatedSlugs": [
+    "best-torque-wrenches-for-safe-hotend-nozzle-swaps",
+    "how-to-swap-a-hotend-nozzle-without-stripping-threads-or-leaking",
+    "heat-creep-explained-why-bi-metal-heatbreaks-prevent-overnight-jams"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The $65 Cost of Skipping a 2-Minute Hot-Tighten"
+    },
+    {
+      "type": "p",
+      "text": "When a 3D printer encases its heater block, thermistor wires, and fan shroud in a solid walnut-sized mass of cooled PLA or PETG—the dreaded \"blob of death\"—the repair bill adds up fast. Even if you salvage the heat sink, you typically lose a $12 thermistor, a $15 heater cartridge, and 2–3 hours of bench labor worth $70+ in lost production."
+    },
+    {
+      "type": "p",
+      "text": "Over 80% of blobs trace back to a microscopic gap between the nozzle's rear shoulder and the heatbreak inside the heater block, usually after a cold nozzle swap."
+    },
+    {
+      "type": "h2",
+      "text": "4 Early Warning Signs of a Leaking Hotend"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Amber or dark brown crust on top of the heater block: Filament seeping out of the top heatbreak threads pools and cooks on the aluminum block.",
+        "Burnt plastic smell during the first 10 minutes of a print: Freshly oozing plastic bakes at 220C–250C long before it drips onto the bed.",
+        "Random dark burnt zits embedded in light-colored prints: Seepage creeps down the outside of the nozzle and drops onto your customer's white PLA part.",
+        "Silicone sock bulging or slipping downward: Molten plastic trapped inside the sock pushes it off the block."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Early Leak Catch vs Full Blob of Death (US Workshop Cost Comparison)",
+      "headers": ["Scenario", "Replacement Parts", "Bench Labor", "Lost Print Revenue", "Total Impact"],
+      "rows": [
+        ["Caught Early (Hot-Tighten Fix)", "$0.00", "10 min ($5.00)", "$0.00", "$5.00"],
+        ["Full Blob (Heater + Thermistor Torn)", "$28–$45", "90 min ($45.00)", "$25–$60", "$98–$150"],
+        ["Full Hotend Assembly Swap", "$55–$85", "30 min ($15.00)", "$25–$60", "$95–$160"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "The Nozzle-Against-Block Mistake",
+      "text": "Your nozzle hex shoulder must NEVER sit flush against the bottom of the heater block. Leave a 0.5mm–1.0mm visible gap so you know the nozzle is tightening hard against the internal heatbreak face—not bottoming out on aluminum.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "Weekly 30-Second Pre-Flight Check"
+    },
+    {
+      "type": "p",
+      "text": "Before launching an overnight batch, pull the silicone sock down slightly when the hotend is cool and shine a flashlight above the heater block. If the threads are dry and clean, you are safe to run unattended."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a blob of death happen on unified Bambu-style or Revo nozzles?",
+      "a": "Unified heatbreak-nozzle assemblies cannot leak at the internal thread joint, which eliminates internal seepage blobs. However, a detached print sticking to the nozzle tip can still back up into a external blob if bed adhesion fails."
+    },
+    {
+      "q": "What torque should I use when hot-tightening a V6 nozzle?",
+      "a": "Use a 1.5 Nm to 2.0 Nm preset torque wrench at 250C while holding the heater block steady with an adjustable wrench. Never over-torque cold."
+    },
+    {
+      "q": "How do I safely remove a mild blob without snapping the thermistor?",
+      "a": "Heat the hotend to 180C (for PLA) or 210C (for PETG) until the core softens, then gently peel the mass away with needle-nose pliers while avoiding the thin white or red thermistor leads."
+    }
+  ]
+}

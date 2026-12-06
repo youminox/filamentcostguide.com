@@ -1,0 +1,84 @@
+{
+  "id": 226,
+  "slug": "how-to-tell-if-pla-has-absorbed-too-much-moisture-before-printing",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How to Tell If PLA Has Absorbed Too Much Moisture Before Printing",
+  "metaTitle": "Signs of Wet PLA Filament: 5 Tests Before You Hit Print",
+  "metaDescription": "Spot wet PLA filament before wasting machine hours: learn the bend-snap test, purge-pop test, surface sheen check, and hygrometer thresholds.",
+  "primaryKeyword": "signs of wet pla filament",
+  "excerpt": "Don't wait until hour 4 of a paid job to discover your PLA is damp. These five 30-second workshop checks catch wet spools before they hit the build plate.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-tell-if-pla-has-absorbed-too-much-moisture-before-printing.webp",
+  "imageAlt": "Hands performing the 180-degree bend snap test on brittle wet PLA filament beside a mini digital hygrometer reading 58% RH",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-mini-digital-hygrometers-for-monitoring-filament-dry-boxes",
+  "relatedSlugs": [
+    "how-wet-filament-ruins-margins-stringing-blobs-and-brittle-snap",
+    "why-brand-new-vacuum-sealed-filament-spools-sometimes-arrive-wet",
+    "best-mini-digital-hygrometers-for-monitoring-filament-dry-boxes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Catching Wet PLA Early Saves $10–$25 Per Job"
+    },
+    {
+      "type": "p",
+      "text": "PLA is far more forgiving than Nylon or PETG, which lures many US workshops into leaving PLA spools out on open racks for months. Over time—especially when summer workshop humidity crosses 50% RH—PLA absorbs moisture and undergoes slow hydrolysis. Catching a compromised spool in 30 seconds before slicing prevents mid-print snaps and fuzzy, string-covered client parts."
+    },
+    {
+      "type": "table",
+      "caption": "5-Point Pre-Print Wet PLA Diagnostic Checklist",
+      "headers": ["Quick Check", "Dry PLA Behavior", "Wet / Degraded PLA Sign", "Action to Take"],
+      "rows": [
+        ["180° Bend Test (Tip)", "Bends sharply & turns white at crease", "Snaps cleanly like dry pasta", "Dry 4–5 hrs @ 48°C; trim outer brittle loop"],
+        ["Purge-Line Sound", "Silent, smooth extrusion", "Faint popping, crackling, or sizzling", "Halt job; dry spool immediately"],
+        ["Extruded Strand Look", "Smooth, uniform diameter & sheen", "Tiny bubbles, matte/fuzzy texture, steam", "Dry spool 5 hrs @ 48°C"],
+        ["Storage Box Hygrometer", "15%–25% RH", "Above 35%–40% RH for >2 weeks", "Recharge silica & run 4-hr refresh dry"],
+        ["First-Layer / Skirt", "Crisp, flat lines", "Fine spiderweb wisps & nozzle boogers", "Swap to dry spool before main part"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 180-Degree Bend Test: What It Tells You (and Its Limit)"
+    },
+    {
+      "type": "p",
+      "text": "Take the first 4 inches of filament off the spool and bend it sharply into a tight U-turn. Fresh, dry PLA flexes and creases white without breaking. If it snaps with a sharp 'click,' the outer wraps have suffered moisture embrittlement—often caused by sitting tensioned inside a Bowden tube or open humid air. Sometimes snapping off the outer 2–3 meters reaches flexible filament underneath; if it still snaps, run a 48°C drying cycle."
+    },
+    {
+      "type": "callout",
+      "title": "Monitor Storage RH, Not Just Print Defects",
+      "text": "A $2.50 mini digital hygrometer inside every dry box or tote gives you an early warning weeks before stringing appears. When a box climbs from 18% RH to 30% RH, swap in fresh silica gel beads.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "When to Dry vs. When to Demote a Spool to Internal Jigs"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "If drying at 48°C for 5 hours restores flexibility and eliminates purge-line popping, the spool is 100% cleared for paid customer parts.",
+        "If an old 2-year-old PLA spool stays brittle and snaps even after drying, its polymer chains are permanently degraded—demote it to shop jigs or test prototypes so it never breaks inside an overnight AMS/Bowden run."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what humidity does PLA start absorbing too much moisture?",
+      "a": "PLA stays stable for months below 30% RH. Once ambient workshop humidity stays above 45%–55% RH for several weeks, exposed PLA spools begin showing stringing and brittle outer wraps."
+    },
+    {
+      "q": "Why does PLA sometimes snap while sitting idle in my printer overnight?",
+      "a": "Being held bent inside a PTFE Bowden tube puts constant mechanical stress on the filament. When moisture weakens the polymer's outer surface, that tension causes a clean overnight snap."
+    },
+    {
+      "q": "Are cheap mini digital hygrometers accurate enough for filament boxes?",
+      "a": "Most budget LCD hygrometers are accurate within ±3% to ±5% RH—plenty accurate for knowing whether your storage box is at 18% RH (safe) or 45% RH (needs fresh desiccant)."
+    }
+  ]
+}

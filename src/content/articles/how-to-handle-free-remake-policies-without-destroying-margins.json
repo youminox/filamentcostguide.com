@@ -1,0 +1,76 @@
+{
+  "id": 115,
+  "slug": "how-to-handle-free-remake-policies-without-destroying-margins",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Handle Free Remake Policies Without Destroying Margins",
+  "metaTitle": "3D Printing Remake & Refund Policies Without Destroying Margins",
+  "metaDescription": "Protect your US 3D print shop from costly customer-error reprints. Learn when to offer free remakes, how to fund a 6% warranty reserve, and clear STL terms.",
+  "primaryKeyword": "3d printing remake refund policy",
+  "excerpt": "A single free remake on a $45 custom print can wipe out the profit from three good orders. Here is how to write a fair remake policy and budget for it.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-handle-free-remake-policies-without-destroying-margins.webp",
+  "imageAlt": "3D printed part under inspection with digital calipers beside a Wi-Fi monitoring camera in a US print shop",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-wi-fi-security-cameras-for-monitoring-overnight-paid-prints",
+  "relatedSlugs": [
+    "best-wi-fi-security-cameras-for-monitoring-overnight-paid-prints",
+    "how-to-charge-for-cad-design-and-stl-modification-time",
+    "how-to-calculate-3d-print-cost-complete-formula-for-us-makers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Difference Between Print Defects and Customer File Errors"
+    },
+    {
+      "type": "p",
+      "text": "Custom 3D printing has a unique return problem: unlike mass-produced retail goods, you cannot restock a custom-printed bracket. If you promise unconditional 'free remakes' without defining whose fault is covered, you will end up reprinting customer-supplied STL files that had wrong hole sizes."
+    },
+    {
+      "type": "table",
+      "caption": "Fair Remake & Refund Policy Matrix for US Print Shops",
+      "headers": ["Issue Type", "Who Pays for Remake?", "Recommended Shop Policy"],
+      "rows": [
+        ["Layer shift, delamination, or severe under-extrusion", "Your Shop (100% Free Remake)", "Reprint + ship free within 48 hours after photo verification"],
+        ["Shipping damage in transit", "Your Shop / Carrier Claim", "Send photo within 7 days; file USPS/UPS claim & ship replacement"],
+        ["Customer-supplied STL has wrong dimensions", "Customer (50%–75% Re-run Rate)", "Offer a discounted 're-run' price once they send corrected STL"],
+        ["Buyer changed mind on color or 'doesn't fit' after delivery", "No Refund on Custom Orders", "Clearly stated at checkout before printing begins"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Budget for Remakes So They Never Hurt Cash Flow"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Build a 5%–8% Warranty & Scrap Reserve into every quote's production cost.",
+        "Use a Wi-Fi camera and smart plug to catch spaghetti failures in the first 30 minutes instead of wasting 10 hours of filament.",
+        "Always snap a quick caliper + scale photo of finished custom parts before boxing—this stops false 'wrong size' disputes cold."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include a 2-Line STL Disclaimer on Every Invoice",
+      "text": "'Custom prints are manufactured to the exact geometry of your supplied STL/STEP file (±0.2mm FDM tolerance). Printing defects are replaced free; customer design or measurement revisions are billed at a discounted re-run rate.'",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I require customers to return defective 3D prints before sending a remake?",
+      "a": "Usually no. Asking a customer to mail back a $15 broken PLA part wastes $5 in return postage. Request 2 clear photos showing the defect (plus a ruler/caliper if dimensional) and ship the replacement."
+    },
+    {
+      "q": "What dimensional tolerance should I guarantee on FDM 3D prints?",
+      "a": "A realistic US workshop standard for calibrated desktop FDM printers is ±0.2mm (or ±0.3% on parts over 100mm). State this tolerance upfront so B2B clients don't expect ±0.02mm CNC precision."
+    },
+    {
+      "q": "Can I deny returns on custom 3D prints on Etsy?",
+      "a": "Yes. Etsy allows 'No returns or exchanges on custom or personalized items,' provided you still honor replacements for carrier damage or manufacturing defects."
+    }
+  ]
+}

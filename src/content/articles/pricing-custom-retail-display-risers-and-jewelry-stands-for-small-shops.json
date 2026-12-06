@@ -1,0 +1,89 @@
+{
+  "id": 384,
+  "slug": "pricing-custom-retail-display-risers-and-jewelry-stands-for-small-shops",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "Pricing Custom Retail Display Risers and Jewelry Stands for Small Shops",
+  "metaTitle": "Pricing 3D Printed Retail Display Risers & Stands (2026)",
+  "metaDescription": "How to quote custom 3D printed retail display risers, earring trees, and branded countertop stands for US boutiques, bakeries, and trade show booths.",
+  "primaryKeyword": "pricing 3d printed retail display stands",
+  "excerpt": "Boutiques and craft vendors need custom-sized risers that match their brand colors. Here is how to price B2B display runs with tiered volume discounts.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/pricing-custom-retail-display-risers-and-jewelry-stands-for-small-shops.webp",
+  "imageAlt": "Matte white and terracotta PLA 3D printed tiered retail display risers and earring stands on a US workshop bench",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-laser-engravers-to-pair-with-3d-printing-for-custom-signs",
+  "relatedSlugs": [
+    "best-laser-engravers-to-pair-with-3d-printing-for-custom-signs",
+    "pricing-custom-3d-printed-qr-code-wi-fi-and-payment-signs-for-cafes",
+    "how-to-price-custom-3d-printed-desk-nameplates-and-office-signs"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Small Shops Pay Well for Custom Display Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Generic clear acrylic risers on Amazon look sterile and rarely fit a boutique's exact shelf depth or brand palette. Candle makers, jewelers, and bakeries happily pay 3x–4x production cost for matte terracotta, sage green, or fluted white 3D printed risers sized to their exact jars or earring cards—plus a raised brand logo on the front lip."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US B2B Pricing Matrix for Retail Displays"
+    },
+    {
+      "type": "table",
+      "caption": "Custom Retail Riser & Stand Unit Economics (Matte PLA / PETG @ $0.024/g)",
+      "headers": ["Display Item", "Weight & Print Time", "Material + Power + Wear", "Setup / Packing", "Unit COGS", "B2B Quote (1–4 Units / 10+ Units)"],
+      "rows": [
+        ["Earring Card T-Stand (Weighted Base)", "55g / 1.5 hrs", "$1.32 + $1.16 = $2.48", "$1.75", "$4.23", "$14.00 / $10.50"],
+        ["3-Tier Candle / Skincare Riser", "240g / 4.8 hrs (0.6mm)", "$5.76 + $3.72 = $9.48", "$2.50", "$11.98", "$34.00 / $26.00"],
+        ["Custom Logo Ring Cone Set (5-Pack)", "110g / 2.9 hrs", "$2.64 + $2.25 = $4.89", "$2.25", "$7.14", "$24.00 / $18.00"],
+        ["Modular Pegboard Counter Spinner", "420g / 8.2 hrs", "$10.08 + $6.36 = $16.44", "$4.50", "$20.94", "$58.00 / $45.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Use Fuzzy Skin & 0.6mm Nozzles for Ceramic-Look Risers",
+      "text": "Enabling 'Fuzzy Skin' (0.15mm thickness, 0.4mm point distance) in your slicer with matte bone or stone PLA hides layer lines completely, making a $5 print look like a $40 slip-cast ceramic display.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Quote Custom Sizing & Logo Embossing"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Charge a One-Time Brand Setup Fee ($25)",
+          "text": "Converting a shop's SVG logo into a clean raised or recessed plaque takes 20–30 minutes. Bill $25 once on the first order and waive it on all future reorders."
+        },
+        {
+          "name": "Require 50% Deposit on Custom Color Spools",
+          "text": "If a boutique insists on a specific Pantone-adjacent filament color you do not stock, roll the full $25 spool purchase into their order deposit."
+        },
+        {
+          "name": "Offer Hybrid Wood/Acrylic + 3D Printed Kits",
+          "text": "Pair 3D printed riser legs ($3.20 COGS) with laser-cut walnut or frosted acrylic shelves to cut print time in half and command $45+ per display."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What filament looks best for boutique jewelry and candle displays?",
+      "a": "Matte PLA in bone white, charcoal, sage, and terracotta hides layer lines best under bright retail track lighting. For sunny storefront windows, switch to matte PETG or ASA so displays do not warp."
+    },
+    {
+      "q": "How much discount should I offer for a 10-piece boutique display order?",
+      "a": "A 20%–25% volume discount on 10+ identical risers works well because you eliminate per-order CAD setup and pack all 10 units into a single bulk shipping box."
+    },
+    {
+      "q": "How do I keep tall earring stands from tipping over in a breeze?",
+      "a": "Design a hollow base cavity and pause the print at 15% height to drop in a $0.35 steel fender washer or fill with plaster/sand before bridging the top."
+    }
+  ]
+}

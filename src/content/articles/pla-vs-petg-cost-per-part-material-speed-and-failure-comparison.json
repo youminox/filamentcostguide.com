@@ -1,0 +1,81 @@
+{
+  "id": 142,
+  "slug": "pla-vs-petg-cost-per-part-material-speed-and-failure-comparison",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "PLA vs PETG Cost Per Part: Material, Speed, and Failure Comparison",
+  "metaTitle": "PLA vs PETG Cost Per Part: Speed & Failure Math (2026)",
+  "metaDescription": "Compare true US workshop cost per part between PLA and PETG—including density differences, volumetric flow speed limits, drying power, and failure rates.",
+  "primaryKeyword": "pla vs petg cost comparison",
+  "excerpt": "PLA and PETG spools cost nearly the same per kilogram, yet PETG parts often cost 20%–35% more to produce once you factor speed, drying, and stringing.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/pla-vs-petg-cost-per-part-material-speed-and-failure-comparison.webp",
+  "imageAlt": "Side-by-side black PLA and PETG functional mounting brackets on a US workbench beside a filament dryer and digital gram scale",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-petg-filaments-for-functional-custom-brackets-and-mounts",
+  "relatedSlugs": [
+    "best-petg-filaments-for-functional-custom-brackets-and-mounts",
+    "how-to-calculate-filament-density-difference-between-pla-and-petg",
+    "how-much-does-1-gram-of-pla-filament-cost-in-2026"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Spool Price Is Only Half the Cost Difference"
+    },
+    {
+      "type": "p",
+      "text": "On Amazon, a 1kg spool of standard PLA ($18) and a 1kg spool of PETG ($20) look almost identical in cost—just $0.002 per gram apart. Yet when US print shops quote functional brackets, enclosures, or outdoor mounts in PETG at the same price as PLA, their hourly profit drops noticeably."
+    },
+    {
+      "type": "p",
+      "text": "Three workshop factors make PETG cost more per finished part: slightly higher density (~1.27 g/cm³ vs. 1.24 g/cm³), lower maximum volumetric flow speed (often 20%–35% slower than high-speed PLA), and mandatory filament drying + stringing cleanup."
+    },
+    {
+      "type": "table",
+      "caption": "Real Production Cost Comparison: Identical 80cm³ Mounting Bracket",
+      "headers": ["Production Variable", "Standard PLA+ ($19/kg)", "Functional PETG ($21/kg)", "Cost Impact"],
+      "rows": [
+        ["Part Weight (Density-Adjusted)", "99.2g ($1.88)", "101.6g ($2.13)", "+$0.25 material"],
+        ["Print Time (Flow-Limited)", "2.2 hrs (@ $2.50/hr = $5.50)", "2.9 hrs (@ $2.50/hr = $7.25)", "+$1.75 machine time"],
+        ["Pre-Print Drying + Bed Power (80°C vs 60°C)", "$0.08", "$0.22 (incl. 4 hr dryer)", "+$0.14 energy"],
+        ["Post-Processing (Strings / Brims)", "1 min ($0.50)", "3 min ($1.50)", "+$1.00 labor"],
+        ["Scrap Buffer (4% PLA vs 8% PETG)", "$0.32", "$0.89", "+$0.57 risk"],
+        ["Total Workshop Cost", "$8.28", "$11.99", "+44.8% higher cost"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to Default to PLA vs. When PETG Is Mandatory"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Choose PLA / PLA+ for indoor desk organizers, decor, board game inserts, and retail gifts where stiffness and crisp overhangs matter most.",
+        "Choose PETG for automotive interior clips, outdoor brackets, electronics enclosures near warm power supplies, or snap-fit parts that need flex without snapping."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Charge a 25%–35% PETG Upcharge on Custom Quotes",
+      "text": "Because PETG ties up your printer longer, consumes higher bed wattage, and needs dry-box discipline, always apply a 1.25x–1.35x material/machine multiplier over your standard PLA quote.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is PETG always slower to print than PLA?",
+      "a": "Yes, for reliable layer adhesion and clean bridging. Most PETG prints best at 12–16 mm³/s volumetric flow, whereas modern high-speed PLA+ easily hits 22–28 mm³/s."
+    },
+    {
+      "q": "Does PETG ruin PEI build plates?",
+      "a": "PETG can bond too aggressively to smooth PEI or bare glass and tear chunks out of the surface. Use a textured PEI sheet or apply a light layer of glue stick as a release agent."
+    },
+    {
+      "q": "Can I charge the same price for PLA and PETG if the spool cost is identical?",
+      "a": "No—your biggest cost is printer hours and failure risk, not raw plastic. Pricing PETG 25%–35% higher protects your hourly shop rate."
+    }
+  ]
+}

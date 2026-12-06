@@ -1,0 +1,84 @@
+{
+  "id": 196,
+  "slug": "how-many-3d-printers-can-safely-run-on-one-15a-us-household-circuit",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How Many 3D Printers Can Safely Run on One 15A US Household Circuit?",
+  "metaTitle": "How Many 3D Printers Can Run on One 15A US Circuit?",
+  "metaDescription": "Avoid tripping breakers in your US garage or spare bedroom. Learn the 80% NEC rule (1,440W max) and safe printer counts for 24V vs AC-bed printers.",
+  "primaryKeyword": "how many 3d printers on 15 amp circuit",
+  "excerpt": "A 15A 120V US breaker caps continuous loads at 1,440W. That holds 4 steady printers—unless you hit warm-up on all of them at the exact same time.",
+  "readTime": "7 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-many-3d-printers-can-safely-run-on-one-15a-us-household-circuit.webp",
+  "imageAlt": "Four 3D printers plugged into a heavy-duty rack surge protector on a US 15A 120V workshop wall circuit",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-surge-protectors-for-multi-printer-print-farm-racks",
+  "relatedSlugs": [
+    "best-surge-protectors-for-multi-printer-print-farm-racks",
+    "peak-warm-up-amps-vs-steady-print-amps-for-multi-printer-startup",
+    "how-one-power-flicker-can-ruin-an-80-job-without-a-ups-backup"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 15A US Circuit Math (1,800W Peak / 1,440W Continuous)"
+    },
+    {
+      "type": "p",
+      "text": "Standard US bedroom, office, and garage outlets run on 120V / 15-amp circuits (120V x 15A = 1,800W). Under the National Electrical Code (NEC) 80% continuous-load rule, you should never exceed 12A (1,440W) for sustained operation—and remember that ceiling lights or a space heater on the same breaker eat into that budget."
+    },
+    {
+      "type": "table",
+      "caption": "Safe Printer Counts on a Dedicated 15A (120V) US Circuit",
+      "headers": ["Printer Type", "Peak Warm-Up Draw", "Steady Print Draw", "Max Simultaneous Warm-Up", "Max Staggered Running"],
+      "rows": [
+        ["Mini 24V Printers (180mm)", "150W (1.25A)", "70W (0.58A)", "8 printers", "12+ printers"],
+        ["Standard 24V Printers (250mm)", "340W (2.8A)", "115W (0.96A)", "4 printers", "8–10 printers"],
+        ["AC-Bed High-Speed CoreXY", "1,050W (8.75A)", "130W (1.08A)", "1 printer (2 trips breaker!)", "6–8 printers (staggered)"],
+        ["Large 350mm AC-Bed Printers", "1,200W (10.0A)", "280W (2.33A)", "1 printer", "4 printers (staggered)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why AC-Bed Printers Trip 15A Breakers in Pairs"
+    },
+    {
+      "type": "p",
+      "text": "If you own two modern high-speed CoreXY printers with 1,050W AC mains heated beds and click 'Print' on both within the same 60 seconds, they pull 2,100W (17.5A) combined—tripping a 15A breaker almost immediately. Staggering bed warm-ups by just 2 minutes keeps total circuit draw under 10A."
+    },
+    {
+      "type": "callout",
+      "title": "Never Daisy-Chain Cheap Power Strips",
+      "text": "Use a single UL-listed 15A heavy-duty metal rack surge protector (14 AWG or 12 AWG cord) plugged directly into the wall receptacle. Never plug one power strip into another.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "How to Map Your Workshop Breakers Before Adding Printers"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Flip off the breaker in your panel and test every outlet in the room—one 15A breaker often feeds two adjacent bedrooms.",
+        "Subtract any non-printer loads (PC, overhead LEDs, filament dryers at 50W–150W each, or window AC units).",
+        "If you plan to run 6+ printers with simultaneous batch starts, hire a licensed electrician to pull a dedicated 20A (2,400W / 1,920W continuous) circuit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many standard Ender-style 24V printers fit on one 15A outlet?",
+      "a": "Four printers can warm up simultaneously (4 x 340W = 1,360W), and up to 8 can run steady-state PLA prints if you stagger their startups by 5 minutes."
+    },
+    {
+      "q": "Is a 20A circuit much better for a print farm rack?",
+      "a": "Yes. A 20A 120V circuit gives you 1,920W continuous (2,400W peak), enough breathing room for two AC-bed printers heating together or 10+ steady 24V machines."
+    },
+    {
+      "q": "Do filament dryers count toward my 15A circuit limit?",
+      "a": "Yes, though most single-spool dryers only pull 45W–65W (0.5A) and 4-spool dryers pull 150W–300W (1.2A–2.5A)."
+    }
+  ]
+}

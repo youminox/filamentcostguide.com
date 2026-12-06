@@ -1,0 +1,88 @@
+{
+  "id": 263,
+  "slug": "how-to-do-a-cold-pull-atomic-method-to-clear-partial-clogs-in-3-minutes",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "How to Do a Cold Pull (Atomic Method) to Clear Partial Clogs in 3 Minutes",
+  "metaTitle": "How to Do a 3D Printer Cold Pull (Atomic Method) in 3 Minutes",
+  "metaDescription": "Clear partial hotend clogs and burnt debris without disassembling your extruder. Follow the exact Nylon or PLA cold pull temperatures and step-by-step guide.",
+  "primaryKeyword": "how to do cold pull 3d printer nozzle",
+  "excerpt": "A 0.4mm needle only pushes debris back up into the melt zone. A 3-minute cold pull yanks charred plastic and metal specks completely out of your nozzle.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-do-a-cold-pull-atomic-method-to-clear-partial-clogs-in-3-minutes.webp",
+  "imageAlt": "White Nylon filament strand pulled from a 3D printer hotend showing a clean conical nozzle tip mold with a dark speck of debris embedded",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-brass-wire-brushes-and-nozzle-cleaning-needle-kits",
+  "relatedSlugs": [
+    "best-brass-wire-brushes-and-nozzle-cleaning-needle-kits",
+    "how-to-swap-a-hotend-nozzle-without-stripping-threads-or-leaking",
+    "heat-creep-explained-why-bi-metal-heatbreaks-prevent-overnight-jams"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Needles Alone Do Not Fix Partial Clogs"
+    },
+    {
+      "type": "p",
+      "text": "Poking a 0.35mm cleaning needle up through the nozzle tip breaks a jam loose temporarily, but the charred PETG flake or dust particle floats right back into the melt zone and clogs again 20 minutes into your next paid print. The Atomic Method (cold pull) molds a fresh plug of tough filament inside the nozzle cavity, cools it until it grips the debris, and extracts the entire plug upward out of the hotend."
+    },
+    {
+      "type": "table",
+      "caption": "Exact Cold Pull Melt & Pull Temperatures by Filament",
+      "headers": ["Pulling Filament", "Load / Melt Temp", "Target Pull Temp", "Best Use Case"],
+      "rows": [
+        ["Natural / White Nylon (PA)", "245°C–255°C", "90°C–100°C", "Gold standard; toughest pull without snapping"],
+        ["Light-Colored PLA / PLA+", "220°C", "85°C–95°C", "Fastest everyday shop fix"],
+        ["Dedicated Cleaning Filament", "240°C", "95°C–105°C", "Switching from high-temp ASA/PC down to PLA"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step 3-Minute Cold Pull"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Heat hotend and release extruder tension",
+          "text": "Heat the nozzle to 240°C (for Nylon/PETG) or 220°C (for PLA), unload the current filament, and open or disengage the extruder idler arm so you can push filament by hand."
+        },
+        {
+          "name": "Purge 20mm of light-colored Nylon or PLA",
+          "text": "Push a 12-inch strand of white Nylon or PLA firmly down until a steady bead oozes out of the nozzle."
+        },
+        {
+          "name": "Cool down while holding light downward pressure",
+          "text": "Set nozzle temp to 0°C. Keep gentle downward pressure on the filament until it cools past 130°C so no air gap forms at the tip."
+        },
+        {
+          "name": "Pull straight up firmly at 90°C–100°C",
+          "text": "When the thermistor hits 95°C, brace the toolhead with one hand and pull the filament straight up in one steady, confident tug. Inspect the cone tip—repeat once if dark specks remain."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Direct-Drive Warning",
+      "text": "On geared direct-drive extruders (like Bambu, Prusa Nextruder, or Orbiter), never yank hard against engaged extruder gears—always open the tension latch or remove the top Bowden tube first, or follow your printer's heated-hex-key pull procedure.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know my cold pull actually worked?",
+      "a": "The pulled tip should form a sharp, clean replica of the inside cone and 0.4mm orifice of your nozzle, with zero black carbon flecks on the second pull."
+    },
+    {
+      "q": "Can I use PETG for a cold pull?",
+      "a": "PETG is brittle and stringy when cooling, so it tends to snap inside the heatbreak instead of pulling out cleanly. Use Nylon or PLA instead."
+    },
+    {
+      "q": "How much does a cold pull cost compared to swapping a nozzle?",
+      "a": "A 12-inch strand of Nylon or PLA costs less than $0.03 and takes 3 minutes—saving a $15–$45 hardened or tungsten nozzle that just had a speck of dust."
+    }
+  ]
+}

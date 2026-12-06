@@ -1,0 +1,84 @@
+{
+  "id": 192,
+  "slug": "how-to-calculate-3d-printer-depreciation-over-a-3000-hour-lifespan",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How to Calculate 3D Printer Depreciation Over a 3,000-Hour Lifespan",
+  "metaTitle": "3D Printer Depreciation Per Hour Math (3,000-Hour Lifespan)",
+  "metaDescription": "Stop forgetting machine wear in your 3D print quotes. Learn the 3,000-hour depreciation formula for $300–$1,200 printers plus maintenance reserves.",
+  "primaryKeyword": "3d printer depreciation per hour math",
+  "excerpt": "A $900 printer does not last forever. Spreading purchase price and scheduled rebuilds over 3,000–4,000 hours gives you a clean hourly recovery rate.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-3d-printer-depreciation-over-a-3000-hour-lifespan.webp",
+  "imageAlt": "Row of CoreXY 3D printers in a US print farm with a maintenance logbook and hour meter spreadsheet",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-ptfe-bowden-tubes-and-spare-belt-kits-for-preventive-maintenance",
+  "relatedSlugs": [
+    "best-ptfe-bowden-tubes-and-spare-belt-kits-for-preventive-maintenance",
+    "annual-maintenance-budget-per-printer-belts-pom-wheels-fans-and-grease",
+    "what-failure-rate-percentage-should-you-add-to-custom-print-quotes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hourly Depreciation Formula Every Print Shop Needs"
+    },
+    {
+      "type": "p",
+      "text": "If you only charge customers for filament and electricity, you are giving away your hardware for free—until a linear bearing seizes or your fleet becomes obsolete and you have zero cash reserved to replace it. A realistic commercial lifespan before major overhaul or retirement for a prosumer FDM printer is 3,000 to 4,000 print hours."
+    },
+    {
+      "type": "callout",
+      "title": "Simple Machine Recovery Formula",
+      "text": "Hourly Machine Cost = (Printer Purchase Price - Salvage Value + 3,000h Maintenance Parts) / 3,000 Hours. For a $750 printer with $150 salvage and $180 in wear parts, ($750 - $150 + $180) / 3,000 = $0.26 per print hour.",
+      "tone": "info"
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Hourly Depreciation + Wear Reserve by Printer Price Tier (3,000-Hour Basis)",
+      "headers": ["Printer Tier", "Purchase Price", "Salvage Value (3,000h)", "Wear Parts (Belts/Nozzles/Beds)", "Hourly Recovery Rate"],
+      "rows": [
+        ["Budget Bedslinger", "$250", "$50", "$120", "$0.11/hr"],
+        ["Mid-Range High-Speed CoreXY", "$650", "$150", "$180", "$0.23/hr"],
+        ["Multi-Color Enclosed Farm Unit", "$1,100", "$250", "$240", "$0.36/hr"],
+        ["Large-Format / Prosumer", "$2,200", "$450", "$350", "$0.70/hr"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Depreciation vs. Machine Profit Markup"
+    },
+    {
+      "type": "p",
+      "text": "Do not confuse $0.26/hr depreciation with your full hourly machine rate. Depreciation only breaks even on hardware replacement; it does not pay for your shop rent, failed prints, or profit. Most US print farms stack $0.25–$0.70/hr depreciation + $0.02/hr power + $0.75–$2.00/hr machine capacity margin for a total machine rate of $1.00–$2.75/hr."
+    },
+    {
+      "type": "h2",
+      "text": "3 Tips to Stretch Printer Lifespan Past 5,000 Hours"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Log print hours monthly and swap PTFE tubes, belts, and hotend fans preventively at 1,500-hour intervals.",
+        "Keep abrasive CF/GF filaments on dedicated hardened-steel machines rather than wearing out your main PLA fleet.",
+        "Budget 100% of depreciation into a separate 'Fleet Replacement' savings bucket so upgrading printers never hurts cash flow."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many hours does a modern CoreXY 3D printer last?",
+      "a": "With regular belt, PTFE, nozzle, and fan replacements, quality CoreXY frames easily reach 5,000–8,000 hours, though 3,000 hours is the standard conservative accounting horizon."
+    },
+    {
+      "q": "Should I include AMS or multi-color feeder cost in printer depreciation?",
+      "a": "Yes. Add the full landed cost of the multi-material unit, spare build plates, and hardened nozzles to your initial purchase price before dividing by 3,000 hours."
+    },
+    {
+      "q": "Can I deduct 3D printer depreciation on US business taxes?",
+      "a": "In the US, commercial 3D printers generally qualify for Section 179 expensing or MACRS depreciation—consult a CPA, as tax depreciation schedules differ from your internal quoting rate."
+    }
+  ]
+}

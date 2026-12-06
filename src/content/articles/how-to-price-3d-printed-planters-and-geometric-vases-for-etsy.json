@@ -1,0 +1,84 @@
+{
+  "id": 369,
+  "slug": "how-to-price-3d-printed-planters-and-geometric-vases-for-etsy",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price 3D Printed Planters and Geometric Vases for Etsy",
+  "metaTitle": "How to Price 3D Printed Planters & Geometric Vases for Etsy",
+  "metaDescription": "Matte geometric planters use 120g–320g of PLA and sell well on Etsy—until shipping box size and Etsy's 13% fees eat your margin. See the exact 2026 pricing math.",
+  "primaryKeyword": "how to price 3d printed planters",
+  "excerpt": "Planters and spiral-vase pots are Etsy bestsellers, but bulky 6-inch boxes trigger USPS dimensional-weight rates. Here is how to price sizes and drainage trays profitably.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-3d-printed-planters-and-geometric-vases-for-etsy.webp",
+  "imageAlt": "Set of three matte terracotta and sage green 3D printed geometric succulent planters with matching drip trays on a studio shelf",
+  "amazonProductFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-3d-printers-for-starting-a-profitable-etsy-print-shop",
+  "relatedSlugs": [
+    "best-3d-printers-for-starting-a-profitable-etsy-print-shop",
+    "cost-breakdown-3d-printing-custom-lithophane-nightlights-and-boxes",
+    "how-to-price-board-game-inserts-and-card-organizers-by-filament-weight"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Margin Killer in 3D Printed Planters: Box Volume"
+    },
+    {
+      "type": "p",
+      "text": "A 4-inch matte terracotta PLA succulent planter only weighs 115g ($2.30 in filament) and prints in 2.5 hours on a modern high-speed printer. On paper, selling it for $16 looks like easy money—until you factor in a $1.40 corrugated box, bubble wrap, Etsy's ~13% transaction/processing fees, and $6.50–$9.50 in US shipping."
+    },
+    {
+      "type": "p",
+      "text": "To keep net margins above 45% on Etsy, you must price by pot diameter, bundle matching drip trays, and use a 0.6mm nozzle for thick, watertight walls."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Etsy Planter & Vase Cost vs. Retail Price Table"
+    },
+    {
+      "type": "table",
+      "caption": "US Etsy Cost Breakdown ($21/kg Matte/Marble PLA, 0.6mm Nozzle, incl. Drip Tray)",
+      "headers": ["Planter Size", "Filament (Pot + Tray)", "Print Time", "Total Shop Cost (incl. Box & Fees)", "Target Etsy Price (Pre-Ship)"],
+      "rows": [
+        ["3.5\" Mini Succulent Pot", "95g ($2.00)", "1.8 hrs", "$5.85", "$14.95 – $18.95"],
+        ["5\" Standard Desk Planter", "190g ($3.99)", "3.6 hrs", "$9.40", "$24.00 – $29.00"],
+        ["7\" Large Statement Planter", "360g ($7.56)", "6.8 hrs", "$16.25", "$38.00 – $48.00"],
+        ["8\" Spiral Vase Mode Decor", "110g ($2.31)", "1.4 hrs", "$6.45", "$22.00 – $28.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Watertight Rules: 3+ Walls or Spiral Mode With 0.8mm Line Width",
+      "text": "Standard 2-wall PLA prints weep water slowly through micro-pores. For functional planters, run a 0.6mm nozzle at 0.8mm line width (3 walls = 2.4mm solid shell) or brush the inside with $0.30 worth of clear polyurethane sealer—and state 'Indoor Use / Drainage Tray Included' in your listing.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "3 Tactics to Boost Average Order Value (AOV) on Etsy"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sell 3-pack tiered sets (3.5\", 5\", 7\"): Nesting the smaller pots inside the 7-inch pot lets all three ship in one 8x8x8\" box, cutting shipping cost per pot by 60%.",
+        "Offer Matte Terracotta, Sage Green, and Marble PLA: Specialty architectural tones command $4–$8 higher prices than basic glossy primary colors.",
+        "Always include a matching snap-in or twist-lock drip saucer: Buyers hate hunting for saucers separately, and the tray adds just 22g ($0.46) to your print."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is PLA safe for indoor plant pots and soil moisture?",
+      "a": "Yes—indoor PLA planters last years without degrading in normal potting soil. Only switch to PETG or ASA if you market planters for outdoor patios in direct summer sun."
+    },
+    {
+      "q": "Can I sell spiral vase mode planters with live plants?",
+      "a": "True single-wall spiral vase mode (0.8mm wall) is best for dried flowers or faux stems, or as a decorative cachepot holding a plastic nursery pot—use 3+ solid walls for direct soil potting."
+    },
+    {
+      "q": "Should I offer free shipping on Etsy planters?",
+      "a": "If you offer 'Free Shipping' to win Etsy search placement, roll $6.50–$9.50 into your item price—never absorb shipping out of a $16 pot or you will lose money on Zone 8 coast-to-coast orders."
+    }
+  ]
+}

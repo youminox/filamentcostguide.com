@@ -1,0 +1,101 @@
+{
+  "id": 330,
+  "slug": "how-to-polish-translucent-petg-with-wet-2000-grit-sanding-and-gloss-coat",
+  "cluster": "finishing-and-post-processing",
+  "type": "informational",
+  "title": "How to Polish Translucent PETG with Wet 2000-Grit Sanding and Gloss Coat",
+  "metaTitle": "Polishing Clear PETG to a Glossy Glass-Like Finish (2026 Guide)",
+  "metaDescription": "Turn frosty translucent PETG prints into clear optical-style lenses using wet 400–2000 grit sanding and UV gloss clear coat, plus US shop pricing math.",
+  "primaryKeyword": "polishing clear petg glossy finish",
+  "excerpt": "Raw translucent PETG looks frosted because micro-layer ridges scatter light. Wet-sanding to 2000 grit followed by a wet gloss clear coat restores optical clarity.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-polish-translucent-petg-with-wet-2000-grit-sanding-and-gloss-coat.webp",
+  "imageAlt": "Translucent clear PETG 3D printed light diffuser half-polished to glass clarity next to wet sandpaper sheets and a gloss clear coat spray can",
+  "amazonFocus": "finishing-and-post-processing matched gear",
+  "targetTransactionalSlug": "best-clear-coat-matte-and-gloss-sprays-for-protecting-painted-prints",
+  "relatedSlugs": [
+    "best-clear-coat-matte-and-gloss-sprays-for-protecting-painted-prints",
+    "sanding-petg-vs-sanding-pla-why-petg-needs-higher-grit-patience",
+    "clear-coat-matte-vs-satin-vs-gloss-protecting-custom-painted-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Translucent PETG Looks Frosted Off the Bed"
+    },
+    {
+      "type": "p",
+      "text": "Even when you print clear PETG slowly at 100% infill, the exterior surface is covered in microscopic convex layer ridges. Those ridges refract light in every direction, creating a milky, frosted appearance. To make a light pipe, cosplay visor, or indicator lens look like cast acrylic, you must level those ridges flat and then fill the remaining micro-scratches with a matching refractive gloss clear coat."
+    },
+    {
+      "type": "table",
+      "caption": "Grit Progression & Clear-Coat Time/Cost for a 60g Clear PETG Lens",
+      "headers": ["Stage", "Abrasive / Coating", "Time (60g Part)", "Consumable Cost", "Surface Appearance"],
+      "rows": [
+        ["1. Level Layer Lines", "320–400 grit wet/dry", "6 min", "$0.30", "Uniform matte white haze"],
+        ["2. Refine Scratches", "600 → 1000 grit wet", "7 min", "$0.45", "Satin frosted, semi-translucent"],
+        ["3. Micro-Polish", "1500 → 2000 grit wet", "6 min", "$0.50", "Smooth semi-gloss, readable text underneath"],
+        ["4. Optical Seal", "2 wet coats Gloss Acrylic/2K Clear", "4 min + dry", "$1.15", "Wet glass-like optical clarity"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Wet Sanding and Clear-Coat Process"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Print with 100% rectilinear infill and zero cooling fan on outer walls",
+          "text": "Internal air voids cannot be sanded out. Print hot (245C–250C) at 25–35 mm/s with 101% flow so the part starts optically dense."
+        },
+        {
+          "name": "Wet-sand at 400 grit until every layer line disappears",
+          "text": "Use plenty of water with a drop of dish soap. Wipe dry periodically—any shiny valley remaining is a low spot that will stay cloudy if you jump grits too early."
+        },
+        {
+          "name": "Step through 600, 1000, 1500, and 2000 grit in alternating directions",
+          "text": "Rotate your sanding direction 90 degrees at each grit jump so you can visually confirm the previous grit's scratches are completely gone."
+        },
+        {
+          "name": "Wash with isopropyl alcohol and apply a gloss clear coat",
+          "text": "Spraying two medium-wet coats of UV-resistant gloss clear fills the microscopic 2000-grit haze instantly, turning the frosted part crystal clear as it levels."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Pricing Clear-Polished PETG for US Clients",
+      "text": "A raw 60g clear PETG lens costs ~$1.50 in filament, but 23 minutes of wet sanding plus $2.40 in abrasives and gloss clear adds $16.20 in direct cost at a $36/hr shop rate. Always quote optical-polished PETG at $32–$45 per part rather than standard print pricing.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "Common Mistakes That Cloud Clear PETG"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Spraying clear coat on a humid day (>65% RH), which causes moisture blushing and milky white spots.",
+        "Skipping 1000 and 1500 grit—jumping from 600 straight to 2000 leaves deep scratches that clear coat cannot fully hide.",
+        "Using acetone vapor (which works on ABS, not PETG) or flame-polishing too long, which warps thin PETG walls."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need plastic polish compound if I spray a gloss clear coat?",
+      "a": "No. Stopping at wet 2000-grit and applying a UV-resistant gloss clear coat actually gives better long-term clarity and UV protection than rubbing compound alone."
+    },
+    {
+      "q": "Can I wet-sand clear PETG if it only has 15% infill?",
+      "a": "You can polish the outer skin, but the internal infill grid will always show through as a honeycomb shadow. Use 100% aligned rectilinear infill for true glass-like lenses."
+    },
+    {
+      "q": "What gloss clear coat bonds best to sanded PETG?",
+      "a": "Acrylic lacquer or 2K urethane automotive gloss clear coats bond reliably to 1500–2000 grit scuffed PETG without yellowing."
+    }
+  ]
+}

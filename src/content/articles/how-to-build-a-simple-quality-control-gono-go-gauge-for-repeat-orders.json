@@ -1,0 +1,100 @@
+{
+  "id": 355,
+  "slug": "how-to-build-a-simple-quality-control-gono-go-gauge-for-repeat-orders",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Build a Simple Quality Control Go/No-Go Gauge for Repeat Orders",
+  "metaTitle": "How to Build a 3D Printed Go/No-Go QC Gauge for Repeat Orders",
+  "metaDescription": "Stop measuring 50 parts one by one with calipers. Design a 15-gram 3D printed Go/No-Go gauge that checks client tolerances in 2 seconds per unit.",
+  "primaryKeyword": "3d printed go no go qc gauge",
+  "excerpt": "Measuring 100 batch parts with digital calipers eats 25 minutes of labor. A dedicated Go/No-Go gauge lets you verify critical fit dimensions in two seconds flat.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-build-a-simple-quality-control-gono-go-gauge-for-repeat-orders.webp",
+  "imageAlt": "Orange 3D printed Go/No-Go quality control block beside stainless steel digital calipers and a batch of black PETG mounting brackets",
+  "amazonProductFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+  "relatedSlugs": [
+    "best-digital-calipers-for-3d-printing-tolerance-quality-control",
+    "how-to-check-dimensional-tolerance-with-digital-calipers-before-shipping",
+    "how-to-measure-bearing-press-fit-clearances-015mm-vs-025mm-in-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Calipers Slow Down High-Volume Batch Inspection"
+    },
+    {
+      "type": "p",
+      "text": "Digital calipers are essential for dialing in your first article, but using them to check three dimensions on every piece of a 100-unit order takes roughly 15 seconds per part—25 minutes of pure inspection labor ($12.50 at $30/hr). A custom Go/No-Go gauge drops that inspection to 2 seconds per part, saving over 21 minutes per batch while eliminating human reading errors."
+    },
+    {
+      "type": "h2",
+      "text": "Designing Your Go and No-Go Limits Around Real Tolerance"
+    },
+    {
+      "type": "p",
+      "text": "Suppose your client orders a PETG clip with a critical 20.0mm mounting slot and accepts +/-0.20mm tolerance (19.80mm minimum, 20.20mm maximum). Your gauge needs two stepped features:"
+    },
+    {
+      "type": "table",
+      "caption": "Example Go/No-Go Gauge Sizing for a 20.0mm +/- 0.20mm Slot",
+      "headers": ["Gauge Side", "Target Dimension", "Expected Test Result", "What a Failure Means"],
+      "rows": [
+        ["GO Pin / Tab (Green)", "19.80mm", "Slides in smoothly with light finger pressure", "Part is undersized (<19.80mm) — reject or ream"],
+        ["NO-GO Pin / Tab (Red)", "20.25mm", "Stops cleanly; will NOT enter the slot", "Part is oversized (>20.20mm) — reject for loose fit"],
+        ["Mating Hardware Check", "Real M4 bolt / 608 bearing", "Drops into bore without forcing", "Catches elephant's foot or Z-seam blobs"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Verify the Gauge Itself With Calipers First",
+      "text": "Never trust a freshly printed gauge blindly. Print the gauge in rigid PLA or PETG-CF with 4+ walls, then measure both the GO and NO-GO faces with calibrated 0.01mm digital calipers and sand or adjust XY contour compensation until the gauge itself is within +/-0.03mm.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Workflow to Deploy a Shop QC Gauge"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Identify the 1 or 2 failure-prone features",
+          "text": "Focus only on mating bores, snap tabs, or rail widths—not cosmetic outer walls."
+        },
+        {
+          "name": "Print the gauge in high-contrast filament",
+          "text": "Use bright orange or dual-color green/red PLA (15g–25g, ~$0.40 material) and emboss the part SKU and tolerance right onto the top face."
+        },
+        {
+          "name": "Calibrate the gauge faces with digital calipers",
+          "text": "Measure three points along the GO and NO-GO steps and log the verified dimensions on the gauge with a permanent marker."
+        },
+        {
+          "name": "Inspect parts straight off the build plate",
+          "text": "Test every unit while bagging; any part that fails GO or accepts NO-GO goes into the scrap bin before shipping labels are printed."
+        },
+        {
+          "name": "Re-check gauge wear every 500 parts",
+          "text": "Abrasive filaments like carbon-fiber PETG slowly wear down PLA gauge edges, so re-measure your gauge monthly."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to print a custom Go/No-Go QC gauge?",
+      "a": "Most pocket-sized gauges use 15g to 30g of PLA ($0.30–$0.60 in filament) and print in under 45 minutes—paying for themselves on the very first 20-unit batch."
+    },
+    {
+      "q": "Should I print Go/No-Go gauges in PLA or PETG?",
+      "a": "Standard PLA or PLA+ is actually better for gauges because it is stiffer and exhibits less elastic flex than PETG, giving a sharper tactile stop on the No-Go side."
+    },
+    {
+      "q": "Can I combine a Go/No-Go gauge with real hardware like bearings or bolts?",
+      "a": "Yes. Pressing a real steel M4 nut, 608 bearing, or dowel pin into your printed gauge block gives you metal-on-plastic wear resistance for critical thread and bore checks."
+    }
+  ]
+}

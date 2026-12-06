@@ -1,0 +1,80 @@
+{
+  "id": 392,
+  "slug": "pricing-custom-3d-printed-jigs-and-fixtures-for-local-woodworkers",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "Pricing Custom 3D Printed Jigs and Fixtures for Local Woodworkers",
+  "metaTitle": "Pricing 3D Printed Woodworking Jigs & Fixtures (2026)",
+  "metaDescription": "How to price custom 3D printed router templates, dust-collection adapters, and track-saw stops for US cabinetmakers and hobby woodworkers.",
+  "primaryKeyword": "pricing 3d printed woodworking jigs",
+  "excerpt": "Cabinetmakers and woodworkers gladly pay $25–$65 for exact-fit router templates, Festool/DeWalt dust adapters, and repeatable drilling jigs.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/pricing-custom-3d-printed-jigs-and-fixtures-for-local-woodworkers.webp",
+  "imageAlt": "3D printed orange PETG woodworking router template jig, dust-collection hose adapter, and brass guide bushing on a US woodshop bench",
+  "amazonFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-gridfinity-and-modular-organizer-print-bundles-to-sell",
+  "relatedSlugs": [
+    "best-gridfinity-and-modular-organizer-print-bundles-to-sell",
+    "pricing-custom-pegboard-hooks-and-garage-tool-holders-milwaukeedewalt",
+    "how-to-price-custom-gridfinity-drawer-organizers-by-grid-unit"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Woodworkers Are Ideal Repeat Customers"
+    },
+    {
+      "type": "p",
+      "text": "A cabinet shop or custom furniture maker loses $80–$120/hr every time a worker spends 20 minutes rigging a makeshift plywood jig or taping a shop-vac hose to a miter saw. Offering exact-fit 3D printed dust adapters, shelf-pin drilling guides, and flush-trim router templates solves an immediate shop bottleneck—and woodworkers rarely haggle over $28 when it saves them an hour of setup."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost Breakdown: Jigs, Templates & Dust Adapters"
+    },
+    {
+      "type": "table",
+      "caption": "Woodworking Jig & Fixture Cost Breakdown (PETG / PETG-CF)",
+      "headers": ["Jig / Adapter", "Weight & Print Time", "Filament + Power + Wear", "Hardware & QC ($35/hr)", "Total COGS", "Target Shop Price"],
+      "rows": [
+        ["Custom Shop-Vac to Sander Dust Adapter", "65g PETG / 1.8 hrs", "$1.69 + $1.40 = $3.09", "4 min ($2.33)", "$5.42", "$18.00–$22.00"],
+        ["Corner Radius Router Template Set (4-Pack)", "120g PETG / 2.9 hrs", "$3.12 + $2.25 = $5.37", "Deburr + 6 min = $3.50", "$8.87", "$26.00–$32.00"],
+        ["Track-Saw Parallel Rail Stop (Pair)", "155g PETG-CF / 3.8 hrs", "$5.89 + $2.95 = $8.84", "T-Bolts + Knobs + 8 min = $6.40", "$15.24", "$38.00–$46.00"],
+        ["Cabinet Hinge / Shelf-Pin Drilling Jig", "140g PETG-CF / 3.5 hrs", "$5.32 + $2.71 = $8.03", "Steel Drill Bushings + 10 min = $9.80", "$17.83", "$44.00–$54.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Use Hardened Steel Bushings for Drill Jigs",
+      "text": "Never let a spinning brad-point drill bit rub directly against bare PLA or PETG—it will chew the hole oversized in 10 cabinets. Press-fit $0.65 hardened steel drill bushings into your jig and price it as a pro-grade fixture.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "How to Quote Custom Cabinet Shop Fixtures"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Print jigs in high-visibility safety orange, yellow, or bright green PETG so they never get buried in sawdust on a dark workbench.",
+        "Use 5–6 perimeters and 35%–45% gyroid infill around clamp slots and router bearing edges so clamps never crush the wall.",
+        "For one-off custom dust ports, measure both inner and outer diameters with digital calipers and charge a $25–$40 CAD fee on the first unit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What filament is best for 3D printed woodworking router templates and jigs?",
+      "a": "PETG or PETG-CF is ideal because it resists heat from hot router bases and friction, won't shatter if dropped on a concrete shop floor, and maintains tight dimensional stability."
+    },
+    {
+      "q": "Can 3D printed dust collection adapters handle static electricity?",
+      "a": "Standard PETG is non-conductive, which is fine for small sander ports. For large 4-inch planer or table-saw dust ports, advise woodworkers to keep metal grounding wires intact on their main hose."
+    },
+    {
+      "q": "How do I find local woodworkers to buy custom jigs?",
+      "a": "Drop off a free sample dust-port adapter or corner-radius template at local Rockler/Woodcraft clubs, custom cabinet shops, and maker spaces with a 1-page price sheet."
+    }
+  ]
+}

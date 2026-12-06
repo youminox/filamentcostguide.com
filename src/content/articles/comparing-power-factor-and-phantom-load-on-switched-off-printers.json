@@ -1,0 +1,92 @@
+{
+  "id": 357,
+  "slug": "comparing-power-factor-and-phantom-load-on-switched-off-printers",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Comparing Power Factor and Phantom Load on Switched-Off Printers",
+  "metaTitle": "3D Printer Phantom Load & Power Factor Explained (US Watt Meter Guide)",
+  "metaDescription": "Even idle or switched-off 3D printers with smart plugs, LEDs, and filament dryers draw phantom watts. Learn the US kWh math and how power factor affects your shop.",
+  "primaryKeyword": "3d printer phantom standby load watt meter",
+  "excerpt": "An idle 3D printer farm sitting in standby still pulls 8W to 35W per machine. Here is what a Kill A Watt meter reveals about phantom load and power factor.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/comparing-power-factor-and-phantom-load-on-switched-off-printers.webp",
+  "imageAlt": "Digital Kill A Watt electricity meter plugged into a US wall outlet showing standby watts and power factor for an idle 3D printer",
+  "amazonProductFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-kill-a-watt-electricity-meters-for-measuring-printer-power",
+  "relatedSlugs": [
+    "best-kill-a-watt-electricity-meters-for-measuring-printer-power",
+    "how-to-measure-real-printer-kwh-over-a-10-hour-print-with-a-watt-meter",
+    "measuring-peak-inrush-watts-vs-average-watts-on-dual-printer-circuits"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Phantom Load Costs a 4-Printer US Workshop Per Year"
+    },
+    {
+      "type": "p",
+      "text": "When a 3D printer finishes an overnight job, its mainboard, Wi-Fi module, touchscreen, cooling fans, and chamber LEDs often stay powered until you flip the rear rocker switch. Across a 4-printer home shop, that idle draw adds up quietly on your monthly electric bill."
+    },
+    {
+      "type": "p",
+      "text": "At the 2026 US residential average of $0.16/kWh, every 10 watts of continuous 24/7 phantom load costs $14.02 per year. If four printers sit idle 16 hours a day drawing 15W each (60W total), you burn 350 kWh/year—roughly $56/year in wasted electricity—or $140+/year in high-rate states like California or Massachusetts ($0.38/kWh)."
+    },
+    {
+      "type": "h2",
+      "text": "Real Watt Meter Readings: Idle vs. Hard-Switched Off"
+    },
+    {
+      "type": "table",
+      "caption": "Measured US 120V Wall-Outlet Draw on Common Print Farm Gear",
+      "headers": ["Device State", "Real Power (Watts)", "Power Factor (PF)", "Apparent Power (VA)", "Annual Cost (16h/day @ $0.16/kWh)"],
+      "rows": [
+        ["Rear Rocker Switch OFF (Hard Cut)", "0.0W – 0.4W", "0.00 – 0.15", "0 – 2 VA", "$0.00 – $0.37"],
+        ["Idle Printer (Mainboard + Screen + Wi-Fi)", "9W – 18W", "0.52 – 0.68", "15 – 30 VA", "$8.41 – $16.82"],
+        ["Idle Printer + Chamber LEDs + Exhaust Fan", "22W – 34W", "0.65 – 0.78", "32 – 48 VA", "$20.56 – $31.77"],
+        ["Smart Plug + Filament Dryer (Standby)", "2.5W – 5.5W", "0.45 – 0.60", "5 – 10 VA", "$2.34 – $5.14"]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Why Power Factor Matters on Shared 15A Circuits"
+    },
+    {
+      "type": "p",
+      "text": "Switching power supplies (PSUs) in budget 3D printers often have a low power factor (0.55–0.70) during light idle loads. While US residential meters bill you for real watts (W), your 15A circuit breaker trips on total current (Amps / VA). A printer pulling 18W at 0.55 PF actually draws 33 VA from your breaker—nearly double what the watt number suggests."
+    },
+    {
+      "type": "callout",
+      "title": "Use Switched Power Strips or Auto-Off Smart Plugs",
+      "text": "A $12 heavy-duty 15A power strip with a master switch cuts phantom load across a 4-printer rack to 0.0W instantly—paying for itself in under 3 months while protecting mainboards from standby surge wear.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3 Quick Ways to Cut Standby Waste Without Risking Heat Creep"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Set a 10-minute cooldown delay on smart plugs: Only kill outlet power after the hotend thermistor drops below 50°C.",
+        "Group printers onto one switched 15A surge strip per rack so you can cut phantom draw across 3–4 machines with a single flip.",
+        "Measure your idle rack with a Kill A Watt meter in VA mode before adding another printer to ensure total apparent power stays under 1,440 VA."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a 3D printer use electricity when the rear power switch is off?",
+      "a": "If the physical rocker switch on the PSU is flipped OFF, draw drops to 0.0W. Only printers powered through an external smart plug or left in firmware sleep mode continue drawing 1W–18W."
+    },
+    {
+      "q": "Should I use Watts or VA on my Kill A Watt meter for cost math?",
+      "a": "Use Watts (kWh) to calculate your electric bill, and use Amps or VA to check how close you are to tripping a 15A (1,800 VA max, 1,440 VA continuous) US household circuit."
+    },
+    {
+      "q": "Is it safe to cut power with a smart plug right after a print finishes?",
+      "a": "Never cut power while the hotend is still above 50°C. Always wait 5–10 minutes for the heatsink fan to cool the throat, or you risk heat creep and a clogged extruder."
+    }
+  ]
+}

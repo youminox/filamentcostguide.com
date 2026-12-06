@@ -1,0 +1,95 @@
+{
+  "id": 136,
+  "slug": "how-to-quote-fragile-thin-walled-architectural-models-safely",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Quote Fragile Thin-Walled Architectural Models Safely",
+  "metaTitle": "Quoting Fragile Thin-Walled Architectural 3D Models (2026)",
+  "metaDescription": "Price thin-walled architectural scale models safely by factoring slow print speeds, 15%+ scrap buffers, double-boxing materials, and transit risk.",
+  "primaryKeyword": "quoting fragile 3d printed models",
+  "excerpt": "Architectural scale models use very little filament, but thin walls fail often and snap in shipping unless you price for speed, scrap, and double-boxing.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-quote-fragile-thin-walled-architectural-models-safely.webp",
+  "imageAlt": "Delicate white PLA architectural scale building model with thin window mullions beside foam-lined double corrugated shipping boxes",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-corrugated-shipping-boxes-and-mailers-for-3d-printed-parts",
+  "relatedSlugs": [
+    "best-corrugated-shipping-boxes-and-mailers-for-3d-printed-parts",
+    "how-to-handle-free-remake-policies-without-destroying-margins",
+    "how-to-factor-packaging-and-void-fill-into-3d-print-shipping-quotes"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Thin-Walled Architectural Models Break Standard Pricing"
+    },
+    {
+      "type": "p",
+      "text": "An architectural firm or real-estate developer sends an STL of a 1:200 building facade with 0.8mm window mullions, slender balconies, and cantilevered roof overhangs. The slicer says it only weighs 115 grams—about $2.50 in white matte PLA. If you quote based on weight, you will lose your shirt."
+    },
+    {
+      "type": "p",
+      "text": "Fragile architectural prints require slow acceleration (often 30%–50% slower than normal), careful 0.25mm–0.4mm fine-detail nozzle passes, delicate support snipping so columns don't snap, and heavy-duty double-box packaging so UPS or USPS doesn't crush the roof in transit."
+    },
+    {
+      "type": "table",
+      "caption": "Standard Functional Bracket vs. Fragile Architectural Model Quote Breakdown",
+      "headers": ["Cost Line Item", "Standard 115g Bracket", "Fragile 115g Scale Model", "Why It Changes"],
+      "rows": [
+        ["Filament ($24/kg Matte White)", "$2.76", "$3.25 (incl. brims/supports)", "Extra brims & fine supports"],
+        ["Machine Time (@ $2.50/hr)", "3.0 hrs ($7.50)", "8.5 hrs ($21.25)", "Slowed speeds for thin walls"],
+        ["Scrap / Reprint Risk Buffer", "5% ($0.51)", "18% ($4.41)", "Snapped mullions during removal"],
+        ["Cleanup & Assembly Labor", "2 min ($1.00)", "25 min ($12.50)", "Tweezers + flush-cut cleanup"],
+        ["Double-Box + Foam Packaging", "$1.10", "$6.50", "Inner box + 2-inch foam cushion"],
+        ["Minimum Profitable Quote (55% GM)", "$28.60", "$106.45", "3.7x higher quote required"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Guardrails to Include in Every Architectural Quote"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Minimum Wall Thickness Clause: Warn clients in writing if their CAD has walls under 0.8mm—ask them to thicken features or sign off on printability.",
+        "15%–20% Fragility Buffer: Thin spires and railings break easily when removing supports or clearing the build plate; bake a reprint buffer into every quote.",
+        "Double-Boxed Packaging Fee: Never ship a scale model in a single thin box with kraft paper. Use an inner snug box suspended inside a 2-inch larger outer box with foam or bubble wrap.",
+        "Declared Value Shipping Insurance: On $200+ models, add carrier insurance (or Pirate Ship InsureShield) and bill it directly to the client."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Offer PLA+ or PETG Instead of Brittle Standard PLA",
+      "text": "Standard matte PLA snaps cleanly under slight flex. Upgrading fragile architectural models to Tough PLA or PETG reduces accidental post-processing breakage by half.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "How to Quote & Deliver Fragile Models Step by Step"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Inspect the STL in your slicer's layer preview at 0.12mm–0.16mm layer height to spot floating balconies or single-perimeter walls.",
+        "Quote a 50% non-refundable deposit and clearly separate 'Print Production' from 'Custom Double-Box Crating & Insured Shipping'.",
+        "Photograph the finished model on the workbench AND inside its padded inner box before sealing—this proves pre-shipment condition if a carrier damage claim is ever needed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum wall thickness I should accept for architectural 3D prints?",
+      "a": "With a standard 0.4mm nozzle, 0.8mm (two perimeters) is the practical minimum for structural reliability. Anything thinner requires a 0.2mm nozzle and significantly higher machine-hour pricing."
+    },
+    {
+      "q": "Who pays if a fragile 3D print breaks during shipping?",
+      "a": "Legally, the seller is responsible for delivering intact goods to the buyer. That is why charging for proper double-boxing, foam inserts, and carrier shipping insurance is mandatory on fragile orders."
+    },
+    {
+      "q": "Should I print architectural models in one piece or modular sections?",
+      "a": "Printing in modular sections (base, core floors, roof) drastically lowers failure risk and makes flat-pack shipping safer, provided you quote the extra assembly or magnet-fit labor."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": 331,
+  "slug": "how-to-weigh-remaining-filament-on-a-partial-spool-accurately",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Weigh Remaining Filament on a Partial Spool Accurately",
+  "metaTitle": "How to Weigh Remaining Filament on a Partial Spool (US Guide)",
+  "metaDescription": "Stop guessing if a half-used spool can finish an overnight print. Learn the tare-weight method, common empty spool weights, and waste-saving math.",
+  "primaryKeyword": "weigh remaining filament on spool",
+  "excerpt": "Guessing by eye leads to mid-night filament runouts. Subtracting the exact empty spool tare weight on a digital gram scale tells you within 5 grams what's left.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-weigh-remaining-filament-on-a-partial-spool-accurately.webp",
+  "imageAlt": "Partial black PLA filament spool sitting on a digital gram scale showing 482 grams on a US 3D printing workbench",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+  "relatedSlugs": [
+    "best-digital-gram-scales-for-weighing-3d-prints-and-spools",
+    "why-slicer-gram-estimates-differ-by-512-from-actual-scale-weight",
+    "how-to-log-spool-consumption-per-project-using-a-kitchen-gram-scale"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Eyeballing Partial Spools Costs Print Farms Money"
+    },
+    {
+      "type": "p",
+      "text": "A 1kg spool of filament looks nearly half-full when only 280g remain because the outer wraps hold far more length per layer than the inner core. Starting a 340g overnight print on what looks like 'plenty of filament' either triggers a failed print (costing $7 in wasted plastic plus 8 lost machine hours) or forces a color-mismatched splice."
+    },
+    {
+      "type": "h2",
+      "text": "The Exact Tare-Weight Formula"
+    },
+    {
+      "type": "p",
+      "text": "Every brand uses a different empty reel—cardboard spools often weigh 130g–165g, while heavy injection-molded plastic reels run 200g–260g. To know your true remaining grams:"
+    },
+    {
+      "type": "callout",
+      "title": "Remaining Filament Formula",
+      "text": "Remaining Filament (g) = Gross Scale Weight (g) - Empty Spool Tare Weight (g). Always leave a 25g safety margin for purge lines, skirts, and spool-tail tension.",
+      "tone": "info"
+    },
+    {
+      "type": "table",
+      "caption": "Typical Empty Spool Tare Weights (1kg Reels — Always Verify Yours)",
+      "headers": ["Spool Material / Style", "Typical Empty Tare Weight", "Example Gross Weight for 300g Left", "Notes"],
+      "rows": [
+        ["Cardboard Eco Spool (e.g., Polymaker / Overture)", "135g–160g", "435g–460g", "Can vary ±8g with ambient humidity"],
+        ["Lightweight Molded Plastic (e.g., eSUN / Sunlu)", "190g–225g", "490g–525g", "Check molded-in tare stamp if present"],
+        ["Reusable Master Spool (e.g., Bambu / Prusa)", "235g–260g", "535g–560g", "Includes center lock ring"],
+        ["Heavy 2kg–3kg Bulk Plastic Reel", "420g–580g", "720g–880g", "Needs a 5kg-capacity bench scale"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Spool Tracking Routine for Zero Runouts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weigh every brand-new spool out of the vacuum bag",
+          "text": "Place the unopened, bare spool (remove silica gel and plastic wrap) on a 0.1g or 1g digital scale. Subtract 1,000g from the reading—that is your exact empty tare weight for that specific reel."
+        },
+        {
+          "name": "Write the tare weight on the spool rim with a silver Sharpie",
+          "text": "Labeling 'TARE: 148g' directly on the rim takes 3 seconds and eliminates guesswork months later."
+        },
+        {
+          "name": "Weigh before any print over 150g",
+          "text": "If your slicer estimates 280g and your net calculation shows 295g left, add a 10% buffer (308g needed) and switch to a fresh spool for that job."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a brand-new 1kg spool always have exactly 1,000g of filament?",
+      "a": "Most reputable brands fill 1,000g to 1,020g net, though budget spools can vary by ±15g. Weighing a fresh spool and subtracting 1,000g gives a reliable tare within ±1%."
+    },
+    {
+      "q": "What scale capacity do I need for weighing full 1kg filament spools?",
+      "a": "A full 1kg spool plus its reel weighs 1,150g–1,300g, so choose a digital gram scale rated for at least 3,000g (3kg) or 5,000g (5kg) rather than a 500g pocket scale."
+    },
+    {
+      "q": "What should I do with partial spools under 80 grams?",
+      "a": "Use sub-80g tails for small batch keychains, calibration cubes, or test fixtures, or combine them on a filament runout sensor during non-cosmetic internal prototypes."
+    }
+  ]
+}

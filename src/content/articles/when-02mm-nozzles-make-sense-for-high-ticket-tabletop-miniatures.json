@@ -1,0 +1,75 @@
+{
+  "id": 266,
+  "slug": "when-02mm-nozzles-make-sense-for-high-ticket-tabletop-miniatures",
+  "cluster": "nozzles-and-print-speed",
+  "type": "informational",
+  "title": "When 0.2mm Nozzles Make Sense for High-Ticket Tabletop Miniatures",
+  "metaTitle": "When 0.2mm Nozzles Pay Off for Tabletop Miniatures (2026)",
+  "metaDescription": "A 0.2mm nozzle quadruples print time—so when does it actually make money? See the exact US pricing math for 28mm miniatures, wargaming terrain, and resin rivals.",
+  "primaryKeyword": "0.2mm nozzle miniatures print time",
+  "excerpt": "Printing with a 0.2mm nozzle at 0.06mm layers takes 4x to 6x longer than 0.4mm. Here is how to price high-ticket FDM miniatures so you never lose money on machine hours.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/when-02mm-nozzles-make-sense-for-high-ticket-tabletop-miniatures.webp",
+  "imageAlt": "Highly detailed 28mm gray PLA tabletop fantasy miniature standing beside a 0.2mm precision brass nozzle and a US quarter for scale",
+  "amazonFocus": "nozzles-and-print-speed matched gear",
+  "targetTransactionalSlug": "best-02mm-precision-nozzles-for-paid-tabletop-miniatures",
+  "relatedSlugs": [
+    "best-02mm-precision-nozzles-for-paid-tabletop-miniatures",
+    "04mm-vs-025mm-nozzle-for-custom-embossed-text-on-keychains",
+    "how-layer-height-012mm-vs-020mm-vs-028mm-scales-print-time-and-quote"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Brutal Time Math of 0.2mm Nozzles"
+    },
+    {
+      "type": "p",
+      "text": "Dropping from a 0.4mm nozzle (0.16mm layers) to a 0.2mm nozzle (0.06mm–0.08mm layers) halves line width and more than doubles layer count. As a result, a single 28mm hero miniature that uses only 8 grams of PLA ($0.18 in plastic) can easily tie up your printer for 3.5 to 5 hours. If you quote based on filament weight, you will go broke—0.2mm work must be priced strictly on machine hours and detail value."
+    },
+    {
+      "type": "table",
+      "caption": "28mm Tabletop Miniature Batch Math (5 Minis, 40g Total PLA)",
+      "headers": ["Nozzle & Layer Height", "Total Print Time", "PLA Cost ($22/kg)", "Machine Cost (@ $2.50/hr)", "Min. Wholesale Price (50% Margin)"],
+      "rows": [
+        ["0.4mm @ 0.12mm LH", "2 hr 10 min", "$0.88", "$5.42", "$12.60 ($2.52/mini)"],
+        ["0.2mm @ 0.08mm LH", "6 hr 45 min", "$0.92", "$16.88", "$35.60 ($7.12/mini)"],
+        ["0.2mm @ 0.06mm LH", "9 hr 20 min", "$0.94", "$23.33", "$48.54 ($9.71/mini)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "3 Niches Where 0.2mm FDM Beats Resin on Margin"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Kid-safe, drop-proof RPG heroes & board game tokens: Tough PLA+ survives tabletop drops that shatter brittle standard UV resin—and requires zero IPA washing or UV curing.",
+        "Tiny architectural scale models & HO/N-scale rail details: Fine window mullions and railings under 0.4mm thick vanish with a 0.4mm nozzle.",
+        "Custom multi-color AMS/MMU keychains & badges: Fine 2mm–3mm lettering in 0.2mm looks injection-molded without toxic resin post-processing."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Never Run Glitter, Wood, or Carbon-Fiber Through 0.2mm",
+      "text": "A 0.20mm orifice clogs almost instantly with matte/marble particles or chopped fibers. Use only clean, high-purity standard PLA or PLA+ with a filament dust filter.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I batch 8 miniatures on one plate with a 0.2mm nozzle?",
+      "a": "Be careful: one failed support tree at hour 7 can ruin all 8 minis. Batching 3–4 minis overnight is usually the safest balance of risk and labor."
+    },
+    {
+      "q": "What is the best layer height for a 0.2mm nozzle?",
+      "a": "0.06mm to 0.08mm is the sweet spot. Going down to 0.04mm adds 50% more print time with barely visible improvement on FDM."
+    },
+    {
+      "q": "Why does a 0.2mm nozzle cost so much more to quote than 0.4mm?",
+      "a": "Because filament is under $0.25 per mini either way—you are selling 1.5 to 2 hours of dedicated printer capacity per figure."
+    }
+  ]
+}

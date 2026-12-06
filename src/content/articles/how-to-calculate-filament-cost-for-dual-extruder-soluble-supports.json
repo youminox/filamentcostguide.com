@@ -1,0 +1,97 @@
+{
+  "id": 161,
+  "slug": "how-to-calculate-filament-cost-for-dual-extruder-soluble-supports",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How to Calculate Filament Cost for Dual-Extruder Soluble Supports",
+  "metaTitle": "How to Calculate Filament Cost for Dual-Extruder Soluble Supports",
+  "metaDescription": "Price PVA and BVOH water-soluble supports accurately—including $80–$140/kg support spool cost, prime tower waste, and dissolving labor.",
+  "primaryKeyword": "soluble support filament cost math",
+  "excerpt": "Soluble PVA and BVOH let you print impossible geometries, but at $0.08–$0.14 per gram plus prime towers, quoting without separate support math loses money fast.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-calculate-filament-cost-for-dual-extruder-soluble-supports.webp",
+  "imageAlt": "Dual-extruder 3D printed PLA mechanical manifold soaking in a clear warm water bath as white PVA supports dissolve",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+  "relatedSlugs": [
+    "best-bulk-pla-filament-spools-for-commercial-3d-printing",
+    "tree-supports-vs-normal-supports-filament-and-removal-time-savings",
+    "how-to-estimate-filament-needed-when-only-stl-volume-cm3-is-known"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why You Cannot Blend Primary and Support Material Costs"
+    },
+    {
+      "type": "p",
+      "text": "Standard PLA costs roughly $0.018–$0.022 per gram, while water-soluble PVA runs $75–$100 per kg ($0.075–$0.10/g) and fast-dissolving BVOH runs $110–$145 per kg ($0.11–$0.145/g). If your slicer says a part uses 140g total and you multiply 140g by $0.022/g, you will underquote the support material by 4x to 6x."
+    },
+    {
+      "type": "table",
+      "caption": "Cost Breakdown: 110g PLA Part + 35g Soluble Support (Plus Prime Tower)",
+      "headers": ["Cost Line Item", "Breakaway PLA Supports", "Full PVA Supports", "PVA Interface-Only Strategy"],
+      "rows": [
+        ["Primary PLA ($0.020/g)", "145g = $2.90", "110g + 12g tower = $2.44", "135g + 6g tower = $2.82"],
+        ["Soluble PVA ($0.090/g)", "0g = $0.00", "35g + 15g tower = $4.50", "8g interface + 6g tower = $1.26"],
+        ["Wash / Removal Labor (@ $24/hr)", "12 min scraping = $4.80", "5 min soak setup = $2.00", "4 min soak + peel = $1.60"],
+        ["Total Material + Removal", "$7.70", "$8.94", "$5.68 (Lowest total cost)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Interface-Only Trick That Cuts Soluble Cost by 70%"
+    },
+    {
+      "type": "p",
+      "text": "Unless supports are trapped inside a closed internal channel, never print the entire support pillar out of $90/kg PVA. Configure your slicer to print the support base and body in $20/kg PLA (or PETG) and use soluble PVA/BVOH only for the top 2–3 interface layers touching the model. You get glass-smooth undersides while burning 70%–80% less soluble filament and cutting tool-change prime tower waste."
+    },
+    {
+      "type": "callout",
+      "title": "Factor PVA Moisture & Short Shelf Life",
+      "text": "PVA absorbs room humidity in hours and turns gummy inside hotends. Keep it sealed in a heated dry box at 45°C–50°C during printing, and add a 15% material waste factor to soluble grams to cover purged prime towers and humidity-ruined tails.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Formula for Quoting Soluble-Support Jobs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Read Extruder 1 and Extruder 2 weights separately",
+          "text": "In PrusaSlicer, OrcaSlicer, or Bambu Studio, split the BOM into Primary Grams and Soluble Grams—including the prime/wipe tower weight for each extruder."
+        },
+        {
+          "name": "Multiply each extruder by its true landed gram rate",
+          "text": "Use ~$0.022/g for PLA and $0.095–$0.145/g for PVA/BVOH, plus a 15% waste/drying buffer on the soluble spool."
+        },
+        {
+          "name": "Add warm-water bath and drying time",
+          "text": "Even though water dissolves PVA passively, filling a heated ultrasonic tank, rinsing, and air-drying the part still takes 4–8 minutes of hands-on shop labor ($1.60–$3.20)."
+        },
+        {
+          "name": "Check whether PLA-on-PETG interface works for flat overhangs",
+          "text": "On flat bridges, PETG and PLA do not stick to each other—allowing zero-cost breakaway interfaces without buying $100/kg PVA."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use PVA soluble supports with PETG?",
+      "a": "Standard PVA struggles to stick to PETG and degrades at PETG's 240°C+ nozzle temps. Use BVOH or HIPS/breakaway PLA interfaces for PETG parts instead."
+    },
+    {
+      "q": "How long does PVA take to dissolve?",
+      "a": "In room-temperature tap water, 6 to 12 hours. In a 40°C–45°C circulated water bath or ultrasonic cleaner, most PVA interfaces dissolve in 30 to 90 minutes."
+    },
+    {
+      "q": "Can I pour dissolved PVA water down a standard US sink?",
+      "a": "Small hobby/workshop batches of PVA are water-soluble and biodegradable, but always check local municipal wastewater rules before dumping large commercial volumes."
+    }
+  ]
+}

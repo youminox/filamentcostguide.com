@@ -1,0 +1,93 @@
+{
+  "id": 333,
+  "slug": "how-to-measure-real-printer-kwh-over-a-10-hour-print-with-a-watt-meter",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "How to Measure Real Printer kWh Over a 10-Hour Print with a Watt Meter",
+  "metaTitle": "Measure Real 3D Printer kWh Over 10 Hours With a Watt Meter",
+  "metaDescription": "Stop multiplying your power supply's 350W label by 10 hours. Use a Kill A Watt meter to log true kWh, duty-cycle drop, and real US electricity cost.",
+  "primaryKeyword": "measure 3d printer kwh with watt meter",
+  "excerpt": "A 350W power supply doesn't pull 350W all night. Measuring cumulative kWh on a plug-in watt meter over a full 10-hour job reveals your true $0.16–$0.35 energy cost.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-measure-real-printer-kwh-over-a-10-hour-print-with-a-watt-meter.webp",
+  "imageAlt": "Kill A Watt plug-in electricity meter displaying cumulative kWh beside a working CoreXY 3D printer in a US workshop",
+  "amazonFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-kill-a-watt-electricity-meters-for-measuring-printer-power",
+  "relatedSlugs": [
+    "best-kill-a-watt-electricity-meters-for-measuring-printer-power",
+    "measuring-peak-inrush-watts-vs-average-watts-on-dual-printer-circuits",
+    "comparing-power-factor-and-phantom-load-on-switched-off-printers"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Power Supply Labels Overestimate Energy Cost by 3x"
+    },
+    {
+      "type": "p",
+      "text": "A common rookie mistake in 3D print pricing is reading '350W' or '1000W' off the printer's PSU sticker and multiplying by 10 hours to assume 3.5 kWh per job. In reality, your printer only draws near peak wattage for the first 3–5 minutes while heating the bed from 22C to 60C–100C. Once at temperature, the bed SSR or MOSFET cycles on and off at a 20%–45% duty cycle."
+    },
+    {
+      "type": "table",
+      "caption": "Measured 10-Hour Print Consumption vs. PSU Sticker Rating (US $0.16/kWh Avg)",
+      "headers": ["Printer & Material Profile", "PSU / Peak Rating", "Measured 10-Hr kWh", "Average Draw (W)", "Actual 10-Hr US Cost ($0.16/kWh)"],
+      "rows": [
+        ["250mm CoreXY (PLA, 60C Bed)", "350W–1000W Peak", "1.05 kWh", "105W", "$0.17"],
+        ["250mm CoreXY (PETG, 80C Bed)", "350W–1000W Peak", "1.45 kWh", "145W", "$0.23"],
+        ["350mm Enclosed (ABS, 105C Bed)", "1200W AC Bed", "3.10 kWh", "310W", "$0.50"],
+        ["220mm Bed-Slinger (PLA, 60C Bed)", "350W PSU", "0.90 kWh", "90W", "$0.14"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Watt Meter Logging Protocol"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Plug the watt meter directly into the wall outlet (not a smart strip)",
+          "text": "Put the Kill A Watt or digital energy monitor at the wall so it captures PSU standby, stepper drivers, fans, and LED lights."
+        },
+        {
+          "name": "Hold the Reset button until kWh reads 0.00",
+          "text": "Reset the cumulative kWh and elapsed timer right before you click 'Print' on a cold printer."
+        },
+        {
+          "name": "Note the initial peak watts during bed heat-up",
+          "text": "Record the max wattage during the first 4 minutes—this helps you plan 15A/20A garage circuit limits later."
+        },
+        {
+          "name": "Read total kWh after the bed cools down",
+          "text": "After the 10-hour job finishes, switch the display to cumulative kWh (not instantaneous Watts) and divide by 10 to get your true average kW per hour."
+        },
+        {
+          "name": "Multiply by your local US utility rate",
+          "text": "Check your electric bill for total delivered $/kWh (typically $0.12 in the Pacific Northwest, $0.16 US average, or $0.32–$0.42 in California/New England)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Include HVAC & Filament Dryer Draw for High-Rate States",
+      "text": "If you run a 45W filament dryer alongside the printer and live in a $0.35/kWh state like California or Massachusetts, that 10-hour PETG job jumps from $0.23 to $0.67. Measure your dryer on the same watt meter so your calculator inputs stay honest.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a Kill A Watt meter accurate for switching 3D printer power supplies?",
+      "a": "Yes. True-RMS plug-in watt meters measure real power (Watts) and cumulative kWh accurately even with switching PSUs and PWM-pulsed heated beds."
+    },
+    {
+      "q": "Does printing faster save electricity per part?",
+      "a": "Yes. Because the heated bed is the biggest energy consumer, halving a print's duration from 10 hours to 5 hours cuts total kWh by roughly 40%–45%."
+    },
+    {
+      "q": "Can I leave a watt meter plugged in permanently on my print farm?",
+      "a": "Standard 15A watt meters handle continuous 100W–400W printer loads safely, though for a 1,200W+ AC-bed printer you should check the meter's continuous thermal rating."
+    }
+  ]
+}

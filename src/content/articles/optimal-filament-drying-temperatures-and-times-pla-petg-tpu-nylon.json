@@ -1,0 +1,95 @@
+{
+  "id": 223,
+  "slug": "optimal-filament-drying-temperatures-and-times-pla-petg-tpu-nylon",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "Optimal Filament Drying Temperatures and Times (PLA, PETG, TPU, Nylon)",
+  "metaTitle": "Filament Drying Temperature & Time Chart (PLA, PETG, TPU, Nylon)",
+  "metaDescription": "Use this workshop-tested 2026 filament drying chart for PLA, PETG, TPU, ABS, ASA, and Nylon—avoiding spool warping while eliminating moisture stringing.",
+  "primaryKeyword": "filament drying temperature and time chart",
+  "excerpt": "Drying PLA at 65°C fuses the spool into a solid brick, while drying Nylon at 50°C does almost nothing. Bookmark these exact temperatures and cycle times.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/optimal-filament-drying-temperatures-and-times-pla-petg-tpu-nylon.webp",
+  "imageAlt": "High-temp filament dryer digital display set to 70C with spools of PLA, PETG, TPU, and Nylon lined up on a US workshop bench",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-high-temp-70c-filament-dryers-for-nylon-pc-and-asa",
+  "relatedSlugs": [
+    "how-much-electricity-does-a-filament-dryer-use-per-drying-cycle",
+    "how-wet-filament-ruins-margins-stringing-blobs-and-brittle-snap",
+    "best-high-temp-70c-filament-dryers-for-nylon-pc-and-asa"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Golden Rule: Stay Below Glass Transition Temperature (Tg)"
+    },
+    {
+      "type": "p",
+      "text": "Effective filament drying requires enough heat to break the weak hydrogen bonds holding water inside the polymer, without crossing the material's glass transition temperature (Tg) where strands soften and weld together on the spool. Standard PLA softens around 58°C–60°C, whereas PA6 Nylon stays rigid past 75°C–85°C and refuses to release deep moisture at low temperatures."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Workshop Filament Drying Temperature & Time Reference Chart",
+      "headers": ["Material", "Target Temp (°C)", "Target Temp (°F)", "Drying Time", "Max Safe Limit", "Notes"],
+      "rows": [
+        ["PLA / PLA+ / Silk PLA", "45°C–50°C", "113°F–122°F", "4–6 hrs", "55°C", "Exceeding 58°C warps spools & fuses coils"],
+        ["PETG / PETG-CF", "60°C–65°C", "140°F–149°F", "5–7 hrs", "70°C", "Requires >55°C to dry reliably"],
+        ["TPU (95A / 85A)", "55°C–60°C", "131°F–140°F", "6–8 hrs", "65°C", "Very hygroscopic; print straight from dryer"],
+        ["ABS / ASA", "65°C–70°C", "149°F–158°F", "4–6 hrs", "80°C", "Quick to dry, improves layer strength"],
+        ["Nylon (PA6 / PA12 / PAHT)", "70°C–80°C", "158°F–176°F", "8–12 hrs", "85°C", "Needs dedicated 70°C+ dryer or dehydrator"],
+        ["Polycarbonate (PC)", "75°C–80°C", "167°F–176°F", "8–12 hrs", "85°C", "Cardboard spools may delaminate above 75°C"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Cheap 50°C Single-Spool Dryers Fail on Engineering Filaments"
+    },
+    {
+      "type": "p",
+      "text": "Many entry-level $40 filament dryers max out at 50°C or 55°C. While that works fine for PLA, it barely dents bound moisture in Nylon, PC, or saturated PETG. If your shop quotes functional B2B parts in PA6-CF, ASA, or PETG, investing in a true 70°C–80°C active-convection dryer is mandatory."
+    },
+    {
+      "type": "callout",
+      "title": "Beware of Hot Spots Near the Heater",
+      "text": "In fanless or bottom-heated dryers, air right next to the heating element can be 12°C–18°C hotter than the LCD sensor reading. Always use a dryer with an internal circulation fan—and rotate PLA spools halfway through if your unit has no fan.",
+      "tone": "warn"
+    },
+    {
+      "type": "h2",
+      "text": "How to Verify Drying Is Actually Complete"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weigh the spool before and after on a 0.1g scale",
+          "text": "A damp 1kg Nylon or PETG spool often loses 3g–12g of water weight during a proper cycle; when weight stops dropping over 2 hours, it is dry."
+        },
+        {
+          "name": "Check dryer chamber RH only as a rough guide",
+          "text": "Hot air holds more water, so chamber RH naturally drops to 10%–18% while heated. Watch for RH to stay low after the spool cools inside a sealed box."
+        },
+        {
+          "name": "Run a 10-minute stringing tower or purge check",
+          "text": "Extrude 100mm into mid-air at print temp—smooth, glossy, silent extrusion with zero popping confirms the filament is ready for paid production."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I dry PLA and PETG in the same 4-spool dryer at the same time?",
+      "a": "Only if you set the dryer to 50°C for PLA—which will dry PETG slowly (8–10 hours instead of 6). Never set a mixed load to 65°C, or the PLA spool will soften and fuse together."
+    },
+    {
+      "q": "Can you over-dry filament?",
+      "a": "You cannot remove too much water, but you can overheat filament. Leaving PLA at 60°C+ or running excessive heat cycles on cardboard spools can warp the spool flanges or make PLA brittle."
+    },
+    {
+      "q": "How long should I dry brand-new Nylon before printing?",
+      "a": "Even factory-sealed Nylon (PA6 or PA12) should be dried for 8–12 hours at 70°C–80°C before printing, then fed directly from a dry box or active dryer."
+    }
+  ]
+}

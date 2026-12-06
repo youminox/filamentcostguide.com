@@ -1,0 +1,92 @@
+{
+  "id": 119,
+  "slug": "how-to-price-large-multi-plate-3d-prints-that-take-3-days",
+  "cluster": "pricing-and-profit",
+  "type": "informational",
+  "title": "How to Price Large Multi-Plate 3D Prints That Take 3 Days",
+  "metaTitle": "How to Price Large Multi-Plate 3D Prints (3-Day Jobs)",
+  "metaDescription": "Quote 60–80 hour multi-plate cosplay props, architectural models, and large enclosures with risk tiers, assembly labor, and 50% deposits.",
+  "primaryKeyword": "how to price multi day 3d prints",
+  "excerpt": "A 3-day, 5-plate print ties up a printer for 72 hours and risks a 20-hour failure on plate #4. Here is how US shops price marathon jobs safely.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-large-multi-plate-3d-prints-that-take-3-days.webp",
+  "imageAlt": "Multi-plate 3D printed cosplay helmet pieces laid out on a workbench under an overnight monitoring camera",
+  "amazonFocus": "pricing-and-profit matched gear",
+  "targetTransactionalSlug": "best-wi-fi-security-cameras-for-monitoring-overnight-paid-prints",
+  "relatedSlugs": [
+    "best-wi-fi-security-cameras-for-monitoring-overnight-paid-prints",
+    "why-charging-3x-filament-cost-fails-on-long-12-hour-prints",
+    "how-to-handle-free-remake-policies-without-destroying-margins"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 72-Hour Multi-Plate Prints Need a Higher Risk Multiplier"
+    },
+    {
+      "type": "p",
+      "text": "Printing a full-size cosplay helmet, robot chassis, or multi-bay enclosure across 4–6 build plates (60–75 total print hours) is completely different from running ten 6-hour brackets. Each plate needs bed clearing, glue/PEI prep, spool-runout checks, and alignment verification so the glued seams actually mate."
+    },
+    {
+      "type": "table",
+      "caption": "Sample Quote Breakdown: 68-Hour, 5-Plate PLA+ Prop Kit (1.4kg Total)",
+      "headers": ["Cost Component", "Workshop Math", "Line Cost"],
+      "rows": [
+        ["Filament (1,400g + 12% waste)", "1.57 kg × $21.00/kg", "$32.97"],
+        ["Electricity (68 hrs × 0.14kW × $0.16)", "9.52 kWh × $0.16", "$1.52"],
+        ["Machine Time & Wear (68 hrs × $0.65/hr)", "Includes 3 days bed lockup", "$44.20"],
+        ["Failure & Reprint Reserve (15%)", "High marathon risk buffer", "$11.80"],
+        ["Plate Swaps, Support Cleanup & Test-Fit (75 min)", "1.25 hrs × $30/hr", "$37.50"],
+        ["Total Production Cost", "Raw landed cost", "$127.99"],
+        ["Customer Quote (50% Gross Margin)", "$127.99 / 0.50", "$255.98 (Quote $255–$265)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Rules for Quoting Multi-Day Prints Without Regret"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Increase your failure buffer from 6% to 12%–18%",
+          "text": "Long single plates (14–22 hours each) have higher odds of power blips, spool tangles, or corner warping."
+        },
+        {
+          "name": "Quote 'Raw Off-Bed' vs 'Glued & Seam-Filled' separately",
+          "text": "Bonding 5 plates with CA glue/epoxy and sanding seams adds 1.5–4 hours of skilled labor ($45–$140 extra). Never include assembly for free."
+        },
+        {
+          "name": "Use a Wi-Fi camera + UPS battery backup",
+          "text": "A 1-second utility flicker at hour 19 ruins an entire plate if your printer lacks reliable power-loss recovery or a UPS."
+        },
+        {
+          "name": "Collect 50% non-refundable deposit before plate #1",
+          "text": "Once you commit 2 spools and 3 days of printer capacity, a 50% deposit protects you from buyer ghosting."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Check Shipping Box Size Before Quoting!",
+      "text": "A glued 5-plate prop often requires a 16x14x12\" box that triggers $35–$65 UPS dimensional-weight shipping—whereas shipping the 5 plates unglued in a 12x10x8\" box can cut postage in half.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 3-day (72-hour) 3D print cost?",
+      "a": "In the US, a 60–75 hour multi-plate print typically quotes between $220 and $380 un-assembled, or $350 to $600+ if glued, sanded, and primed."
+    },
+    {
+      "q": "Should I give a discount because the print takes 3 days?",
+      "a": "Usually no—unless you are printing at slow 0.12mm detail only for your own convenience. Marathon prints carry higher failure risk and tie up a machine for days."
+    },
+    {
+      "q": "How do I avoid running out of filament mid-plate on a 1.4kg job?",
+      "a": "Start each large plate with a weighed spool that exceeds the slicer's gram estimate by at least 20%, or use a 2kg/5kg master spool."
+    }
+  ]
+}

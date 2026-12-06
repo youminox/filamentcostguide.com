@@ -1,0 +1,85 @@
+{
+  "id": 236,
+  "slug": "how-to-weigh-a-spool-before-and-after-drying-to-measure-water-loss",
+  "cluster": "filament-dryers-and-storage",
+  "type": "informational",
+  "title": "How to Weigh a Spool Before and After Drying to Measure Water Loss",
+  "metaTitle": "How to Weigh a Filament Spool to Measure Water Loss (2026)",
+  "metaDescription": "Use a 0.1g digital kitchen or workshop scale to track water loss during filament drying and stop guessing when spools are actually dry.",
+  "primaryKeyword": "weighing filament spool moisture loss",
+  "excerpt": "A $14 digital gram scale tells you the exact moment your spool stops losing water weight—saving electricity and preventing under-dried prints.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-weigh-a-spool-before-and-after-drying-to-measure-water-loss.webp",
+  "imageAlt": "Filament spool sitting on a digital 0.1g precision scale beside a drying log notebook in a US 3D printing workshop",
+  "amazonFocus": "filament-dryers-and-storage matched gear",
+  "targetTransactionalSlug": "best-single-spool-filament-dryers-under-65-for-home-workshops",
+  "relatedSlugs": [
+    "best-single-spool-filament-dryers-under-65-for-home-workshops",
+    "why-cardboard-spools-absorb-moisture-and-slow-down-drying-cycles",
+    "why-you-should-vent-your-filament-dryer-lid-slightly-during-drying"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Stop Guessing: Let a 0.1g Scale Confirm Dryness"
+    },
+    {
+      "type": "p",
+      "text": "Timer presets on filament dryers are rough guesses. A slightly damp roll of PLA might be dry in 3 hours, while a saturated Nylon PA6 spool or cardboard-wound PETG roll can take 10 hours. By weighing your spool on a 0.1g-resolution digital scale before and during the drying cycle, you can measure actual water evaporation in grams—and stop the dryer the hour weight stabilizes."
+    },
+    {
+      "type": "table",
+      "caption": "Typical Water Weight Loss in a Full 1kg Spool After Drying",
+      "headers": ["Filament Type (Plastic Spool)", "Typical Moisture Absorbed", "Expected Weight Drop", "Target Stabilization"],
+      "rows": [
+        ["PLA / PLA+", "0.2%–0.5%", "2.0g–5.0g", "<0.2g change over 1 hour"],
+        ["PETG", "0.3%–0.7%", "3.0g–7.0g", "<0.2g change over 1 hour"],
+        ["TPU 95A", "0.5%–1.2%", "5.0g–12.0g", "<0.2g change over 1 hour"],
+        ["Nylon (PA6 / PA12)", "1.5%–4.0%", "15.0g–40.0g", "<0.3g change over 2 hours"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Run the Gravimetric Drying Check"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Tare the scale and weigh the spool cold",
+          "text": "Use a 2,000g–3,000g capacity scale with 0.1g resolution (around $14 on Amazon). Record the starting weight on a piece of painter's tape stuck to the spool."
+        },
+        {
+          "name": "Dry for 4 hours with a slightly vented lid",
+          "text": "Follow material-safe temperatures (45°C for PLA, 65°C for PETG, 70°C–80°C for Nylon)."
+        },
+        {
+          "name": "Re-weigh at hour 4 and hour 6",
+          "text": "Wait 2 minutes for the spool to stabilize or place a thin trivet on the scale so heat doesn't drift the load cell. When two consecutive readings 1–2 hours apart differ by 0.2g or less, the spool is dry."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Heat Can Drift Cheap Load Cells",
+      "text": "Never place a 70°C spool directly onto a plastic kitchen scale platter—thermal expansion can skew the reading by 1g–2g. Set a room-temperature silicone mat or cardboard coaster on the scale first, hit Tare, then weigh.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What scale resolution do I need to measure filament moisture loss?",
+      "a": "Use a scale with 0.1g resolution and at least 2,000g capacity. A 1g-resolution bathroom or shipping scale is too coarse to detect a 2g–3g water loss on PLA or PETG."
+    },
+    {
+      "q": "Why did my spool only lose 0.5g after 5 hours in the dryer?",
+      "a": "Either the spool was already fairly dry, or your dryer lid was sealed too tightly without venting, trapping humid air inside the chamber."
+    },
+    {
+      "q": "Can I use the same weight log to track remaining filament for quotes?",
+      "a": "Yes! Writing the dry tare-plus-spool weight on painter's tape lets you calculate exact remaining grams for upcoming client orders."
+    }
+  ]
+}

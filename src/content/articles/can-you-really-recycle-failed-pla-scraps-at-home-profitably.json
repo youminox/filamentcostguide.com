@@ -1,0 +1,85 @@
+{
+  "id": 354,
+  "slug": "can-you-really-recycle-failed-pla-scraps-at-home-profitably",
+  "cluster": "measurement-and-workshop-tools",
+  "type": "informational",
+  "title": "Can You Really Recycle Failed PLA Scraps at Home Profitably?",
+  "metaTitle": "Can You Recycle Failed PLA Scraps at Home Profitably? (2026 Math)",
+  "metaDescription": "We break down the real US equipment cost, electricity, and labor hours required to shred and extrude failed PLA prints at home—and when it actually pays off.",
+  "primaryKeyword": "recycling failed pla prints at home cost",
+  "excerpt": "Turning failed prints and AMS purge poops into fresh 1.75mm spools sounds like free filament—until you price the shredder, extruder, and 6+ hours of babysitting.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/can-you-really-recycle-failed-pla-scraps-at-home-profitably.webp",
+  "imageAlt": "Home 3D printing workbench showing a bin of colorful failed PLA scraps beside a desktop filament extruder and fresh recycled spool",
+  "amazonProductFocus": "measurement-and-workshop-tools matched gear",
+  "targetTransactionalSlug": "best-filament-recycling-grinders-and-spool-winders-for-print-farms",
+  "relatedSlugs": [
+    "best-filament-recycling-grinders-and-spool-winders-for-print-farms",
+    "how-to-track-purge-poop-and-skirt-waste-weight-per-1kg-spool",
+    "how-to-splice-short-leftover-filament-ends-together-for-test-prints"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Short Answer: Not for Hobbyists, Rarely for Small Farms"
+    },
+    {
+      "type": "p",
+      "text": "With bulk US PLA filament selling for $14 to $20 per 1kg spool in 2026, recycling your own failed prints at home is almost never profitable if you value your labor. Even if you ignore labor completely, a reliable shredder-and-extruder setup capable of holding +/-0.05mm diameter tolerance costs $1,200 to $3,500+."
+    },
+    {
+      "type": "p",
+      "text": "At $18 per saved spool, you would need to successfully recycle 67 to 194 full kilograms of clean, sorted PLA scraps just to break even on hardware—before counting electricity, replacement shredder blades, or moisture-drying time."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Cost Breakdown: Buying Bulk PLA vs. Home Recycling"
+    },
+    {
+      "type": "table",
+      "caption": "True Cost Per 1kg Spool: Commercial Bulk vs. DIY Home Extrusion",
+      "headers": ["Cost Factor", "Bulk US PLA Spool", "DIY Home Recycled Spool", "Notes"],
+      "rows": [
+        ["Equipment Amortization (over 200kg)", "$0.00", "$6.00 – $17.50", "Assumes $1,200–$3,500 shredder + winder"],
+        ["Raw Material Cost", "$15.00 – $18.00", "$0.00 (sunk waste)", "Must be 100% pure PLA (no PETG/glue)"],
+        ["Electricity (Shred + Dry + Extrude)", "$0.00", "$0.85 – $1.40", "~5–8 kWh at $0.16/kWh US avg"],
+        ["Labor (Sort, Grind, Watch Winder)", "0 min ($0.00)", "45–90 min ($15–$30)", "Valued at $20/hr shop rate"],
+        ["Total Effective Cost / 1kg", "$15.00 – $18.00", "$21.85 – $48.90", "Home recycling loses money at small scale"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Where Profitable Print Farms Draw the Line",
+      "text": "Home extrusion only starts penciling out above 15–20 kg of waste per month—or when you print expensive engineering polymers like $90/kg Nylon-CF or PEEK where each saved spool is worth 5x standard PLA.",
+      "tone": "info"
+    },
+    {
+      "type": "h2",
+      "text": "3 Smarter Ways to Monetize or Cut PLA Scrap Costs Today"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Silicone mold casting: Melt sorted PLA scraps at 190°C–200°C in a dedicated thrift-store toaster oven to cast coasters, shop trays, or skull paperweights with zero extruder investment.",
+        "Mail-in US recycling credits: Programs like Printerior or local maker co-ops accept clean, sorted PLA scraps in exchange for store credit toward recycled spools.",
+        "Fix the root cause first: Tracking purge waste and using filament runout splicers typically cuts 8%–12% off your spool bill immediately with under $50 in gear."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I mix PLA and PETG scraps in a home filament extruder?",
+      "a": "No. PLA and PETG have different melt temperatures and do not bond cleanly, creating brittle, lumpy filament that clogs hotends."
+    },
+    {
+      "q": "How many times can PLA be recycled before losing strength?",
+      "a": "Pure PLA loses molecular weight and becomes noticeably more brittle after 2 to 3 thermal melt cycles unless blended with 20%–30% virgin PLA pellets."
+    },
+    {
+      "q": "How much PLA scrap does an average Etsy 3D print shop generate?",
+      "a": "Most 2-to-4 printer Etsy shops generate 1.5kg to 4kg of supports, brims, and failed prints per month—far below the ~20kg/month threshold needed to justify a $2,000+ home recycling line."
+    }
+  ]
+}

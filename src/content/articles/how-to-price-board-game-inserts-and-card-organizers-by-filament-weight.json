@@ -1,0 +1,84 @@
+{
+  "id": 373,
+  "slug": "how-to-price-board-game-inserts-and-card-organizers-by-filament-weight",
+  "cluster": "3d-printing-business-niches",
+  "type": "informational",
+  "title": "How to Price Board Game Inserts and Card Organizers by Filament Weight",
+  "metaTitle": "How to Price 3D Printed Board Game Inserts by Filament Weight",
+  "metaDescription": "Full board game box organizers use 600g to 1.4kg of PLA and tie up printers for 20–45 hours. Use our US per-gram + machine-hour formula to price inserts profitably.",
+  "primaryKeyword": "pricing 3d printed board game inserts",
+  "excerpt": "Board gamers gladly pay $45–$95 for custom box inserts that cut setup time in half—but a 1.1kg organizer ties up your printer for 30+ hours. Price both weight and hours.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-to-price-board-game-inserts-and-card-organizers-by-filament-weight.webp",
+  "imageAlt": "3D printed black and teal PLA board game card trays and token organizers arranged neatly inside a tabletop board game box",
+  "amazonProductFocus": "3d-printing-business-niches matched gear",
+  "targetTransactionalSlug": "best-gridfinity-and-modular-organizer-print-bundles-to-sell",
+  "relatedSlugs": [
+    "best-gridfinity-and-modular-organizer-print-bundles-to-sell",
+    "how-to-price-custom-gridfinity-drawer-organizers-by-grid-unit",
+    "how-much-does-it-cost-to-3d-print-tabletop-terrain-and-dungeon-tiles"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Weight-Only Pricing Fails on Multi-Plate Game Inserts"
+    },
+    {
+      "type": "p",
+      "text": "A full-box organizer for heavy strategy games like Gloomhaven, Brass: Birmingham, or Twilight Imperium uses 650g to 1,400g of PLA across 8 to 18 separate trays. If you only charge $0.05/gram ($45 for a 900g insert), you ignore the 28 hours of bed-clearing, plate-swapping, and lid-fit testing."
+    },
+    {
+      "type": "p",
+      "text": "Instead, profitable US organizer shops use a hybrid formula: (Filament Grams x $0.045) + (Print Hours x $1.10) + $8.00 Packing & QC."
+    },
+    {
+      "type": "h2",
+      "text": "2026 US Board Game Insert Cost & Retail Pricing Tiers"
+    },
+    {
+      "type": "table",
+      "caption": "Board Game Organizer Pricing Tiers ($17/kg Bulk PLA, 0.6mm Nozzle)",
+      "headers": ["Insert Size Tier", "Total Filament Weight", "Total Print Time (0.6mm)", "True Shop Cost", "Recommended US Price"],
+      "rows": [
+        ["Small Card / Deck Box Insert", "160g ($2.72)", "4.5 hrs", "$6.20", "$18.00 – $24.00"],
+        ["Standard Eurogame (e.g., Wingspan)", "580g ($9.86)", "14 hrs (4 plates)", "$19.50", "$44.00 – $58.00"],
+        ["Heavy Box + Expansions (900g+)", "950g ($16.15)", "24 hrs (7 plates)", "$31.40", "$68.00 – $89.00"],
+        ["Monster Crate (1.4kg+ Multi-Color)", "1,450g ($24.65)", "38 hrs (11 plates)", "$49.20", "$105.00 – $135.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Print Trays With a 0.6mm Nozzle and 10% Gyroid Infill",
+      "text": "Board game trays have thin 1.6mm–2.0mm walls and flat floors. Switching from a 0.4mm to a 0.6mm nozzle with 0.28mm layers cuts a 36-hour insert down to 21 hours with zero loss in card-tray strength—freeing up an entire extra print day per order.",
+      "tone": "tip"
+    },
+    {
+      "type": "h2",
+      "text": "3 Ways to Prevent Returns From Sleeved-Card Gamers"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "State 'Supports Sleeved Cards (Up to 100-Micron)' clearly: Serious board gamers sleeve every card; if your tray is 64mm wide instead of 68mm+, you will get instant returns.",
+        "Specify exact game edition compatibility: Retail editions, Kickstarter Deluxe boxes, and 2nd Editions often vary by 5mm–15mm in box height.",
+        "Use a 2-color or 3-color faction/resource tray scheme: Charging +$12 for color-coded player trays (Red, Blue, Green, Yellow) costs you zero extra labor when each tray prints monochrome on its own plate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I sell board game inserts designed by someone else on Printables or Thingiverse?",
+      "a": "Only if the license explicitly allows commercial use (such as CC-BY or CC0) or you purchase a merchant license from the designer. Never sell CC-BY-NC files without written permission."
+    },
+    {
+      "q": "Should I use matte PLA or standard PLA for card trays?",
+      "a": "Standard or slightly satin PLA+ actually lets sleeved cards slide in and out smoother than high-friction matte PLA, and resists corner scuffing better."
+    },
+    {
+      "q": "How do I ship a 1kg board game insert safely?",
+      "a": "Stack nested trays tightly inside a 12x10x6\" corrugated box with kraft paper void fill so thin 1.8mm dividers cannot flex or crack in transit."
+    }
+  ]
+}

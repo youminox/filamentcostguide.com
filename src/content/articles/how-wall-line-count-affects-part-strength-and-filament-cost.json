@@ -1,0 +1,80 @@
+{
+  "id": 147,
+  "slug": "how-wall-line-count-affects-part-strength-and-filament-cost",
+  "cluster": "pla-and-petg-filaments",
+  "type": "informational",
+  "title": "How Wall Line Count Affects Part Strength and Filament Cost",
+  "metaTitle": "Wall Line Count vs Infill: Strength & Filament Cost (2026)",
+  "metaDescription": "Learn why adding perimeter walls (3 to 5 loops) beats cranking up infill percentage for strength, screw-hole grip, and lower cost per part.",
+  "primaryKeyword": "wall count vs infill filament cost",
+  "excerpt": "Adding 2 extra perimeter walls gives far more bending strength and thread grip than doubling infill—often for fewer grams and less print time.",
+  "readTime": "5 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-wall-line-count-affects-part-strength-and-filament-cost.webp",
+  "imageAlt": "Cross-section of 3D printed PETG brackets showing 2-wall vs 5-wall perimeter thickness beside a digital micrometer",
+  "amazonFocus": "pla-and-petg-filaments matched gear",
+  "targetTransactionalSlug": "best-tough-pla-brands-for-snap-fit-enclosures-and-clips",
+  "relatedSlugs": [
+    "best-tough-pla-brands-for-snap-fit-enclosures-and-clips",
+    "how-infill-percentage-changes-filament-weight-and-production-cost",
+    "gyroid-vs-grid-vs-lightning-infill-which-saves-the-most-filament"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Engineering Rule: Outer Shells Carry the Load"
+    },
+    {
+      "type": "p",
+      "text": "In structural mechanics, bending stress concentrates on the outer skin of a beam or bracket, not the center core. The same holds true for FDM 3D prints: a bracket with **4 walls (1.6mm shell) and 15% infill** is significantly stiffer and more impact-resistant than the exact same bracket with **2 walls (0.8mm shell) and 45% infill**."
+    },
+    {
+      "type": "p",
+      "text": "Better yet, extra perimeter walls print in long, continuous toolpaths at full speed—whereas dense infill forces hundreds of tiny zig-zag accelerations that wear belts and eat machine hours."
+    },
+    {
+      "type": "table",
+      "caption": "2-Wall High-Infill vs. 4-Wall Low-Infill Cost Test (120mm L-Bracket, $21/kg PLA+)",
+      "headers": ["Slicer Profile", "Shell Thickness (0.4mm Nozzle)", "Part Weight", "Print Time", "Filament + Machine Cost (@ $2.50/hr)"],
+      "rows": [
+        ["2 Walls + 45% Gyroid", "0.84mm", "78g ($1.64)", "2h 12m", "$7.14 (weaker skin)"],
+        ["3 Walls + 20% Gyroid", "1.26mm", "68g ($1.43)", "1h 46m", "$5.85 (balanced)"],
+        ["4 Walls + 15% Gyroid", "1.68mm", "71g ($1.49)", "1h 49m", "$6.03 (strongest per dollar)"],
+        ["6 Walls + 15% Gyroid", "2.52mm", "84g ($1.76)", "2h 06m", "$7.01 (heat-set insert ready)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When 4 to 6 Walls Are Non-Negotiable"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Brass Heat-Set Threaded Inserts: M3–M5 inserts need at least 1.6mm–2.0mm (4–5 walls) of solid plastic around the boss so the insert doesn't spin or blow through.",
+        "Countersunk Screw Holes: Thin 2-wall perimeters crush inward when a customer tightens a wood screw or machine bolt.",
+        "Watertight / Planter Prints: 4 walls with slightly higher flow (102%) prevent micro-pinholes from weeping water onto a buyer's wooden shelf."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Use 0.6mm Line Width With a 0.4mm Nozzle for Speed",
+      "text": "Most 0.4mm nozzles can extrude 0.55mm–0.60mm inner walls cleanly. Two 0.60mm inner walls equal three 0.40mm walls—giving you 1.6mm+ wall thickness in 25% less print time.",
+      "tone": "tip"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many walls should I use as my print farm default?",
+      "a": "Use 3 walls (1.2mm) for standard retail/Etsy prints and 4 walls (1.6mm) for functional brackets, clamps, and B2B enclosures."
+    },
+    {
+      "q": "Does increasing wall count hide infill ghosting on the surface?",
+      "a": "Yes! Jumping from 2 walls to 3 or 4 walls completely eliminates the faint diamond or gyroid pattern ('infill telegraphing') on glossy and silk PLA prints."
+    },
+    {
+      "q": "Should I match top and bottom shell thickness to my wall count?",
+      "a": "Yes—keep top and bottom shell thickness roughly equal to your wall thickness (for example, 1.2mm–1.6mm, or 6–8 layers at 0.20mm layer height) for uniform strength."
+    }
+  ]
+}

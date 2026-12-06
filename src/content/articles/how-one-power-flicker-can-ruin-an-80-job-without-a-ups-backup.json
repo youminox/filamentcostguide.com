@@ -1,0 +1,80 @@
+{
+  "id": 194,
+  "slug": "how-one-power-flicker-can-ruin-an-80-job-without-a-ups-backup",
+  "cluster": "electricity-and-overhead",
+  "type": "informational",
+  "title": "How One Power Flicker Can Ruin an $80 Job Without a UPS Backup",
+  "metaTitle": "Why One Power Flicker Ruins an $80 3D Print Without a UPS",
+  "metaDescription": "A 1-second grid brownout cools your PEI bed and ruins an $80 overnight print. See the UPS sizing math and ROI for US 3D print workshops.",
+  "primaryKeyword": "ups battery backup prevents failed prints",
+  "excerpt": "Power-loss recovery rarely saves a print once the heated bed cools and releases the part. A $140 UPS pays for itself the very first time your lights flicker.",
+  "readTime": "6 min",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "image": "/images/articles/how-one-power-flicker-can-ruin-an-80-job-without-a-ups-backup.webp",
+  "imageAlt": "Uninterruptible power supply UPS battery backup unit sitting beside a CoreXY 3D printer in a US workshop",
+  "amazonFocus": "electricity-and-overhead matched gear",
+  "targetTransactionalSlug": "best-ups-battery-backups-for-preventing-power-outage-print-failures",
+  "relatedSlugs": [
+    "best-ups-battery-backups-for-preventing-power-outage-print-failures",
+    "what-failure-rate-percentage-should-you-add-to-custom-print-quotes",
+    "how-many-3d-printers-can-safely-run-on-one-15a-us-household-circuit"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Built-In 'Power-Loss Recovery' Fails in Real Life"
+    },
+    {
+      "type": "p",
+      "text": "Many printers advertise firmware power-loss recovery, which writes Z-height to an SD card and resumes when electricity returns. The catch: during even a 10-minute outage, the textured PEI build plate cools from 60C to 30C and pops the part loose. When the printer wakes up, it slams the nozzle into a detached model—or leaves a permanent z-seam scar that fails client QC."
+    },
+    {
+      "type": "table",
+      "caption": "Cost of One Unprotected $80 Print Failure vs. UPS Protection",
+      "headers": ["Loss Category", "Without UPS (14h Print Fails at Hour 11)", "With 1500VA/900W UPS ($165)"],
+      "rows": [
+        ["Wasted Filament (650g PETG)", "$14.30 lost", "$0 (rides through flicker)"],
+        ["Lost Machine Capacity (11 hrs)", "$22.00 lost", "$0"],
+        ["Reprint Labor & Missed Deadline", "$15.00 + rush shipping", "$0"],
+        ["Net Financial Impact", "-$51.30 hard loss (+ lost $80 order margin)", "Pays for UPS in 2–3 saved outages"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Size a UPS for a 3D Printer (Don't Under-Buy)"
+    },
+    {
+      "type": "p",
+      "text": "Most US brownouts and utility recloser blinks last 1 to 30 seconds, though summer storms can knock power out for 10–20 minutes. Size your UPS using steady-state watts for runtime and peak warm-up watts for overload protection:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "1 Standard 24V Printer (110W avg / 340W peak): A 600VA–900VA (360W–540W) UPS easily rides through 15–25 minutes of steady printing.",
+        "2 Standard Printers (220W avg / 680W peak): Step up to a 1500VA / 900W–1000W UPS to avoid tripping the overload alarm if one printer heats up on battery.",
+        "AC-Bed CoreXY Printers (1,000W+ warm-up spike): Always use a pure sine wave 1500VA/1000W unit and stagger warm-ups so two beds never heat simultaneously on battery."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Pure Sine Wave vs. Simulated Sine Wave",
+      "text": "Modern switching PSUs and sensitive printer mainboards prefer Pure Sine Wave UPS units. Simulated (stepped) sine wave units work on many 24V supplies, but can cause buzzing or sudden resets on active-PFC power supplies.",
+      "tone": "warn"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long will a 1500VA UPS run one 3D printer during a blackout?",
+      "a": "At 110W–130W steady-state PLA printing, a healthy 1500VA/900W UPS typically delivers 35 to 55 minutes of runtime—plenty to finish short prints or survive utility flickers."
+    },
+    {
+      "q": "Can I plug a 3D printer into a standard surge protector instead of a UPS?",
+      "a": "A surge protector only blocks voltage spikes; it provides zero seconds of backup power during a 1-second brownout or flicker."
+    },
+    {
+      "q": "Do I need to replace UPS batteries over time?",
+      "a": "Yes. Sealed lead-acid UPS batteries last 3–5 years in a climate-controlled room and cost $35–$55 to replace."
+    }
+  ]
+}
