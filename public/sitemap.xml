@@ -2,79 +2,85 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://filamentcostguide.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://filamentcostguide.com/carlos-eden-lingan-borja/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://filamentcostguide.com/privacy-policy/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/terms-of-service/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/affiliate-disclosure/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/legal-notice/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/pricing-and-profit/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/pla-and-petg-filaments/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/electricity-and-overhead/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/filament-dryers-and-storage/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/nozzles-and-print-speed/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/finishing-and-post-processing/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/measurement-and-workshop-tools/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://filamentcostguide.com/3d-printing-business-niches/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

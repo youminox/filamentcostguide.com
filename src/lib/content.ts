@@ -221,8 +221,11 @@ export const organizationLd = {
 export const ownerLd = {
   "@type": "Person",
   "@id": `${SITE_URL}/#owner`,
-  name: LEGAL_OWNER.name,
+  name: "Carlos Eden Lingan Borja",
+  alternateName: "Charlie Lingan",
   email: LEGAL_OWNER.email,
+  url: `${SITE_URL}/carlos-eden-lingan-borja/`,
+  sameAs: ["https://charlielingan.com"],
   homeLocation: {
     "@type": "Place",
     name: LEGAL_OWNER.location,

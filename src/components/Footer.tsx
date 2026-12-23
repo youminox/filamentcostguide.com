@@ -58,6 +58,11 @@ export default function Footer() {
             </h3>
             <ul className="mt-3 space-y-2 text-sm">
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="text-slate-400 hover:text-orange-400 transition">
+                  Site Owner &amp; Publisher
+                </Link>
+              </li>
+              <li>
                 <Link href="/privacy-policy/" className="text-slate-400 hover:text-orange-400 transition">
                   Privacy Policy
                 </Link>
@@ -81,11 +86,22 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-slate-800 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {new Date().getFullYear()} {LEGAL_OWNER.domain} — Operated by {LEGAL_OWNER.name},{" "}
-            {LEGAL_OWNER.location}.
-          </p>
+        <div className="mt-12 flex flex-col gap-3 border-t border-slate-800 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+          <div className="space-y-1">
+            <p className="text-slate-200">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-orange-400 underline decoration-orange-400/50 underline-offset-2 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
+            </p>
+            <p className="text-slate-500">
+              © {new Date().getFullYear()} {LEGAL_OWNER.domain} · {LEGAL_OWNER.location}.
+            </p>
+          </div>
           <p>
             Contact:{" "}
             <a href={`mailto:${LEGAL_OWNER.email}`} className="text-slate-300 hover:text-orange-400">

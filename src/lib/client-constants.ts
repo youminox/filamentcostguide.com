@@ -5,7 +5,7 @@ export const CHAT_ENDPOINT =
 export const OPEN_CHAT_EVENT = "fcg:open-chat";
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   location: "Lima, Peru",
   email: "info@charlielingan.com",
   domain: "filamentcostguide.com",

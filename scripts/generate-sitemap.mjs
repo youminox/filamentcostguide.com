@@ -24,6 +24,7 @@ const CLUSTERS = [
 
 const urls = [
   { loc: `${SITE_URL}/`, lastmod: today, changefreq: "daily", priority: "1.0" },
+  { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: today, changefreq: "monthly", priority: "0.6" },
   { loc: `${SITE_URL}/privacy-policy/`, lastmod: today, changefreq: "yearly", priority: "0.3" },
   { loc: `${SITE_URL}/terms-of-service/`, lastmod: today, changefreq: "yearly", priority: "0.3" },
   { loc: `${SITE_URL}/affiliate-disclosure/`, lastmod: today, changefreq: "yearly", priority: "0.3" },
